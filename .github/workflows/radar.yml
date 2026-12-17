@@ -1,0 +1,51 @@
+name: radar
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+    inputs:
+      lookback_hours:
+        description: "HN lookback window in hours"
+        default: "48"
+permissions:
+  contents: write
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Run radar
+        env:
+          RADAR_RUN_ID: ${{ github.run_id }}
+          RADAR_RUN_NUMBER: ${{ github.run_number }}
+          RADAR_SHA: ${{ github.sha }}
+          RADAR_REPO: ${{ github.repository }}
+          LOOKBACK_HOURS: ${{ github.event.inputs.lookback_hours || '48' }}
+        run: python -m radar.radar --out-dir radar --state radar/state.json --lookback-hours "$LOOKBACK_HOURS"
+      - name: Commit digest back
+        run: |
+          git config user.name "nightshift-radar[bot]"
+          git config user.email "nightshift-radar@users.noreply.github.com"
+          git add radar/latest.json radar/index.md radar/state.json radar/archive
+          if git diff --cached --quiet; then
+            echo "no changed digest"
+          else
+            git commit -m "radar: nightly digest $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
+      - name: Upload digest artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: radar-digest-${{ github.run_number }}
+          path: |
+            radar/latest.json
+            radar/index.md
+          if-no-files-found: error
+          retention-days: 30

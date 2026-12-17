@@ -1,0 +1,161 @@
+{
+ "version": 1,
+ "topics": [
+  {
+   "id": "agent-architecture",
+   "label": "AI Agent Architecture",
+   "weight": 1.0,
+   "hn_query": "LLM agent",
+   "keywords": [
+    "ai agent",
+    "ai agents",
+    "llm agent",
+    "llm agents",
+    "agentic",
+    "multi-agent",
+    "tool use",
+    "tool-use",
+    "tool calling",
+    "function calling",
+    "computer use",
+    "agent framework",
+    "agent orchestration"
+   ]
+  },
+  {
+   "id": "agent-memory",
+   "label": "Agent Memory & Context",
+   "weight": 1.0,
+   "hn_query": "AI memory",
+   "keywords": [
+    "agent memory",
+    "long-term memory",
+    "episodic memory",
+    "memory-augmented",
+    "persistent memory",
+    "memory module",
+    "context management",
+    "context compression",
+    "context window"
+   ]
+  },
+  {
+   "id": "agent-evaluation",
+   "label": "Agent Evaluation & Reliability",
+   "weight": 1.0,
+   "hn_query": "LLM evaluation",
+   "keywords": [
+    "agent evaluation",
+    "llm evaluation",
+    "evaluation benchmark",
+    "benchmark",
+    "benchmarks",
+    "llm-as-a-judge",
+    "judge model",
+    "failure modes",
+    "reliability",
+    "evaluation framework"
+   ]
+  },
+  {
+   "id": "local-inference",
+   "label": "Local & Efficient Inference",
+   "weight": 1.0,
+   "hn_query": "local LLM",
+   "keywords": [
+    "local inference",
+    "local llm",
+    "quantization",
+    "quantized",
+    "small language model",
+    "small language models",
+    "speculative decoding",
+    "kv cache",
+    "on-device",
+    "edge inference",
+    "inference efficiency"
+   ]
+  },
+  {
+   "id": "retrieval",
+   "label": "Retrieval & RAG",
+   "weight": 1.0,
+   "hn_query": "RAG retrieval",
+   "keywords": [
+    "retrieval-augmented",
+    "retrieval augmented",
+    "rag",
+    "vector search",
+    "vector database",
+    "embedding model",
+    "reranking",
+    "reranker",
+    "semantic search",
+    "hybrid retrieval"
+   ]
+  },
+  {
+   "id": "mcp-tooling",
+   "label": "MCP & Tool Protocols",
+   "weight": 1.0,
+   "hn_query": "Model Context Protocol",
+   "keywords": [
+    "model context protocol",
+    "mcp server",
+    "mcp servers",
+    "mcp client",
+    "tool protocol",
+    "tool integration"
+   ]
+  },
+  {
+   "id": "coding-agents",
+   "label": "Coding & SE Agents",
+   "weight": 1.0,
+   "hn_query": "AI coding agent",
+   "keywords": [
+    "coding agent",
+    "coding agents",
+    "software engineering agent",
+    "code generation",
+    "repository-level",
+    "repository level",
+    "swe-bench",
+    "code agent",
+    "program repair",
+    "code review"
+   ]
+  },
+  {
+   "id": "reasoning-models",
+   "label": "Reasoning Models",
+   "weight": 1.0,
+   "hn_query": "reasoning model",
+   "keywords": [
+    "chain-of-thought",
+    "chain of thought",
+    "reasoning model",
+    "reasoning models",
+    "test-time compute",
+    "test time compute",
+    "verifiable rewards",
+    "reasoning trace"
+   ]
+  }
+ ],
+ "watch_repos": [
+  {
+   "repo": "ollama/ollama",
+   "topic": "local-inference"
+  },
+  {
+   "repo": "modelcontextprotocol/servers",
+   "topic": "mcp-tooling"
+  },
+  {
+   "repo": "ggml-org/llama.cpp",
+   "topic": "local-inference"
+  }
+ ],
+ "watch_weight": 0.9
+}
