@@ -1,0 +1,804 @@
+{
+ "counts": {
+  "fetched": 599,
+  "kept": 30,
+  "matched": 170,
+  "new": 170,
+  "unique": 511
+ },
+ "errors": [],
+ "generated_at": "2026-12-17T13:50:19Z",
+ "history": [
+  {
+   "date": "2026-12-17",
+   "fetched": 599,
+   "generated_at": "2026-12-17T13:50:19Z",
+   "kept": 30,
+   "new": 170
+  }
+ ],
+ "items": [
+  {
+   "abstract": "",
+   "id": "hn:50905886",
+   "meta": {
+    "comments": 62,
+    "hn_url": "https://news.ycombinator.com/item?id=50905886",
+    "points": 129,
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-15T15:10:39Z",
+   "score": 10.066,
+   "source": "hn",
+   "title": "Show HN: Dedalus Machines \u2013 Putting the E back in EC2",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "read",
+   "url": "https://news.ycombinator.com/item?id=50905886"
+  },
+  {
+   "abstract": "LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating large multi-body assemblies, making mechanical design a natural next application. However, mechanical engineering extends beyond 3D modeling: a machine must work in reality, not only in virtual models. A feasible assembly order must exist, and the machine must operate under real manufacturing toleran",
+   "id": "arxiv:2612.26367",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-evaluation",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.363,
+   "source": "arxiv",
+   "title": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
+   "topics": [
+    "agent-architecture",
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.26367"
+  },
+  {
+   "abstract": "Well over a hundred benchmarks now claim to evaluate safety, security, or guardrails for AI agents, yet system rankings across them show essentially no agreement (Kendall's $W=0.10$, $p=0.94$) and nearly every new defense paper still invents its own suite. We argue that these symptoms share a single structural root: agentic security is fundamentally contextual and long-horizon, whereas the evaluat",
+   "id": "arxiv:2612.26529",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.363,
+   "source": "arxiv",
+   "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
+   "topics": [
+    "agent-architecture",
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.26529"
+  },
+  {
+   "abstract": "Multi-agent delegation lets LLM systems distribute evidence collection across workers with separate contexts. This creates a consistency challenge: facts retrieved by workers may be missing from the evidence available to the lead for a joint conclusion. We introduce a benchmark and evidence-flow profiler for studying multi-agent memory inconsistency through controlled factual conflicts in Harvey L",
+   "id": "arxiv:2611.22245",
+   "meta": {
+    "announce": "replace",
+    "categories": [
+     "cs.AI",
+     "cs.MA"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.313,
+   "source": "arxiv",
+   "title": "Multi-Agent Memory Inconsistency: Where Factual Conflicts Disappear in LLM Agents",
+   "topics": [
+    "agent-architecture",
+    "agent-memory"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2611.22245"
+  },
+  {
+   "abstract": "Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remains largely unknown. This gap limits their use in high-stakes medical settings, where well-",
+   "id": "arxiv:2612.25160",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI",
+     "cs.CE",
+     "cs.CL",
+     "cs.LG"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.313,
+   "source": "arxiv",
+   "title": "Calibrating Agentic LLMs for Clinical Prediction",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.25160"
+  },
+  {
+   "abstract": "Large language models (LLMs) have demonstrated promising capabilities in legal knowledge and reasoning, yet their performance remains underexplored in low-resource languages and jurisdiction-specific legal systems like Bangla. To address this gap, we introduce BaLeQA (Bangla Legal Question Answering), the first large-scale, human-verified benchmark specifically designed to evaluate LLMs on Banglad",
+   "id": "arxiv:2612.25477",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.CL"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-evaluation",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.313,
+   "source": "arxiv",
+   "title": "BaLeQA: A Benchmark for Bangla Legal Question Answering",
+   "topics": [
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.25477"
+  },
+  {
+   "abstract": "Recent studies have applied large language model (LLM) agents to computational simulation. As simulation workflows are inherently long-horizon, the workflow history that accumulates in the context of an agent can degrade its performance and eventually exceed its context window. The reliability of such agents therefore depends on how the context is managed. This paper presents MarkovSim, an LLM age",
+   "id": "arxiv:2610.35349",
+   "meta": {
+    "announce": "replace-cross",
+    "categories": [
+     "cs.CE",
+     "cs.AI"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.213,
+   "source": "arxiv",
+   "title": "MarkovSim: an LLM Agent Harness with Bounded Context for Long-Horizon Computational Simulation",
+   "topics": [
+    "agent-architecture",
+    "agent-memory",
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2610.35349"
+  },
+  {
+   "abstract": "Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical performance. Here we present AIDE, an autonomous multi-agent framework in which large language models and vision-language models drive an end-to-end reason",
+   "id": "arxiv:2612.25217",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI",
+     "cond-mat.mtrl-sci",
+     "physics.app-ph"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.213,
+   "source": "arxiv",
+   "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.25217"
+  },
+  {
+   "abstract": "We describe the Chana (PUCP) submissions to the Puno Quechua ASR shared task at SIMBig 2026. A LoRA-adapted 7B LLM-ASR teacher (yachachiq), trained on gold transcripts, labels extra audio and distils token-level knowledge into a 300M-encoder LLM-ASR student (yachakuq). We submit three systems defined by inference memory and speed, from a Chana-S that fits an 8 GB consumer GPU to a Chana-L that nee",
+   "id": "arxiv:2612.25566",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.CL"
+    ]
+   },
+   "new": true,
+   "primary_topic": "retrieval",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.213,
+   "source": "arxiv",
+   "title": "Yachachiq-Yachakuq: Teacher-Student Transfer and Candidate Reranking for Puno Quechua ASR",
+   "topics": [
+    "retrieval"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.25566"
+  },
+  {
+   "abstract": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the",
+   "id": "arxiv:2612.25628",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI",
+     "cs.CY"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.213,
+   "source": "arxiv",
+   "title": "FEAL: The First Exam for Agentic Laboratories",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.25628"
+  },
+  {
+   "abstract": "Alpha factors are the predictive market signals at the core of systematic investing. Their discovery is automated today by evolutionary search over candidate formulas, and the newest systems place large language models inside that loop for mutation and recombination. In this paper, we built an agentic alpha-research system built in this tradition and then measured which of its parts actually earn ",
+   "id": "arxiv:2612.25399",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.113,
+   "source": "arxiv",
+   "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.25399"
+  },
+  {
+   "abstract": "Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evaluate models. Beyond configuring fine-tuning, there are critical machine learning methodological design",
+   "id": "arxiv:2612.25603",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.113,
+   "source": "arxiv",
+   "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.25603"
+  },
+  {
+   "abstract": "We introduce TR-FinReg, a retrieval benchmark for Turkish financial legislation. TR-FinReg contains 1305 generated questions and 5795 articles from 173 legal instruments. We compare ten embedding models and BM25 to test whether rankings on a general Turkish benchmark carry over to this domain. Qwen3-Embedding-8B scored 87.6 on article-level nDCG@10 (0-100), BM25 scored 82.7 and Bilge-embedding-1B ",
+   "id": "arxiv:2612.25729",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.CL",
+     "cs.IR"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-evaluation",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.113,
+   "source": "arxiv",
+   "title": "From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation",
+   "topics": [
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.25729"
+  },
+  {
+   "abstract": "Agentic scientific systems can generate large numbers of hypotheses and candidates, yet people still review the results and decide which to accept, and the reliability of the research rests on that review. Recent agent operating systems already recognize human approval authority, and one lists human review slots as scheduling targets. Turning that recognition into system behavior, however, require",
+   "id": "arxiv:2612.26007",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.113,
+   "source": "arxiv",
+   "title": "The Resource That Is Not on the List: Human Attention in an Operating System Layer for Agentic AI",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.26007"
+  },
+  {
+   "abstract": "In large language model (LLM)-based multi-agent systems, early errors propagate across turns before task failure. Failure attribution identifies the responsible agent (WHO) for the earliest decisive error and its fault step (WHEN). However, existing methods require repeated LLM queries, ground-truth task answers, task re-execution, LLM fine-tuning, or internal access without modeling observable st",
+   "id": "arxiv:2612.26013",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI",
+     "cs.SE"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.113,
+   "source": "arxiv",
+   "title": "ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.26013"
+  },
+  {
+   "abstract": "On-device mobile GUI agents promise to operate smartphone apps for users without the privacy, cost, and availability concerns of cloud-hosted models. Yet today's agents, built on small vision-language models (VLMs), remain slow: with NPU acceleration on a flagship smartphone, we measure 26.1-32.5 seconds for two-step tasks and up to 95.2 seconds for more complex ones, at least 79.6% of which is mo",
+   "id": "arxiv:2612.26032",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI",
+     "cs.LG"
+    ]
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.113,
+   "source": "arxiv",
+   "title": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.26032"
+  },
+  {
+   "abstract": "Speculative decoding accelerates large language model inference by drafting tokens cheaply and verifying them in parallel. When exact tree verification stops at a mismatch, the decoder can leave a target-supported sibling and its already scored descendants unused. We propose ReTree, a training-free decoder that checks how often a candidate appeared at a mismatch with the same target token, compare",
+   "id": "arxiv:2612.26034",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.CL"
+    ]
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.113,
+   "source": "arxiv",
+   "title": "ReTree: Reusing Target-Scored Branches for Training-Free Speculative Decoding to Accelerate LLM Inference",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.26034"
+  },
+  {
+   "abstract": "Tree-based speculative decoding accelerates autoregressive large language models by verifying branching multi-token continuations in parallel. However, in long-horizon generation with large contexts and extended outputs, draft trees lose speedup to two bottlenecks: uncalibrated drafts discard likely continuations under finite tree budgets, while unified masked verification inflates latency with co",
+   "id": "arxiv:2612.26162",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.CL"
+    ]
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.113,
+   "source": "arxiv",
+   "title": "Ocyroe: Learning and Verifying Draft Trees for Long-Horizon Speculative Decoding",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.26162"
+  },
+  {
+   "abstract": "This paper presents a controlled dialect-aware wordlevel benchmark for evaluating automatic speech recognition (ASR) systems on Sri Lankan Tamil speech. The benchmark comprises 2,800 isolated-word recordings from 140 native speakers representing four target dialect groups: Colombo, Jaffna, Upcountry, and Muslim Tamil. Each speaker recorded 20 words selected from a linguistically informed vocabular",
+   "id": "arxiv:2612.26525",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.CL"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-evaluation",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.113,
+   "source": "arxiv",
+   "title": "A Controlled Dialect-Aware Benchmark for Sri Lankan Tamil Low-Resource ASR",
+   "topics": [
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.26525"
+  },
+  {
+   "abstract": "Multi-turn information-seeking conversations require both multi-hop reasoning and long-range dependency tracking across turns. However, existing RAG systems typically represent conversational memory as raw dialogue history, rewritten queries, or unstructured summaries, making it difficult to recover the specific prior reasoning steps and evidence required for follow-up queries. Our key insight is ",
+   "id": "arxiv:2607.26470",
+   "meta": {
+    "announce": "replace",
+    "categories": [
+     "cs.CL",
+     "cs.IR"
+    ]
+   },
+   "new": true,
+   "primary_topic": "retrieval",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.063,
+   "source": "arxiv",
+   "title": "CMT-RAG: Complementary Memory Traces for Multi-turn Multi-hop RAG",
+   "topics": [
+    "agent-evaluation",
+    "retrieval"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2607.26470"
+  },
+  {
+   "abstract": "HopChain has shown on still images that multi-hop data synthesis improves vision-language reasoning, because long chain-of-thought reasoning exposes errors that compound across steps, while most data used for reinforcement learning with verifiable rewards (RLVR) rarely demands a chain of visual evidence, so these weaknesses are likely to stay unexposed. We observe the same problem in video, where ",
+   "id": "arxiv:2609.25773",
+   "meta": {
+    "announce": "replace-cross",
+    "categories": [
+     "cs.CV",
+     "cs.AI"
+    ]
+   },
+   "new": true,
+   "primary_topic": "reasoning-models",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.063,
+   "source": "arxiv",
+   "title": "Video-HopChain: Multi-Hop Questions and Confidence-Gated Exploration for Video Reasoning Models",
+   "topics": [
+    "agent-evaluation",
+    "reasoning-models"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2609.25773"
+  },
+  {
+   "abstract": "Can coding agents build one simulated world that supports a scene's many activities? Existing benchmarks often assess appearance or how well a scene reproduces one event. We introduce 3DSceneBench, whose hidden tests act on one submitted world, from single physical interactions to multistage tasks, and compare each outcome with the one in a human-verified reference world. The benchmark covers 49 w",
+   "id": "arxiv:2612.25847",
+   "meta": {
+    "announce": "cross",
+    "categories": [
+     "cs.CV",
+     "cs.AI",
+     "cs.GR",
+     "cs.RO"
+    ]
+   },
+   "new": true,
+   "primary_topic": "coding-agents",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.063,
+   "source": "arxiv",
+   "title": "3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?",
+   "topics": [
+    "agent-evaluation",
+    "coding-agents"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.25847"
+  },
+  {
+   "abstract": "Conversational assistants continually decide what to say as well as how to respond: whether to answer directly, ask for clarification, gather missing information, offer a conditional answer, or decline. Choosing appropriately among these strategies is important, particularly when requests are ambiguous or incomplete. Yet we know little about whether assistants adapt their response strategy to what",
+   "id": "arxiv:2612.26537",
+   "meta": {
+    "announce": "cross",
+    "categories": [
+     "cs.CL",
+     "cs.AI",
+     "cs.IR"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-evaluation",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 3.063,
+   "source": "arxiv",
+   "title": "Knowing How to Respond: Response-Strategy Alignment and LLM-as-a-Judge Reliability",
+   "topics": [
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.26537"
+  },
+  {
+   "abstract": "Large Reasoning Models (LRMs) generate long reasoning traces before producing an answer, making inference expensive. Quantization is a natural way to cut this cost. However, aggressive compression breaks models in qualitatively different ways that require different solutions. We study full reasoning traces under 2-bit quantization and find two distinct failure modes: path-finding failure, where th",
+   "id": "arxiv:2606.02011",
+   "meta": {
+    "announce": "replace",
+    "categories": [
+     "cs.AI",
+     "cs.LG"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-evaluation",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 2.963,
+   "source": "arxiv",
+   "title": "Extreme Low-Bit Inference in Reasoning Models: Failure Modes and Targeted Recovery",
+   "topics": [
+    "agent-evaluation",
+    "reasoning-models"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2606.02011"
+  },
+  {
+   "abstract": "Agent security results are usually reported as a scanner run: a tool version, a target, and a pass or fail count. The scenario set, scoring rule, and run conditions are rarely pinned, so results cannot be compared or re-run. We present AgentOrdeal, a benchmark specified before it is implemented. Specification 1.0 defines a fixed battery of 91 security scenarios in six categories, a deterministic d",
+   "id": "arxiv:2612.25601",
+   "meta": {
+    "announce": "cross",
+    "categories": [
+     "cs.CR",
+     "cs.AI",
+     "cs.LG"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-evaluation",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 2.963,
+   "source": "arxiv",
+   "title": "AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents",
+   "topics": [
+    "agent-architecture",
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.25601"
+  },
+  {
+   "abstract": "Retrieval-augmented generation (RAG) enhances large language models (LLMs) by retrieving documents from an external corpus at inference time. When this corpus contains sensitive information, however, unprotected RAG systems are at risk of leaking private information. Prior work has introduced differential privacy (DP) guarantees for RAG, but only in single-query settings, which fall short of reali",
+   "id": "arxiv:2511.07637",
+   "meta": {
+    "announce": "replace-cross",
+    "categories": [
+     "cs.LG",
+     "cs.AI",
+     "cs.CR"
+    ]
+   },
+   "new": true,
+   "primary_topic": "retrieval",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 2.913,
+   "source": "arxiv",
+   "title": "Private-RAG: Answering Multiple Queries with LLMs while Keeping Your Data Differentially Private",
+   "topics": [
+    "retrieval"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2511.07637"
+  },
+  {
+   "abstract": "We present CageDroneRF (CDRF), a large-scale benchmark for Radio-Frequency (RF) drone detection and identification built from real-world captures and systematically generated synthetic variants. CDRF addresses the scarcity and limited diversity of existing RF datasets by coupling extensive raw recordings with a principled augmentation pipeline that (i)~precisely controls Signal-to-Noise Ratio (SNR",
+   "id": "arxiv:2601.03302",
+   "meta": {
+    "announce": "replace-cross",
+    "categories": [
+     "cs.CV",
+     "cs.AI",
+     "cs.RO"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-evaluation",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 2.913,
+   "source": "arxiv",
+   "title": "CageDroneRF: A Large-Scale RF Benchmark and Toolkit for Drone Perception",
+   "topics": [
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2601.03302"
+  },
+  {
+   "abstract": "Reasoning with complex, context-specific rules remains challenging for large language models (LLMs). In legal and policy settings, this manifests as deontic reasoning: applying explicit rules to case-specific facts to answer questions directly or indirectly regarding obligations, permissions, and prohibitions. Despite growing interest in reasoning benchmarks, long-context deontic reasoning grounde",
+   "id": "arxiv:2604.04443",
+   "meta": {
+    "announce": "replace",
+    "categories": [
+     "cs.CL"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-evaluation",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 2.913,
+   "source": "arxiv",
+   "title": "DeonticBench: A Benchmark for Reasoning over Rules",
+   "topics": [
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2604.04443"
+  },
+  {
+   "abstract": "While language models are expected to answer legitimate user requests and avoid assistance that could cause harm, the distinction between legitimate and harmful requests is not always clear. Many requests are dual-use: the same information can serve both benign and malicious purposes, and the user's intent may be unclear. In such cases, simply refusing or complying with a request is often insuffic",
+   "id": "arxiv:2607.02047",
+   "meta": {
+    "announce": "replace-cross",
+    "categories": [
+     "cs.CL",
+     "cs.AI"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-evaluation",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 2.913,
+   "source": "arxiv",
+   "title": "OpenSafeIntent: A Diagnostic Benchmark for Intent-Calibrated Safe Completion",
+   "topics": [
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2607.02047"
+  },
+  {
+   "abstract": "Retrieval-augmented generation (RAG), which augments large language model (LLM) generation with information retrieved from databases, has become a widely used approach for knowledge-intensive applications. Modern RAG systems, however, expose many configuration choices, such as retrieval indexes, model selections, and how models invoke retrieval. Each configuration yields a different trade-off betw",
+   "id": "arxiv:2608.03487",
+   "meta": {
+    "announce": "replace-cross",
+    "categories": [
+     "cs.DB",
+     "cs.AI",
+     "cs.IR"
+    ]
+   },
+   "new": true,
+   "primary_topic": "retrieval",
+   "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+   "score": 2.913,
+   "source": "arxiv",
+   "title": "RAG-Stack: Co-Optimizing RAG Serving Performance and Quality",
+   "topics": [
+    "retrieval"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2608.03487"
+  }
+ ],
+ "run": {
+  "repository": "incompleteog/projectboy",
+  "run_id": "50068198127",
+  "run_number": "1",
+  "sha": "867458115c4924a3e6b2b8717c7845ba95423353",
+  "workflow": "radar"
+ },
+ "sources": [
+  {
+   "items": 359,
+   "name": "arxiv:cs.AI",
+   "ok": true
+  },
+  {
+   "items": 166,
+   "name": "arxiv:cs.CL",
+   "ok": true
+  },
+  {
+   "items": 24,
+   "name": "arxiv:cs.MA",
+   "ok": true
+  },
+  {
+   "items": 2,
+   "name": "hn:LLM agent",
+   "ok": true
+  },
+  {
+   "items": 3,
+   "name": "hn:AI memory",
+   "ok": true
+  },
+  {
+   "items": 1,
+   "name": "hn:LLM evaluation",
+   "ok": true
+  },
+  {
+   "items": 7,
+   "name": "hn:local LLM",
+   "ok": true
+  },
+  {
+   "items": 1,
+   "name": "hn:RAG retrieval",
+   "ok": true
+  },
+  {
+   "items": 0,
+   "name": "hn:Model Context Protocol",
+   "ok": true
+  },
+  {
+   "items": 5,
+   "name": "hn:AI coding agent",
+   "ok": true
+  },
+  {
+   "items": 1,
+   "name": "hn:reasoning model",
+   "ok": true
+  },
+  {
+   "items": 10,
+   "name": "releases:ollama/ollama",
+   "ok": true
+  },
+  {
+   "items": 10,
+   "name": "releases:modelcontextprotocol/servers",
+   "ok": true
+  },
+  {
+   "items": 10,
+   "name": "releases:ggml-org/llama.cpp",
+   "ok": true
+  }
+ ],
+ "topics": [
+  {
+   "id": "agent-architecture",
+   "label": "AI Agent Architecture"
+  },
+  {
+   "id": "agent-memory",
+   "label": "Agent Memory & Context"
+  },
+  {
+   "id": "agent-evaluation",
+   "label": "Agent Evaluation & Reliability"
+  },
+  {
+   "id": "local-inference",
+   "label": "Local & Efficient Inference"
+  },
+  {
+   "id": "retrieval",
+   "label": "Retrieval & RAG"
+  },
+  {
+   "id": "mcp-tooling",
+   "label": "MCP & Tool Protocols"
+  },
+  {
+   "id": "coding-agents",
+   "label": "Coding & SE Agents"
+  },
+  {
+   "id": "reasoning-models",
+   "label": "Reasoning Models"
+  }
+ ],
+ "window_hours": 48
+}
