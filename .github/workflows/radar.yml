@@ -1,5 +1,11 @@
 name: radar
 on:
+  push:
+    paths:
+      - ".github/workflows/radar.yml"
+      - "radar/*.py"
+      - "radar/topics.json"
+      - "tests/**"
   schedule:
     - cron: "17 3 * * *"
   workflow_dispatch:
