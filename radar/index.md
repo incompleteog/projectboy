@@ -1,35 +1,38 @@
 # Night-shift radar digest
 
-Generated: 2026-12-17T13:50:19Z · fetched 599 · matched 170 · new 170 · kept 30
+Generated: 2026-12-18T09:39:57Z · fetched 747 · matched 209 · new 186 · kept 30
 
 ## AI Agent Architecture
-- [NEW] **Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation** (score 3.36, arxiv) — https://arxiv.org/abs/2612.26529
-- [NEW] **Multi-Agent Memory Inconsistency: Where Factual Conflicts Disappear in LLM Agents** (score 3.31, arxiv) — https://arxiv.org/abs/2611.22245
-- [NEW] **Calibrating Agentic LLMs for Clinical Prediction** (score 3.31, arxiv) — https://arxiv.org/abs/2612.25160
-- [NEW] **MarkovSim: an LLM Agent Harness with Bounded Context for Long-Horizon Computational Simulation** (score 3.21, arxiv) — https://arxiv.org/abs/2610.35349
-- [NEW] **AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics** (score 3.21, arxiv) — https://arxiv.org/abs/2612.25217
+- [NEW] **Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM** (score 5.19, hn) — https://openii.gs/
+- [seen] **Ask HN: What should one do to take back the control of his life?** (score 3.53, hn) — https://news.ycombinator.com/item?id=50934887
+- [NEW] **FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation** (score 3.38, arxiv) — https://arxiv.org/abs/2612.29424
+- [NEW] **Uncovering the Agentic Cost of Low-Rank Compression** (score 3.23, arxiv) — https://arxiv.org/abs/2612.27611
+- [NEW] **TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection** (score 3.23, arxiv) — https://arxiv.org/abs/2612.27680
+
+## Agent Memory & Context
+- [NEW] **Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems** (score 3.13, arxiv) — https://arxiv.org/abs/2612.28144
+- [NEW] **DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression** (score 3.13, arxiv) — https://arxiv.org/abs/2612.28907
 
 ## Agent Evaluation & Reliability
-- [NEW] **Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies** (score 3.36, arxiv) — https://arxiv.org/abs/2612.26367
-- [NEW] **BaLeQA: A Benchmark for Bangla Legal Question Answering** (score 3.31, arxiv) — https://arxiv.org/abs/2612.25477
-- [NEW] **From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation** (score 3.11, arxiv) — https://arxiv.org/abs/2612.25729
-- [NEW] **A Controlled Dialect-Aware Benchmark for Sri Lankan Tamil Low-Resource ASR** (score 3.11, arxiv) — https://arxiv.org/abs/2612.26525
-- [NEW] **Knowing How to Respond: Response-Strategy Alignment and LLM-as-a-Judge Reliability** (score 3.06, arxiv) — https://arxiv.org/abs/2612.26537
+- [NEW] **Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks** (score 3.43, arxiv) — https://arxiv.org/abs/2612.27710
+- [NEW] **Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability** (score 3.28, arxiv) — https://arxiv.org/abs/2612.27948
+- [NEW] **MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization** (score 3.13, arxiv) — https://arxiv.org/abs/2612.27619
+- [NEW] **Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery** (score 3.13, arxiv) — https://arxiv.org/abs/2612.27911
+- [NEW] **DECIDE Benchmark: Decision Evaluation in Calls** (score 3.13, arxiv) — https://arxiv.org/abs/2612.28106
 
 ## Local & Efficient Inference
-- [NEW] **Show HN: Dedalus Machines – Putting the E back in EC2** (score 10.07, hn) — https://news.ycombinator.com/item?id=50905886
-- [NEW] **BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents** (score 3.11, arxiv) — https://arxiv.org/abs/2612.26032
-- [NEW] **ReTree: Reusing Target-Scored Branches for Training-Free Speculative Decoding to Accelerate LLM Inference** (score 3.11, arxiv) — https://arxiv.org/abs/2612.26034
-- [NEW] **Ocyroe: Learning and Verifying Draft Trees for Long-Horizon Speculative Decoding** (score 3.11, arxiv) — https://arxiv.org/abs/2612.26162
+- [NEW] **Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression** (score 3.48, arxiv) — https://arxiv.org/abs/2612.27983
+- [NEW] **Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance** (score 3.13, arxiv) — https://arxiv.org/abs/2612.27635
+- [NEW] **LEAP: Zone-Aware MCTS for LLM Self-Speculative Decoding** (score 3.13, arxiv) — https://arxiv.org/abs/2612.28261
+- [NEW] **Evaluating the Potential of Small Language Models to Support Mathematics Education** (score 3.13, arxiv) — https://arxiv.org/abs/2612.28878
 
 ## Retrieval & RAG
-- [NEW] **Yachachiq-Yachakuq: Teacher-Student Transfer and Candidate Reranking for Puno Quechua ASR** (score 3.21, arxiv) — https://arxiv.org/abs/2612.25566
-- [NEW] **CMT-RAG: Complementary Memory Traces for Multi-turn Multi-hop RAG** (score 3.06, arxiv) — https://arxiv.org/abs/2607.26470
-- [NEW] **Private-RAG: Answering Multiple Queries with LLMs while Keeping Your Data Differentially Private** (score 2.91, arxiv) — https://arxiv.org/abs/2511.07637
-- [NEW] **RAG-Stack: Co-Optimizing RAG Serving Performance and Quality** (score 2.91, arxiv) — https://arxiv.org/abs/2608.03487
+- [NEW] **Faithful or Silent? Evaluating Retrieval Design and Abstention Behavior in Medical Retrieval-Augmented Generation** (score 3.43, arxiv) — https://arxiv.org/abs/2612.28091
+- [NEW] **QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation** (score 3.23, arxiv) — https://arxiv.org/abs/2612.28510
 
 ## Coding & SE Agents
-- [NEW] **3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?** (score 3.06, arxiv) — https://arxiv.org/abs/2612.25847
-
-## Reasoning Models
-- [NEW] **Video-HopChain: Multi-Hop Questions and Confidence-Gated Exploration for Video Reasoning Models** (score 3.06, arxiv) — https://arxiv.org/abs/2609.25773
+- [NEW] **Show HN: Whiteboard (YC W26) – code review for the 10k-line PR** (score 4.85, hn) — https://whiteboard.build/
+- [NEW] **GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements** (score 3.38, arxiv) — https://arxiv.org/abs/2612.28293
+- [NEW] **Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench** (score 3.23, hn) — https://www.impulselabs.ai/
+- [NEW] **SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents** (score 3.23, arxiv) — https://arxiv.org/abs/2612.29124
+- [NEW] **History-Aware and Scope-Constrained Skill Evolution for Coding Agents** (score 3.13, arxiv) — https://arxiv.org/abs/2612.28888
