@@ -1,38 +1,34 @@
 # Night-shift radar digest
 
-Generated: 2026-12-18T09:39:57Z · fetched 747 · matched 209 · new 186 · kept 30
+Generated: 2026-12-19T09:16:08Z · fetched 48 · matched 46 · new 16 · kept 30
 
 ## AI Agent Architecture
-- [NEW] **Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM** (score 5.19, hn) — https://openii.gs/
-- [seen] **Ask HN: What should one do to take back the control of his life?** (score 3.53, hn) — https://news.ycombinator.com/item?id=50934887
-- [NEW] **FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation** (score 3.38, arxiv) — https://arxiv.org/abs/2612.29424
-- [NEW] **Uncovering the Agentic Cost of Low-Rank Compression** (score 3.23, arxiv) — https://arxiv.org/abs/2612.27611
-- [NEW] **TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection** (score 3.23, arxiv) — https://arxiv.org/abs/2612.27680
+- [seen] **Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM** (score 5.28, hn) — https://openii.gs/
+- [seen] **Ask HN: What should one do to take back the control of his life?** (score 3.52, hn) — https://news.ycombinator.com/item?id=50934887
+- [NEW] **Show HN: Formal Verification for TypeScript** (score 2.26, hn) — https://news.ycombinator.com/item?id=50954111
+- [NEW] **As a swe what do you do in a year?** (score 2.19, hn) — https://news.ycombinator.com/item?id=50957580
+- [seen] **Show HN: OpenSpans – Open-source router for AI agent traces, in Rust** (score 2.16, hn) — https://github.com/openspans/openspans
 
 ## Agent Memory & Context
-- [NEW] **Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems** (score 3.13, arxiv) — https://arxiv.org/abs/2612.28144
-- [NEW] **DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression** (score 3.13, arxiv) — https://arxiv.org/abs/2612.28907
-
-## Agent Evaluation & Reliability
-- [NEW] **Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks** (score 3.43, arxiv) — https://arxiv.org/abs/2612.27710
-- [NEW] **Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability** (score 3.28, arxiv) — https://arxiv.org/abs/2612.27948
-- [NEW] **MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization** (score 3.13, arxiv) — https://arxiv.org/abs/2612.27619
-- [NEW] **Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery** (score 3.13, arxiv) — https://arxiv.org/abs/2612.27911
-- [NEW] **DECIDE Benchmark: Decision Evaluation in Calls** (score 3.13, arxiv) — https://arxiv.org/abs/2612.28106
+- [seen] **Eggshell – Agent memory as an incremental work cache, zero LLM calls (Lean 4)** (score 2.27, hn) — https://github.com/momonpya/eggshell
 
 ## Local & Efficient Inference
-- [NEW] **Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression** (score 3.48, arxiv) — https://arxiv.org/abs/2612.27983
-- [NEW] **Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance** (score 3.13, arxiv) — https://arxiv.org/abs/2612.27635
-- [NEW] **LEAP: Zone-Aware MCTS for LLM Self-Speculative Decoding** (score 3.13, arxiv) — https://arxiv.org/abs/2612.28261
-- [NEW] **Evaluating the Potential of Small Language Models to Support Mathematics Education** (score 3.13, arxiv) — https://arxiv.org/abs/2612.28878
+- [NEW] **ollama/ollama v0.40.25** (score 2.38, github-release) — https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0
+- [NEW] **ggml-org/llama.cpp b13502: CUDA: few-row MMQ for MXFP4 (#34768)** (score 2.38, github-release) — https://github.com/ggml-org/llama.cpp/releases/tag/b13502
+- [NEW] **ggml-org/llama.cpp b13501** (score 2.38, github-release) — https://github.com/ggml-org/llama.cpp/releases/tag/b13501
+- [NEW] **ggml-org/llama.cpp b13499** (score 2.35, github-release) — https://github.com/ggml-org/llama.cpp/releases/tag/b13499
+- [NEW] **ggml-org/llama.cpp b13494** (score 2.35, github-release) — https://github.com/ggml-org/llama.cpp/releases/tag/b13494
 
-## Retrieval & RAG
-- [NEW] **Faithful or Silent? Evaluating Retrieval Design and Abstention Behavior in Medical Retrieval-Augmented Generation** (score 3.43, arxiv) — https://arxiv.org/abs/2612.28091
-- [NEW] **QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation** (score 3.23, arxiv) — https://arxiv.org/abs/2612.28510
+## MCP & Tool Protocols
+- [seen] **modelcontextprotocol/servers v2.9.0** (score 2.27, github-release) — https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0
+- [seen] **modelcontextprotocol/servers v2.0.0** (score 1.98, github-release) — https://github.com/modelcontextprotocol/servers/releases/tag/v2.0.0
+- [seen] **modelcontextprotocol/servers v2.1.0** (score 1.98, github-release) — https://github.com/modelcontextprotocol/servers/releases/tag/v2.1.0
+- [seen] **modelcontextprotocol/servers v2.2.0** (score 1.98, github-release) — https://github.com/modelcontextprotocol/servers/releases/tag/v2.2.0
+- [seen] **modelcontextprotocol/servers v2.3.0** (score 1.98, github-release) — https://github.com/modelcontextprotocol/servers/releases/tag/v2.3.0
 
 ## Coding & SE Agents
-- [NEW] **Show HN: Whiteboard (YC W26) – code review for the 10k-line PR** (score 4.85, hn) — https://whiteboard.build/
-- [NEW] **GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements** (score 3.38, arxiv) — https://arxiv.org/abs/2612.28293
-- [NEW] **Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench** (score 3.23, hn) — https://www.impulselabs.ai/
-- [NEW] **SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents** (score 3.23, arxiv) — https://arxiv.org/abs/2612.29124
-- [NEW] **History-Aware and Scope-Constrained Skill Evolution for Coding Agents** (score 3.13, arxiv) — https://arxiv.org/abs/2612.28888
+- [seen] **Show HN: Whiteboard (YC W26) – code review for the 10k-line PR** (score 6.02, hn) — https://whiteboard.build/
+- [seen] **Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench** (score 3.21, hn) — https://www.impulselabs.ai/
+- [seen] **Show HN: Omnimodal harness to increase the bandwidth of human-agent interaction** (score 2.23, hn) — https://github.com/Bicycle-HQ/bicycle-app
+- [seen] **Muxlio: Durable orchestration for mixing AI coding agents with shell commands** (score 2.16, hn) — https://github.com/Muxlio/muxlio
+- [seen] **Show HN: watchdog.io ~ BYOB analytics because I got tired of paying per event** (score 2.13, hn) — https://watchdog.io/blog/watchdog

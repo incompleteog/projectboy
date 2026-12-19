@@ -13,6 +13,13 @@
    "generated_at": "2026-12-18T09:39:57Z",
    "kept": 30,
    "new": 186
+  },
+  {
+   "date": "2026-12-19",
+   "fetched": 48,
+   "generated_at": "2026-12-19T09:16:08Z",
+   "kept": 30,
+   "new": 16
   }
  ],
  "seen": {
@@ -316,6 +323,16 @@
   "gh:ggml-org/llama.cpp@b13456": "2026-12-18T09:39:57Z",
   "gh:ggml-org/llama.cpp@b13457: ggml-hrx: NORM, ROPE, GET_ROWS, SOFTMAX (#34244)": "2026-12-18T09:39:57Z",
   "gh:ggml-org/llama.cpp@b13458: ggml-hrx: statically link runtime and Loom compiler from source (#34843)": "2026-12-18T09:39:57Z",
+  "gh:ggml-org/llama.cpp@b13490": "2026-12-19T09:16:08Z",
+  "gh:ggml-org/llama.cpp@b13491": "2026-12-19T09:16:08Z",
+  "gh:ggml-org/llama.cpp@b13492": "2026-12-19T09:16:08Z",
+  "gh:ggml-org/llama.cpp@b13493: sycl : support add() ut for f16_fp32 to fix the ut crash (#34567)": "2026-12-19T09:16:08Z",
+  "gh:ggml-org/llama.cpp@b13494": "2026-12-19T09:16:08Z",
+  "gh:ggml-org/llama.cpp@b13495": "2026-12-19T09:16:08Z",
+  "gh:ggml-org/llama.cpp@b13496: mtmd : write the video buffer to ffmpeg in chunks (#34199)": "2026-12-19T09:16:08Z",
+  "gh:ggml-org/llama.cpp@b13499": "2026-12-19T09:16:08Z",
+  "gh:ggml-org/llama.cpp@b13501": "2026-12-19T09:16:08Z",
+  "gh:ggml-org/llama.cpp@b13502: CUDA: few-row MMQ for MXFP4 (#34768)": "2026-12-19T09:16:08Z",
   "gh:modelcontextprotocol/servers@v1.0.0": "2026-12-17T13:50:19Z",
   "gh:modelcontextprotocol/servers@v2.0.0": "2026-12-17T13:50:19Z",
   "gh:modelcontextprotocol/servers@v2.1.0": "2026-12-17T13:50:19Z",
@@ -341,6 +358,7 @@
   "gh:ollama/ollama@v0.40.24-rc0: model/renderers: support MolmoWeb2 browser actions (#20604)": "2026-12-18T09:39:57Z",
   "gh:ollama/ollama@v0.40.24-rc1: server: abort interrupted cloud responses after gin recovery (#20566)": "2026-12-18T09:39:57Z",
   "gh:ollama/ollama@v0.40.24-rc2": "2026-12-18T09:39:57Z",
+  "gh:ollama/ollama@v0.40.25": "2026-12-19T09:16:08Z",
   "hn:50904890": "2026-12-17T13:50:19Z",
   "hn:50905358": "2026-12-17T13:50:19Z",
   "hn:50905886": "2026-12-17T13:50:19Z",
@@ -364,6 +382,7 @@
   "hn:50936258": "2026-12-18T09:39:57Z",
   "hn:50936289": "2026-12-18T09:39:57Z",
   "hn:50936318": "2026-12-18T09:39:57Z",
+  "hn:50936654": "2026-12-19T09:16:08Z",
   "hn:50936869": "2026-12-18T09:39:57Z",
   "hn:50937849": "2026-12-18T09:39:57Z",
   "hn:50937887": "2026-12-18T09:39:57Z",
@@ -371,8 +390,12 @@
   "hn:50939015": "2026-12-18T09:39:57Z",
   "hn:50940719": "2026-12-18T09:39:57Z",
   "hn:50941287": "2026-12-18T09:39:57Z",
-  "hn:50944471": "2026-12-18T09:39:57Z"
+  "hn:50944471": "2026-12-18T09:39:57Z",
+  "hn:50950890": "2026-12-19T09:16:08Z",
+  "hn:50954111": "2026-12-19T09:16:08Z",
+  "hn:50957580": "2026-12-19T09:16:08Z",
+  "hn:50960392": "2026-12-19T09:16:08Z"
  },
- "updated_at": "2026-12-18T09:39:57Z",
+ "updated_at": "2026-12-19T09:16:08Z",
  "version": 1
 }
