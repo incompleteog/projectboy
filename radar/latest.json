@@ -1,13 +1,13 @@
 {
  "counts": {
-  "fetched": 48,
-  "kept": 30,
-  "matched": 46,
-  "new": 16,
-  "unique": 46
+  "fetched": 38,
+  "kept": 25,
+  "matched": 37,
+  "new": 14,
+  "unique": 37
  },
  "errors": [],
- "generated_at": "2026-12-19T09:16:08Z",
+ "generated_at": "2026-12-20T09:25:44Z",
  "history": [
   {
    "date": "2026-12-17",
@@ -29,282 +29,247 @@
    "generated_at": "2026-12-19T09:16:08Z",
    "kept": 30,
    "new": 16
+  },
+  {
+   "date": "2026-12-20",
+   "fetched": 38,
+   "generated_at": "2026-12-20T09:25:44Z",
+   "kept": 25,
+   "new": 14
   }
  ],
  "items": [
   {
    "abstract": "",
-   "id": "hn:50941287",
+   "id": "hn:50967147",
    "meta": {
-    "comments": 34,
-    "hn_url": "https://news.ycombinator.com/item?id=50941287",
-    "points": 62,
+    "comments": 30,
+    "hn_url": "https://news.ycombinator.com/item?id=50967147",
+    "points": 104,
     "topic": "coding-agents"
    },
-   "new": false,
+   "new": true,
    "primary_topic": "coding-agents",
-   "published": "2026-12-17T19:35:30Z",
-   "score": 6.023,
+   "published": "2026-12-19T16:58:16Z",
+   "score": 7.591,
    "source": "hn",
-   "title": "Show HN: Whiteboard (YC W26) \u2013 code review for the 10k-line PR",
+   "title": "Google releases an open-source tool that reduces coding agent token usage",
    "topics": [
     "coding-agents"
    ],
    "triage": "read",
-   "url": "https://whiteboard.build/"
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
   },
   {
    "abstract": "",
-   "id": "hn:50936289",
+   "id": "gh:ggml-org/llama.cpp@b13534",
    "meta": {
-    "comments": 18,
-    "hn_url": "https://news.ycombinator.com/item?id=50936289",
-    "points": 64,
-    "topic": "agent-architecture"
-   },
-   "new": false,
-   "primary_topic": "agent-architecture",
-   "published": "2026-12-17T14:31:16Z",
-   "score": 5.282,
-   "source": "hn",
-   "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-   "topics": [
-    "agent-architecture"
-   ],
-   "triage": "read",
-   "url": "https://openii.gs/"
-  },
-  {
-   "abstract": "",
-   "id": "hn:50934887",
-   "meta": {
-    "comments": 23,
-    "hn_url": "https://news.ycombinator.com/item?id=50934887",
-    "points": 14,
-    "topic": "agent-architecture"
-   },
-   "new": false,
-   "primary_topic": "agent-architecture",
-   "published": "2026-12-17T12:40:55Z",
-   "score": 3.524,
-   "source": "hn",
-   "title": "Ask HN: What should one do to take back the control of his life?",
-   "topics": [
-    "agent-architecture"
-   ],
-   "triage": "skim",
-   "url": "https://news.ycombinator.com/item?id=50934887"
-  },
-  {
-   "abstract": "",
-   "id": "hn:50936869",
-   "meta": {
-    "comments": 3,
-    "hn_url": "https://news.ycombinator.com/item?id=50936869",
-    "points": 31,
-    "topic": "coding-agents"
-   },
-   "new": false,
-   "primary_topic": "coding-agents",
-   "published": "2026-12-17T15:08:05Z",
-   "score": 3.214,
-   "source": "hn",
-   "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
-   "topics": [
-    "coding-agents"
-   ],
-   "triage": "skim",
-   "url": "https://www.impulselabs.ai/"
-  },
-  {
-   "abstract": "",
-   "id": "gh:ollama/ollama@v0.40.25",
-   "meta": {
-    "repo": "ollama/ollama",
+    "repo": "ggml-org/llama.cpp",
     "topic": "local-inference"
    },
    "new": true,
    "primary_topic": "local-inference",
-   "published": "2026-12-19T09:09:59Z",
+   "published": "2026-12-20T09:25:04Z",
    "score": 2.38,
    "source": "github-release",
-   "title": "ollama/ollama v0.40.25",
+   "title": "ggml-org/llama.cpp b13534",
    "topics": [
     "local-inference"
    ],
    "triage": "low",
-   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0"
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13534"
   },
   {
    "abstract": "",
-   "id": "gh:ggml-org/llama.cpp@b13502: CUDA: few-row MMQ for MXFP4 (#34768)",
+   "id": "gh:ggml-org/llama.cpp@b13533",
    "meta": {
     "repo": "ggml-org/llama.cpp",
     "topic": "local-inference"
    },
    "new": true,
    "primary_topic": "local-inference",
-   "published": "2026-12-19T08:54:49Z",
+   "published": "2026-12-20T09:09:57Z",
    "score": 2.379,
    "source": "github-release",
-   "title": "ggml-org/llama.cpp b13502: CUDA: few-row MMQ for MXFP4 (#34768)",
+   "title": "ggml-org/llama.cpp b13533",
    "topics": [
     "local-inference"
    ],
    "triage": "low",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13502"
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13533"
   },
   {
    "abstract": "",
-   "id": "gh:ggml-org/llama.cpp@b13501",
+   "id": "gh:ggml-org/llama.cpp@b13532",
    "meta": {
     "repo": "ggml-org/llama.cpp",
     "topic": "local-inference"
    },
    "new": true,
    "primary_topic": "local-inference",
-   "published": "2026-12-19T08:54:07Z",
+   "published": "2026-12-20T08:54:16Z",
    "score": 2.378,
    "source": "github-release",
-   "title": "ggml-org/llama.cpp b13501",
+   "title": "ggml-org/llama.cpp b13532",
    "topics": [
     "local-inference"
    ],
    "triage": "low",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13501"
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13532"
   },
   {
    "abstract": "",
-   "id": "gh:ggml-org/llama.cpp@b13499",
+   "id": "gh:ggml-org/llama.cpp@b13531",
    "meta": {
     "repo": "ggml-org/llama.cpp",
     "topic": "local-inference"
    },
    "new": true,
    "primary_topic": "local-inference",
-   "published": "2026-12-19T02:58:51Z",
-   "score": 2.354,
+   "published": "2026-12-20T08:42:11Z",
+   "score": 2.377,
    "source": "github-release",
-   "title": "ggml-org/llama.cpp b13499",
+   "title": "ggml-org/llama.cpp b13531",
    "topics": [
     "local-inference"
    ],
    "triage": "low",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13499"
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13531"
   },
   {
    "abstract": "",
-   "id": "gh:ggml-org/llama.cpp@b13494",
+   "id": "gh:ggml-org/llama.cpp@b13530",
    "meta": {
     "repo": "ggml-org/llama.cpp",
     "topic": "local-inference"
    },
    "new": true,
    "primary_topic": "local-inference",
-   "published": "2026-12-19T02:33:53Z",
-   "score": 2.352,
+   "published": "2026-12-20T08:22:59Z",
+   "score": 2.376,
    "source": "github-release",
-   "title": "ggml-org/llama.cpp b13494",
+   "title": "ggml-org/llama.cpp b13530",
    "topics": [
     "local-inference"
    ],
    "triage": "low",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13494"
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13530"
   },
   {
    "abstract": "",
-   "id": "gh:ggml-org/llama.cpp@b13492",
+   "id": "gh:ggml-org/llama.cpp@b13529",
    "meta": {
     "repo": "ggml-org/llama.cpp",
     "topic": "local-inference"
    },
    "new": true,
    "primary_topic": "local-inference",
-   "published": "2026-12-19T01:53:47Z",
-   "score": 2.349,
+   "published": "2026-12-20T08:07:13Z",
+   "score": 2.375,
    "source": "github-release",
-   "title": "ggml-org/llama.cpp b13492",
+   "title": "ggml-org/llama.cpp b13529",
    "topics": [
     "local-inference"
    ],
    "triage": "low",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13492"
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13529"
   },
   {
    "abstract": "",
-   "id": "gh:ggml-org/llama.cpp@b13491",
+   "id": "gh:ggml-org/llama.cpp@b13528",
    "meta": {
     "repo": "ggml-org/llama.cpp",
     "topic": "local-inference"
    },
    "new": true,
    "primary_topic": "local-inference",
-   "published": "2026-12-19T01:39:00Z",
-   "score": 2.348,
+   "published": "2026-12-20T07:06:15Z",
+   "score": 2.37,
    "source": "github-release",
-   "title": "ggml-org/llama.cpp b13491",
+   "title": "ggml-org/llama.cpp b13528",
    "topics": [
     "local-inference"
    ],
    "triage": "low",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13491"
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13528"
   },
   {
    "abstract": "",
-   "id": "gh:ggml-org/llama.cpp@b13496: mtmd : write the video buffer to ffmpeg in chunks (#34199)",
+   "id": "gh:ggml-org/llama.cpp@b13527",
    "meta": {
     "repo": "ggml-org/llama.cpp",
     "topic": "local-inference"
    },
    "new": true,
    "primary_topic": "local-inference",
-   "published": "2026-12-18T22:46:02Z",
-   "score": 2.336,
+   "published": "2026-12-20T06:41:51Z",
+   "score": 2.369,
    "source": "github-release",
-   "title": "ggml-org/llama.cpp b13496: mtmd : write the video buffer to ffmpeg in chunks (#34199)",
+   "title": "ggml-org/llama.cpp b13527",
    "topics": [
     "local-inference"
    ],
    "triage": "low",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13496"
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13527"
   },
   {
    "abstract": "",
-   "id": "gh:ggml-org/llama.cpp@b13495",
+   "id": "gh:ggml-org/llama.cpp@b13537",
    "meta": {
     "repo": "ggml-org/llama.cpp",
     "topic": "local-inference"
    },
    "new": true,
    "primary_topic": "local-inference",
-   "published": "2026-12-18T22:27:55Z",
-   "score": 2.335,
+   "published": "2026-12-20T01:31:52Z",
+   "score": 2.347,
    "source": "github-release",
-   "title": "ggml-org/llama.cpp b13495",
+   "title": "ggml-org/llama.cpp b13537",
    "topics": [
     "local-inference"
    ],
    "triage": "low",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13495"
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13537"
   },
   {
    "abstract": "",
-   "id": "gh:ggml-org/llama.cpp@b13493: sycl : support add() ut for f16_fp32 to fix the ut crash (#34567)",
+   "id": "gh:ggml-org/llama.cpp@b13535: mtmd : transfer embeddings directly to llama_batch_ext (#35055)",
    "meta": {
     "repo": "ggml-org/llama.cpp",
     "topic": "local-inference"
    },
    "new": true,
    "primary_topic": "local-inference",
-   "published": "2026-12-18T22:20:40Z",
-   "score": 2.334,
+   "published": "2026-12-20T00:32:33Z",
+   "score": 2.343,
    "source": "github-release",
-   "title": "ggml-org/llama.cpp b13493: sycl : support add() ut for f16_fp32 to fix the ut crash (#34567)",
+   "title": "ggml-org/llama.cpp b13535: mtmd : transfer embeddings directly to llama_batch_ext (#35055)",
    "topics": [
     "local-inference"
    ],
    "triage": "low",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13493"
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13535"
+  },
+  {
+   "abstract": "",
+   "id": "hn:50954111",
+   "meta": {
+    "comments": 2,
+    "hn_url": "https://news.ycombinator.com/item?id=50954111",
+    "points": 9,
+    "topic": "agent-architecture"
+   },
+   "new": false,
+   "primary_topic": "agent-architecture",
+   "published": "2026-12-18T17:03:08Z",
+   "score": 2.292,
+   "source": "hn",
+   "title": "Show HN: Formal Verification for TypeScript",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "low",
+   "url": "https://news.ycombinator.com/item?id=50954111"
   },
   {
    "abstract": "",
@@ -316,7 +281,7 @@
    "new": false,
    "primary_topic": "mcp-tooling",
    "published": "2026-12-18T07:16:33Z",
-   "score": 2.272,
+   "score": 2.171,
    "source": "github-release",
    "title": "modelcontextprotocol/servers v2.9.0",
    "topics": [
@@ -324,70 +289,6 @@
    ],
    "triage": "low",
    "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0"
-  },
-  {
-   "abstract": "",
-   "id": "hn:50944471",
-   "meta": {
-    "comments": 2,
-    "hn_url": "https://news.ycombinator.com/item?id=50944471",
-    "points": 4,
-    "topic": "agent-architecture"
-   },
-   "new": false,
-   "primary_topic": "agent-memory",
-   "published": "2026-12-17T23:17:47Z",
-   "score": 2.268,
-   "source": "hn",
-   "title": "Eggshell \u2013 Agent memory as an incremental work cache, zero LLM calls (Lean 4)",
-   "topics": [
-    "agent-memory",
-    "agent-architecture"
-   ],
-   "triage": "low",
-   "url": "https://github.com/momonpya/eggshell"
-  },
-  {
-   "abstract": "",
-   "id": "hn:50954111",
-   "meta": {
-    "comments": 1,
-    "hn_url": "https://news.ycombinator.com/item?id=50954111",
-    "points": 7,
-    "topic": "agent-architecture"
-   },
-   "new": true,
-   "primary_topic": "agent-architecture",
-   "published": "2026-12-18T17:03:08Z",
-   "score": 2.262,
-   "source": "hn",
-   "title": "Show HN: Formal Verification for TypeScript",
-   "topics": [
-    "agent-architecture"
-   ],
-   "triage": "low",
-   "url": "https://news.ycombinator.com/item?id=50954111"
-  },
-  {
-   "abstract": "",
-   "id": "hn:50937887",
-   "meta": {
-    "comments": 4,
-    "hn_url": "https://news.ycombinator.com/item?id=50937887",
-    "points": 5,
-    "topic": "coding-agents"
-   },
-   "new": false,
-   "primary_topic": "coding-agents",
-   "published": "2026-12-17T16:03:12Z",
-   "score": 2.228,
-   "source": "hn",
-   "title": "Show HN: Omnimodal harness to increase the bandwidth of human-agent interaction",
-   "topics": [
-    "coding-agents"
-   ],
-   "triage": "low",
-   "url": "https://github.com/Bicycle-HQ/bicycle-app"
   },
   {
    "abstract": "",
@@ -399,10 +300,10 @@
     "points": 1,
     "topic": "agent-architecture"
    },
-   "new": true,
+   "new": false,
    "primary_topic": "agent-architecture",
    "published": "2026-12-18T21:30:09Z",
-   "score": 2.191,
+   "score": 2.09,
    "source": "hn",
    "title": "As a swe what do you do in a year?",
    "topics": [
@@ -413,130 +314,45 @@
   },
   {
    "abstract": "",
-   "id": "hn:50936318",
-   "meta": {
-    "categories": [],
-    "comments": 2,
-    "hn_url": "https://news.ycombinator.com/item?id=50936318",
-    "points": 6,
-    "topic": "agent-architecture"
-   },
-   "new": false,
-   "primary_topic": "agent-architecture",
-   "published": "2026-12-17T14:33:08Z",
-   "score": 2.162,
-   "source": "hn",
-   "title": "Show HN: OpenSpans \u2013 Open-source router for AI agent traces, in Rust",
-   "topics": [
-    "agent-architecture"
-   ],
-   "triage": "low",
-   "url": "https://github.com/openspans/openspans"
-  },
-  {
-   "abstract": "",
-   "id": "hn:50940719",
+   "id": "hn:50971546",
    "meta": {
     "comments": 0,
-    "hn_url": "https://news.ycombinator.com/item?id=50940719",
-    "points": 8,
-    "topic": "coding-agents"
-   },
-   "new": false,
-   "primary_topic": "coding-agents",
-   "published": "2026-12-17T18:59:04Z",
-   "score": 2.16,
-   "source": "hn",
-   "title": "Muxlio: Durable orchestration for mixing AI coding agents with shell commands",
-   "topics": [
-    "coding-agents"
-   ],
-   "triage": "low",
-   "url": "https://github.com/Muxlio/muxlio"
-  },
-  {
-   "abstract": "",
-   "id": "hn:50936258",
-   "meta": {
-    "comments": 3,
-    "hn_url": "https://news.ycombinator.com/item?id=50936258",
-    "points": 4,
-    "topic": "coding-agents"
-   },
-   "new": false,
-   "primary_topic": "coding-agents",
-   "published": "2026-12-17T14:29:41Z",
-   "score": 2.132,
-   "source": "hn",
-   "title": "Show HN: watchdog.io ~ BYOB analytics because I got tired of paying per event",
-   "topics": [
-    "coding-agents"
-   ],
-   "triage": "low",
-   "url": "https://watchdog.io/blog/watchdog"
-  },
-  {
-   "abstract": "",
-   "id": "hn:50939015",
-   "meta": {
-    "comments": 2,
-    "hn_url": "https://news.ycombinator.com/item?id=50939015",
+    "hn_url": "https://news.ycombinator.com/item?id=50971546",
     "points": 3,
-    "topic": "coding-agents"
-   },
-   "new": false,
-   "primary_topic": "coding-agents",
-   "published": "2026-12-17T17:16:13Z",
-   "score": 2.053,
-   "source": "hn",
-   "title": "Show HN: Sudoer \u2013 a Vim-first IDE built around agent CLIs and actor-driven flows",
-   "topics": [
-    "coding-agents"
-   ],
-   "triage": "low",
-   "url": "https://coderats.llc/"
-  },
-  {
-   "abstract": "",
-   "id": "hn:50936654",
-   "meta": {
-    "comments": 1,
-    "hn_url": "https://news.ycombinator.com/item?id=50936654",
-    "points": 3,
-    "topic": "coding-agents"
+    "topic": "reasoning-models"
    },
    "new": true,
-   "primary_topic": "coding-agents",
-   "published": "2026-12-17T14:55:13Z",
-   "score": 1.994,
+   "primary_topic": "reasoning-models",
+   "published": "2026-12-19T23:36:36Z",
+   "score": 2.079,
    "source": "hn",
-   "title": "Show HN: Dockazor \u2013 a Mac app to run coding agents in parallel",
+   "title": "Tell HN: Experiment in untokenized models \u2013. looking for volunteers",
    "topics": [
-    "coding-agents"
+    "reasoning-models"
    ],
    "triage": "low",
-   "url": "https://www.dockazor.com/"
+   "url": "https://news.ycombinator.com/item?id=50971546"
   },
   {
    "abstract": "",
-   "id": "hn:50938698",
+   "id": "hn:50971402",
    "meta": {
     "comments": 0,
-    "hn_url": "https://news.ycombinator.com/item?id=50938698",
-    "points": 4,
+    "hn_url": "https://news.ycombinator.com/item?id=50971402",
+    "points": 3,
     "topic": "agent-architecture"
    },
-   "new": false,
+   "new": true,
    "primary_topic": "agent-architecture",
-   "published": "2026-12-17T16:54:21Z",
-   "score": 1.992,
+   "published": "2026-12-19T23:22:23Z",
+   "score": 2.078,
    "source": "hn",
-   "title": "LoopMask: Frontier Agents Find a Better Algorithm for Circuit Discovery in LLMs",
+   "title": "OpenLife: Toward Open-World Artificial Life with Autonomous LLM Agents",
    "topics": [
     "agent-architecture"
    ],
    "triage": "low",
-   "url": "https://dmodel.ai/loopmask/"
+   "url": "https://direct.mit.edu/isal/proceedings/isal2026/38/110/138198"
   },
   {
    "abstract": "",
@@ -632,13 +448,89 @@
    ],
    "triage": "low",
    "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.4.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.5.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-11-27T21:07:33Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.5.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.5.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.6.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-11-27T09:58:10Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.6.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.7.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-12-05T09:08:24Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.7.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.8.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-12-11T08:00:33Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.8.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0"
   }
  ],
  "run": {
   "repository": "incompleteog/projectboy",
-  "run_id": "50469661740",
-  "run_number": "3",
-  "sha": "22b29ab16f41c75f37d983fd2455cdf33c72219e",
+  "run_id": "50607377399",
+  "run_number": "4",
+  "sha": "e5b66a4f3f77e27d8809d92077bd3bd2178a0c07",
   "workflow": "radar"
  },
  "sources": [
@@ -658,12 +550,12 @@
    "ok": true
   },
   {
-   "items": 7,
+   "items": 3,
    "name": "hn:LLM agent",
    "ok": true
   },
   {
-   "items": 2,
+   "items": 1,
    "name": "hn:AI memory",
    "ok": true
   },
@@ -688,12 +580,12 @@
    "ok": true
   },
   {
-   "items": 7,
+   "items": 1,
    "name": "hn:AI coding agent",
    "ok": true
   },
   {
-   "items": 0,
+   "items": 1,
    "name": "hn:reasoning model",
    "ok": true
   },

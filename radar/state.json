@@ -20,6 +20,13 @@
    "generated_at": "2026-12-19T09:16:08Z",
    "kept": 30,
    "new": 16
+  },
+  {
+   "date": "2026-12-20",
+   "fetched": 38,
+   "generated_at": "2026-12-20T09:25:44Z",
+   "kept": 25,
+   "new": 14
   }
  ],
  "seen": {
@@ -333,6 +340,16 @@
   "gh:ggml-org/llama.cpp@b13499": "2026-12-19T09:16:08Z",
   "gh:ggml-org/llama.cpp@b13501": "2026-12-19T09:16:08Z",
   "gh:ggml-org/llama.cpp@b13502: CUDA: few-row MMQ for MXFP4 (#34768)": "2026-12-19T09:16:08Z",
+  "gh:ggml-org/llama.cpp@b13527": "2026-12-20T09:25:44Z",
+  "gh:ggml-org/llama.cpp@b13528": "2026-12-20T09:25:44Z",
+  "gh:ggml-org/llama.cpp@b13529": "2026-12-20T09:25:44Z",
+  "gh:ggml-org/llama.cpp@b13530": "2026-12-20T09:25:44Z",
+  "gh:ggml-org/llama.cpp@b13531": "2026-12-20T09:25:44Z",
+  "gh:ggml-org/llama.cpp@b13532": "2026-12-20T09:25:44Z",
+  "gh:ggml-org/llama.cpp@b13533": "2026-12-20T09:25:44Z",
+  "gh:ggml-org/llama.cpp@b13534": "2026-12-20T09:25:44Z",
+  "gh:ggml-org/llama.cpp@b13535: mtmd : transfer embeddings directly to llama_batch_ext (#35055)": "2026-12-20T09:25:44Z",
+  "gh:ggml-org/llama.cpp@b13537": "2026-12-20T09:25:44Z",
   "gh:modelcontextprotocol/servers@v1.0.0": "2026-12-17T13:50:19Z",
   "gh:modelcontextprotocol/servers@v2.0.0": "2026-12-17T13:50:19Z",
   "gh:modelcontextprotocol/servers@v2.1.0": "2026-12-17T13:50:19Z",
@@ -359,6 +376,7 @@
   "gh:ollama/ollama@v0.40.24-rc1: server: abort interrupted cloud responses after gin recovery (#20566)": "2026-12-18T09:39:57Z",
   "gh:ollama/ollama@v0.40.24-rc2": "2026-12-18T09:39:57Z",
   "gh:ollama/ollama@v0.40.25": "2026-12-19T09:16:08Z",
+  "gh:ollama/ollama@v0.40.25-rc0: Add muse-glimmer-1.5 (#20680)": "2026-12-20T09:25:44Z",
   "hn:50904890": "2026-12-17T13:50:19Z",
   "hn:50905358": "2026-12-17T13:50:19Z",
   "hn:50905886": "2026-12-17T13:50:19Z",
@@ -394,8 +412,11 @@
   "hn:50950890": "2026-12-19T09:16:08Z",
   "hn:50954111": "2026-12-19T09:16:08Z",
   "hn:50957580": "2026-12-19T09:16:08Z",
-  "hn:50960392": "2026-12-19T09:16:08Z"
+  "hn:50960392": "2026-12-19T09:16:08Z",
+  "hn:50967147": "2026-12-20T09:25:44Z",
+  "hn:50971402": "2026-12-20T09:25:44Z",
+  "hn:50971546": "2026-12-20T09:25:44Z"
  },
- "updated_at": "2026-12-19T09:16:08Z",
+ "updated_at": "2026-12-20T09:25:44Z",
  "version": 1
 }

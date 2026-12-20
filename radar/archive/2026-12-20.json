@@ -1,0 +1,643 @@
+{
+ "counts": {
+  "fetched": 38,
+  "kept": 25,
+  "matched": 37,
+  "new": 14,
+  "unique": 37
+ },
+ "errors": [],
+ "generated_at": "2026-12-20T09:25:44Z",
+ "history": [
+  {
+   "date": "2026-12-17",
+   "fetched": 599,
+   "generated_at": "2026-12-17T13:50:19Z",
+   "kept": 30,
+   "new": 170
+  },
+  {
+   "date": "2026-12-18",
+   "fetched": 747,
+   "generated_at": "2026-12-18T09:39:57Z",
+   "kept": 30,
+   "new": 186
+  },
+  {
+   "date": "2026-12-19",
+   "fetched": 48,
+   "generated_at": "2026-12-19T09:16:08Z",
+   "kept": 30,
+   "new": 16
+  },
+  {
+   "date": "2026-12-20",
+   "fetched": 38,
+   "generated_at": "2026-12-20T09:25:44Z",
+   "kept": 25,
+   "new": 14
+  }
+ ],
+ "items": [
+  {
+   "abstract": "",
+   "id": "hn:50967147",
+   "meta": {
+    "comments": 30,
+    "hn_url": "https://news.ycombinator.com/item?id=50967147",
+    "points": 104,
+    "topic": "coding-agents"
+   },
+   "new": true,
+   "primary_topic": "coding-agents",
+   "published": "2026-12-19T16:58:16Z",
+   "score": 7.591,
+   "source": "hn",
+   "title": "Google releases an open-source tool that reduces coding agent token usage",
+   "topics": [
+    "coding-agents"
+   ],
+   "triage": "read",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13534",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-20T09:25:04Z",
+   "score": 2.38,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13534",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13534"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13533",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-20T09:09:57Z",
+   "score": 2.379,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13533",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13533"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13532",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-20T08:54:16Z",
+   "score": 2.378,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13532",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13532"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13531",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-20T08:42:11Z",
+   "score": 2.377,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13531",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13531"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13530",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-20T08:22:59Z",
+   "score": 2.376,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13530",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13530"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13529",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-20T08:07:13Z",
+   "score": 2.375,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13529",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13529"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13528",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-20T07:06:15Z",
+   "score": 2.37,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13528",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13528"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13527",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-20T06:41:51Z",
+   "score": 2.369,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13527",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13527"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13537",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-20T01:31:52Z",
+   "score": 2.347,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13537",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13537"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13535: mtmd : transfer embeddings directly to llama_batch_ext (#35055)",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-20T00:32:33Z",
+   "score": 2.343,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13535: mtmd : transfer embeddings directly to llama_batch_ext (#35055)",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13535"
+  },
+  {
+   "abstract": "",
+   "id": "hn:50954111",
+   "meta": {
+    "comments": 2,
+    "hn_url": "https://news.ycombinator.com/item?id=50954111",
+    "points": 9,
+    "topic": "agent-architecture"
+   },
+   "new": false,
+   "primary_topic": "agent-architecture",
+   "published": "2026-12-18T17:03:08Z",
+   "score": 2.292,
+   "source": "hn",
+   "title": "Show HN: Formal Verification for TypeScript",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "low",
+   "url": "https://news.ycombinator.com/item?id=50954111"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.9.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-12-18T07:16:33Z",
+   "score": 2.171,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.9.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0"
+  },
+  {
+   "abstract": "",
+   "id": "hn:50957580",
+   "meta": {
+    "categories": [],
+    "comments": 4,
+    "hn_url": "https://news.ycombinator.com/item?id=50957580",
+    "points": 1,
+    "topic": "agent-architecture"
+   },
+   "new": false,
+   "primary_topic": "agent-architecture",
+   "published": "2026-12-18T21:30:09Z",
+   "score": 2.09,
+   "source": "hn",
+   "title": "As a swe what do you do in a year?",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "low",
+   "url": "https://news.ycombinator.com/item?id=50957580"
+  },
+  {
+   "abstract": "",
+   "id": "hn:50971546",
+   "meta": {
+    "comments": 0,
+    "hn_url": "https://news.ycombinator.com/item?id=50971546",
+    "points": 3,
+    "topic": "reasoning-models"
+   },
+   "new": true,
+   "primary_topic": "reasoning-models",
+   "published": "2026-12-19T23:36:36Z",
+   "score": 2.079,
+   "source": "hn",
+   "title": "Tell HN: Experiment in untokenized models \u2013. looking for volunteers",
+   "topics": [
+    "reasoning-models"
+   ],
+   "triage": "low",
+   "url": "https://news.ycombinator.com/item?id=50971546"
+  },
+  {
+   "abstract": "",
+   "id": "hn:50971402",
+   "meta": {
+    "comments": 0,
+    "hn_url": "https://news.ycombinator.com/item?id=50971402",
+    "points": 3,
+    "topic": "agent-architecture"
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "2026-12-19T23:22:23Z",
+   "score": 2.078,
+   "source": "hn",
+   "title": "OpenLife: Toward Open-World Artificial Life with Autonomous LLM Agents",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "low",
+   "url": "https://direct.mit.edu/isal/proceedings/isal2026/38/110/138198"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.0.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-10-25T06:00:36Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.0.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.0.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.1.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-10-25T00:03:20Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.1.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.1.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.2.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-10-28T20:57:13Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.2.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.2.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.3.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-11-04T21:28:41Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.3.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.3.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.4.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-11-11T07:37:43Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.4.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.4.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.5.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-11-27T21:07:33Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.5.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.5.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.6.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-11-27T09:58:10Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.6.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.7.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-12-05T09:08:24Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.7.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.8.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-12-11T08:00:33Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.8.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0"
+  }
+ ],
+ "run": {
+  "repository": "incompleteog/projectboy",
+  "run_id": "50607377399",
+  "run_number": "4",
+  "sha": "e5b66a4f3f77e27d8809d92077bd3bd2178a0c07",
+  "workflow": "radar"
+ },
+ "sources": [
+  {
+   "items": 0,
+   "name": "arxiv:cs.AI",
+   "ok": true
+  },
+  {
+   "items": 0,
+   "name": "arxiv:cs.CL",
+   "ok": true
+  },
+  {
+   "items": 0,
+   "name": "arxiv:cs.MA",
+   "ok": true
+  },
+  {
+   "items": 3,
+   "name": "hn:LLM agent",
+   "ok": true
+  },
+  {
+   "items": 1,
+   "name": "hn:AI memory",
+   "ok": true
+  },
+  {
+   "items": 0,
+   "name": "hn:LLM evaluation",
+   "ok": true
+  },
+  {
+   "items": 2,
+   "name": "hn:local LLM",
+   "ok": true
+  },
+  {
+   "items": 0,
+   "name": "hn:RAG retrieval",
+   "ok": true
+  },
+  {
+   "items": 0,
+   "name": "hn:Model Context Protocol",
+   "ok": true
+  },
+  {
+   "items": 1,
+   "name": "hn:AI coding agent",
+   "ok": true
+  },
+  {
+   "items": 1,
+   "name": "hn:reasoning model",
+   "ok": true
+  },
+  {
+   "items": 10,
+   "name": "releases:ollama/ollama",
+   "ok": true
+  },
+  {
+   "items": 10,
+   "name": "releases:modelcontextprotocol/servers",
+   "ok": true
+  },
+  {
+   "items": 10,
+   "name": "releases:ggml-org/llama.cpp",
+   "ok": true
+  }
+ ],
+ "topics": [
+  {
+   "id": "agent-architecture",
+   "label": "AI Agent Architecture"
+  },
+  {
+   "id": "agent-memory",
+   "label": "Agent Memory & Context"
+  },
+  {
+   "id": "agent-evaluation",
+   "label": "Agent Evaluation & Reliability"
+  },
+  {
+   "id": "local-inference",
+   "label": "Local & Efficient Inference"
+  },
+  {
+   "id": "retrieval",
+   "label": "Retrieval & RAG"
+  },
+  {
+   "id": "mcp-tooling",
+   "label": "MCP & Tool Protocols"
+  },
+  {
+   "id": "coding-agents",
+   "label": "Coding & SE Agents"
+  },
+  {
+   "id": "reasoning-models",
+   "label": "Reasoning Models"
+  }
+ ],
+ "window_hours": 48
+}
