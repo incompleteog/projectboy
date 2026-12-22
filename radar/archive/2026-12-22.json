@@ -1,0 +1,765 @@
+{
+ "counts": {
+  "fetched": 45,
+  "kept": 30,
+  "matched": 43,
+  "new": 20,
+  "unique": 43
+ },
+ "errors": [],
+ "generated_at": "2026-12-22T10:17:07Z",
+ "history": [
+  {
+   "date": "2026-12-17",
+   "fetched": 599,
+   "generated_at": "2026-12-17T13:50:19Z",
+   "kept": 30,
+   "new": 170
+  },
+  {
+   "date": "2026-12-18",
+   "fetched": 747,
+   "generated_at": "2026-12-18T09:39:57Z",
+   "kept": 30,
+   "new": 186
+  },
+  {
+   "date": "2026-12-19",
+   "fetched": 48,
+   "generated_at": "2026-12-19T09:16:08Z",
+   "kept": 30,
+   "new": 16
+  },
+  {
+   "date": "2026-12-20",
+   "fetched": 38,
+   "generated_at": "2026-12-20T09:25:44Z",
+   "kept": 25,
+   "new": 14
+  },
+  {
+   "date": "2026-12-21",
+   "fetched": 624,
+   "generated_at": "2026-12-21T10:38:54Z",
+   "kept": 30,
+   "new": 119
+  },
+  {
+   "date": "2026-12-22",
+   "fetched": 45,
+   "generated_at": "2026-12-22T10:17:07Z",
+   "kept": 30,
+   "new": 20
+  }
+ ],
+ "items": [
+  {
+   "abstract": "",
+   "id": "hn:50996047",
+   "meta": {
+    "comments": 249,
+    "hn_url": "https://news.ycombinator.com/item?id=50996047",
+    "points": 750,
+    "topic": "agent-architecture"
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "2026-12-21T19:52:37Z",
+   "score": 11.94,
+   "source": "hn",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "read",
+   "url": "https://commontraces.org/"
+  },
+  {
+   "abstract": "",
+   "id": "hn:50993690",
+   "meta": {
+    "comments": 390,
+    "hn_url": "https://news.ycombinator.com/item?id=50993690",
+    "points": 306,
+    "topic": "coding-agents"
+   },
+   "new": true,
+   "primary_topic": "coding-agents",
+   "published": "2026-12-21T17:27:26Z",
+   "score": 11.93,
+   "source": "hn",
+   "title": "Ask HN: So, where is all the improvement?",
+   "topics": [
+    "coding-agents"
+   ],
+   "triage": "read",
+   "url": "https://news.ycombinator.com/item?id=50993690"
+  },
+  {
+   "abstract": "",
+   "id": "hn:50985821",
+   "meta": {
+    "comments": 7,
+    "hn_url": "https://news.ycombinator.com/item?id=50985821",
+    "points": 10,
+    "topic": "agent-memory"
+   },
+   "new": false,
+   "primary_topic": "agent-architecture",
+   "published": "2026-12-21T04:46:38Z",
+   "score": 2.777,
+   "source": "hn",
+   "title": "Napster \u2013 Visible AI Agents with Voice, Video and Memory",
+   "topics": [
+    "agent-architecture",
+    "agent-memory"
+   ],
+   "triage": "skim",
+   "url": "https://www.napster.com"
+  },
+  {
+   "abstract": "",
+   "id": "hn:51003559",
+   "meta": {
+    "comments": 3,
+    "hn_url": "https://news.ycombinator.com/item?id=51003559",
+    "points": 14,
+    "topic": "agent-memory"
+   },
+   "new": true,
+   "primary_topic": "agent-memory",
+   "published": "2026-12-22T08:44:37Z",
+   "score": 2.704,
+   "source": "hn",
+   "title": "Show HN: Hyvector \u2013 a modern SVG editor, released at the worst possible time",
+   "topics": [
+    "agent-memory"
+   ],
+   "triage": "skim",
+   "url": "https://news.ycombinator.com/item?id=51003559"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13602",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-22T10:12:53Z",
+   "score": 2.38,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13602",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13602"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13603",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-22T09:05:39Z",
+   "score": 2.375,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13603",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13603"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13599",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-22T08:52:28Z",
+   "score": 2.374,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13599",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13599"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13598",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-22T06:03:17Z",
+   "score": 2.362,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13598",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13598"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13597",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-22T04:29:44Z",
+   "score": 2.356,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13597",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13597"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13594",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-22T02:31:17Z",
+   "score": 2.348,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13594",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13594"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13595",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-22T02:43:26Z",
+   "score": 2.348,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13595",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13595"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13593",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-22T02:15:27Z",
+   "score": 2.347,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13593",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13593"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13591",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-22T01:58:02Z",
+   "score": 2.345,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13591",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13591"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13590",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-22T01:32:57Z",
+   "score": 2.344,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13590",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13590"
+  },
+  {
+   "abstract": "",
+   "id": "hn:50976506",
+   "meta": {
+    "comments": 2,
+    "hn_url": "https://news.ycombinator.com/item?id=50976506",
+    "points": 6,
+    "topic": "agent-architecture"
+   },
+   "new": false,
+   "primary_topic": "agent-memory",
+   "published": "2026-12-20T13:08:24Z",
+   "score": 2.302,
+   "source": "hn",
+   "title": "Eggshell: Agent memory as a cache invalidation problem (Lean 4, no LLM calls)",
+   "topics": [
+    "agent-memory",
+    "agent-architecture"
+   ],
+   "triage": "low",
+   "url": "https://github.com/momonpya/eggshell"
+  },
+  {
+   "abstract": "",
+   "id": "hn:50984505",
+   "meta": {
+    "comments": 1,
+    "hn_url": "https://news.ycombinator.com/item?id=50984505",
+    "points": 3,
+    "topic": "agent-memory"
+   },
+   "new": false,
+   "primary_topic": "agent-architecture",
+   "published": "2026-12-21T02:29:13Z",
+   "score": 2.188,
+   "source": "hn",
+   "title": "Pesto: Self-hosted human memory for AI agents",
+   "topics": [
+    "agent-architecture",
+    "agent-memory"
+   ],
+   "triage": "low",
+   "url": "https://github.com/junobustos/pesto"
+  },
+  {
+   "abstract": "",
+   "id": "hn:50997745",
+   "meta": {
+    "comments": 3,
+    "hn_url": "https://news.ycombinator.com/item?id=50997745",
+    "points": 2,
+    "topic": "agent-architecture"
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "2026-12-21T21:33:10Z",
+   "score": 2.177,
+   "source": "hn",
+   "title": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "low",
+   "url": "https://github.com/theogravity/white-whale"
+  },
+  {
+   "abstract": "",
+   "id": "hn:50991552",
+   "meta": {
+    "categories": [],
+    "comments": 0,
+    "hn_url": "https://news.ycombinator.com/item?id=50991552",
+    "points": 6,
+    "topic": "agent-architecture"
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "2026-12-21T14:59:58Z",
+   "score": 2.16,
+   "source": "hn",
+   "title": "Olivares AI, a Linux server for all your AI",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "low",
+   "url": "https://news.ycombinator.com/item?id=50991552"
+  },
+  {
+   "abstract": "",
+   "id": "hn:50999939",
+   "meta": {
+    "comments": 0,
+    "hn_url": "https://news.ycombinator.com/item?id=50999939",
+    "points": 5,
+    "topic": "coding-agents"
+   },
+   "new": true,
+   "primary_topic": "coding-agents",
+   "published": "2026-12-22T00:41:18Z",
+   "score": 2.16,
+   "source": "hn",
+   "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+   "topics": [
+    "coding-agents"
+   ],
+   "triage": "low",
+   "url": "https://ai-arena.dev"
+  },
+  {
+   "abstract": "",
+   "id": "hn:50985318",
+   "meta": {
+    "comments": 0,
+    "hn_url": "https://news.ycombinator.com/item?id=50985318",
+    "points": 3,
+    "topic": "coding-agents"
+   },
+   "new": true,
+   "primary_topic": "coding-agents",
+   "published": "2026-12-21T03:50:33Z",
+   "score": 1.993,
+   "source": "hn",
+   "title": "Show HN: Open-source guardrails for AI coding agents",
+   "topics": [
+    "coding-agents"
+   ],
+   "triage": "low",
+   "url": "https://github.com/sigmashakeinc/sigmashake"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.0.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-10-25T06:00:36Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.0.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.0.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.1.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-10-25T00:03:20Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.1.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.1.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.2.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-10-28T20:57:13Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.2.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.2.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.3.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-11-04T21:28:41Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.3.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.3.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.4.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-11-11T07:37:43Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.4.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.4.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.5.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-11-27T21:07:33Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.5.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.5.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.6.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-11-27T09:58:10Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.6.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.7.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-12-05T09:08:24Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.7.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.8.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-12-11T08:00:33Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.8.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.9.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-12-18T07:16:33Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.9.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0"
+  }
+ ],
+ "run": {
+  "repository": "incompleteog/projectboy",
+  "run_id": "51031914278",
+  "run_number": "6",
+  "sha": "02e7e5ab6ca7ca3ff650fa202d0f68d0e72eae14",
+  "workflow": "radar"
+ },
+ "sources": [
+  {
+   "items": 0,
+   "name": "arxiv:cs.AI",
+   "ok": true
+  },
+  {
+   "items": 0,
+   "name": "arxiv:cs.CL",
+   "ok": true
+  },
+  {
+   "items": 0,
+   "name": "arxiv:cs.MA",
+   "ok": true
+  },
+  {
+   "items": 4,
+   "name": "hn:LLM agent",
+   "ok": true
+  },
+  {
+   "items": 3,
+   "name": "hn:AI memory",
+   "ok": true
+  },
+  {
+   "items": 0,
+   "name": "hn:LLM evaluation",
+   "ok": true
+  },
+  {
+   "items": 4,
+   "name": "hn:local LLM",
+   "ok": true
+  },
+  {
+   "items": 0,
+   "name": "hn:RAG retrieval",
+   "ok": true
+  },
+  {
+   "items": 0,
+   "name": "hn:Model Context Protocol",
+   "ok": true
+  },
+  {
+   "items": 4,
+   "name": "hn:AI coding agent",
+   "ok": true
+  },
+  {
+   "items": 0,
+   "name": "hn:reasoning model",
+   "ok": true
+  },
+  {
+   "items": 10,
+   "name": "releases:ollama/ollama",
+   "ok": true
+  },
+  {
+   "items": 10,
+   "name": "releases:modelcontextprotocol/servers",
+   "ok": true
+  },
+  {
+   "items": 10,
+   "name": "releases:ggml-org/llama.cpp",
+   "ok": true
+  }
+ ],
+ "topics": [
+  {
+   "id": "agent-architecture",
+   "label": "AI Agent Architecture"
+  },
+  {
+   "id": "agent-memory",
+   "label": "Agent Memory & Context"
+  },
+  {
+   "id": "agent-evaluation",
+   "label": "Agent Evaluation & Reliability"
+  },
+  {
+   "id": "local-inference",
+   "label": "Local & Efficient Inference"
+  },
+  {
+   "id": "retrieval",
+   "label": "Retrieval & RAG"
+  },
+  {
+   "id": "mcp-tooling",
+   "label": "MCP & Tool Protocols"
+  },
+  {
+   "id": "coding-agents",
+   "label": "Coding & SE Agents"
+  },
+  {
+   "id": "reasoning-models",
+   "label": "Reasoning Models"
+  }
+ ],
+ "window_hours": 48
+}

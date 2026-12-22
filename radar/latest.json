@@ -1,13 +1,13 @@
 {
  "counts": {
-  "fetched": 624,
+  "fetched": 45,
   "kept": 30,
-  "matched": 148,
-  "new": 119,
-  "unique": 531
+  "matched": 43,
+  "new": 20,
+  "unique": 43
  },
  "errors": [],
- "generated_at": "2026-12-21T10:38:54Z",
+ "generated_at": "2026-12-22T10:17:07Z",
  "history": [
   {
    "date": "2026-12-17",
@@ -43,687 +43,636 @@
    "generated_at": "2026-12-21T10:38:54Z",
    "kept": 30,
    "new": 119
+  },
+  {
+   "date": "2026-12-22",
+   "fetched": 45,
+   "generated_at": "2026-12-22T10:17:07Z",
+   "kept": 30,
+   "new": 20
   }
  ],
  "items": [
   {
    "abstract": "",
-   "id": "hn:50967147",
+   "id": "hn:50996047",
    "meta": {
-    "comments": 31,
-    "hn_url": "https://news.ycombinator.com/item?id=50967147",
-    "points": 114,
+    "comments": 249,
+    "hn_url": "https://news.ycombinator.com/item?id=50996047",
+    "points": 750,
+    "topic": "agent-architecture"
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "2026-12-21T19:52:37Z",
+   "score": 11.94,
+   "source": "hn",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "read",
+   "url": "https://commontraces.org/"
+  },
+  {
+   "abstract": "",
+   "id": "hn:50993690",
+   "meta": {
+    "comments": 390,
+    "hn_url": "https://news.ycombinator.com/item?id=50993690",
+    "points": 306,
     "topic": "coding-agents"
    },
-   "new": false,
+   "new": true,
    "primary_topic": "coding-agents",
-   "published": "2026-12-19T16:58:16Z",
-   "score": 7.936,
+   "published": "2026-12-21T17:27:26Z",
+   "score": 11.93,
    "source": "hn",
-   "title": "Google releases an open-source tool that reduces coding agent token usage",
+   "title": "Ask HN: So, where is all the improvement?",
    "topics": [
     "coding-agents"
    ],
    "triage": "read",
-   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+   "url": "https://news.ycombinator.com/item?id=50993690"
   },
   {
-   "abstract": "Predicting how cells respond to genetic perturbations can guide experimental design and help prioritize interventions, a central goal of recent virtual-cell initiatives. Existing biological agent benchmarks either test wet-lab knowledge through text-based formats (multiple choice, gene lists, or free text) or grant full computational freedom on dry-lab workflows such as sequencing analysis, but no",
-   "id": "arxiv:2612.30162",
+   "abstract": "",
+   "id": "hn:50985821",
    "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.AI",
-     "q-bio.GN"
-    ]
+    "comments": 7,
+    "hn_url": "https://news.ycombinator.com/item?id=50985821",
+    "points": 10,
+    "topic": "agent-memory"
    },
-   "new": true,
+   "new": false,
    "primary_topic": "agent-architecture",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.376,
-   "source": "arxiv",
-   "title": "BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?",
+   "published": "2026-12-21T04:46:38Z",
+   "score": 2.777,
+   "source": "hn",
+   "title": "Napster \u2013 Visible AI Agents with Voice, Video and Memory",
    "topics": [
     "agent-architecture",
-    "agent-evaluation"
+    "agent-memory"
    ],
    "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.30162"
+   "url": "https://www.napster.com"
   },
   {
-   "abstract": "Many LLM agent frameworks for automated discovery have emerged recently. They usually bundle single-agent search and multi-agent orchestration designs into one system. Which component drives their gains remains underexplored. To study this, we build Agent Stave, an extensible and composable infrastructure that fairly evaluates these methods. It faithfully ingests task environments, single-agent se",
-   "id": "arxiv:2612.30761",
+   "abstract": "",
+   "id": "hn:51003559",
    "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.AI",
-     "cs.MA"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-architecture",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.326,
-   "source": "arxiv",
-   "title": "Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence",
-   "topics": [
-    "agent-architecture"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.30761"
-  },
-  {
-   "abstract": "A financial agent can produce a plausible portfolio and still be unsafe to sign. We audit two distinct failure modes on 16 synthetic household-allocation tasks: sensitivity to the evaluator's portfolio benchmark and deference to provided tool-like output. Relative to a declared one-year CRRA surplus benchmark, gpt-5.6-luna has a mean certainty-equivalent gap of 88 basis points of assets, but a two",
-   "id": "arxiv:2612.29821",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.AI"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-evaluation",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.226,
-   "source": "arxiv",
-   "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
-   "topics": [
-    "agent-evaluation"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.29821"
-  },
-  {
-   "abstract": "Parallel multi-agent systems share intermediate findings to coordinate different solution paths. As these paths evolve, however, shared information can become outdated or inapplicable, propagating unsupported assumptions and causing redundant work. Effective collaboration requires selecting information that remains relevant to each branch and adapting its plan accordingly. We introduce GateTree, a",
-   "id": "arxiv:2612.30161",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.MA"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-architecture",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.226,
-   "source": "arxiv",
-   "title": "GateTree: Gated Context Sharing for Adaptive Multi-Agent Collaboration",
-   "topics": [
-    "agent-architecture"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.30161"
-  },
-  {
-   "abstract": "Retrieval-augmented generation (RAG) leverages external knowledge bases to enhance the quality of answers produced by large language models (LLMs). However, retrieving relevant documents from large-scale databases can be time-consuming, and existing RAG methods primarily focus on improving accuracy while often overlooking latency. In this paper, we introduce Staged Parallel Speculation (SPS), a tr",
-   "id": "arxiv:2612.30830",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.AI"
-    ]
-   },
-   "new": true,
-   "primary_topic": "retrieval",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.226,
-   "source": "arxiv",
-   "title": "Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation",
-   "topics": [
-    "retrieval"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.30830"
-  },
-  {
-   "abstract": "Activation oracles (AOs) are models trained to answer natural-language questions about a model's activations. Here, we investigate to what extent activation oracles are suitable as chain-of-thought (CoT) monitors to flag potentially dangerous reasoning traces. Crucially, we study AOs' efficacy on CoT-related tasks, whether AOs are able to extract more information than surfaced in the reasoning tra",
-   "id": "arxiv:2612.30946",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.CL"
-    ]
-   },
-   "new": true,
-   "primary_topic": "reasoning-models",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.226,
-   "source": "arxiv",
-   "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
-   "topics": [
-    "reasoning-models"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.30946"
-  },
-  {
-   "abstract": "Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and actions by observing actions taken by other agents. A major question in this context is when and why such teams become increasingly misaligned if improper actions of some agents are vie",
-   "id": "arxiv:2612.31309",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.AI",
-     "cs.LG"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-architecture",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.226,
-   "source": "arxiv",
-   "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
-   "topics": [
-    "agent-architecture"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.31309"
-  },
-  {
-   "abstract": "Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that anyone may have written, so the central security question is whether it can complete an authorized task while controls outside the model keep its effects within the task'",
-   "id": "arxiv:2612.29645",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.AI"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-architecture",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.126,
-   "source": "arxiv",
-   "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
-   "topics": [
-    "agent-architecture"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.29645"
-  },
-  {
-   "abstract": "Consensus is a central property in multi-agent opinion dynamics, capturing whether a population converges to a common value through repeated interactions. We study consensus under time-varying influence using Graph-labeled Opinion Transition Systems (GOTS), whose runs are infinite sequences of transitions labelled with influence graphs. We focus on averaging-based GOTS (AGOTS), where agents update",
-   "id": "arxiv:2612.29749",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.MA",
-     "cs.SI"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-architecture",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.126,
-   "source": "arxiv",
-   "title": "Consensus via Generating Sets in Multi-Agent Opinion Dynamics under Changing Influence, Bias, and Partial Synchrony",
-   "topics": [
-    "agent-architecture"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.29749"
-  },
-  {
-   "abstract": "Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps, 123,786 tool calls) and 44 cross-platform transcripts (82.14 MB). Exact file-edit recall stays flat",
-   "id": "arxiv:2612.29781",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.AI"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-architecture",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.126,
-   "source": "arxiv",
-   "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
-   "topics": [
-    "agent-architecture"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.29781"
-  },
-  {
-   "abstract": "As terminal agents become increasingly capable, fixed benchmarks may become less effective at distinguishing their performance. Evolving existing tasks introduces new challenges while preserving their original goals and verifiers. However, task complexity depends not only on the requirements introduced, but also on how they are connected through shared resources, operations, and states. Existing e",
-   "id": "arxiv:2612.29820",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.AI"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-evaluation",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.126,
-   "source": "arxiv",
-   "title": "GEvol: Graph-Guided Benchmark Evolution for Terminal Agents",
-   "topics": [
-    "agent-evaluation"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.29820"
-  },
-  {
-   "abstract": "Neurosymbolic AI brings together sound formal reasoning and fast neural-based machine learning to provide a methodology for AI design, development and deployment. Key advantages of this methodology are the principled design and formal verification of AI systems that can be safely deployed in industry. Large Language Model-based agent models have made AI systems potentially deployable at an unprece",
-   "id": "arxiv:2612.29823",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.AI",
-     "cs.LG"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-architecture",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.126,
-   "source": "arxiv",
-   "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
-   "topics": [
-    "agent-architecture"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.29823"
-  },
-  {
-   "abstract": "Mixture-of-Experts (MoE) architectures are central to scaling large language models, and post-training quantization (PTQ) is essential for their deployment. Methods such as GPTQ rely on calibration data to estimate per-expert Hessians, but in MoE this calibration faces two problems specific to its routing mechanism. (1) \\textbf{Expert starvation}: the Router distributes tokens unevenly, leaving ma",
-   "id": "arxiv:2612.29854",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.AI"
-    ]
-   },
-   "new": true,
-   "primary_topic": "local-inference",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.126,
-   "source": "arxiv",
-   "title": "No Expert Left Behind: Calibrating MoE Quantization from the Router Itself",
-   "topics": [
-    "local-inference"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.29854"
-  },
-  {
-   "abstract": "AI agentic autonomy must remain within organizational, safety, privacy, and operational constraints while in production. As policy decisions may depend on various surfaces of the agent environment, e.g., tool arguments, user attributes, session state, and semantic signals derived from agent inputs or outputs, natural-language instructions or direct policy-to-code translation alone are inadequate f",
-   "id": "arxiv:2612.29911",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.AI",
-     "cs.CL"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-architecture",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.126,
-   "source": "arxiv",
-   "title": "Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents",
-   "topics": [
-    "agent-architecture"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.29911"
-  },
-  {
-   "abstract": "For memory-augmented LLM agents, retaining a longitudinal history does not guarantee that downstream reasoning receives the relevant evidence or its cross-time relationships. This gap is especially salient in affective histories, where interpreting local expressions often requires relating observations across interactions. We investigate longitudinal context construction through two complementary ",
-   "id": "arxiv:2612.30089",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.AI",
-     "cs.CL"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-architecture",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.126,
-   "source": "arxiv",
-   "title": "AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM Agents",
-   "topics": [
-    "agent-architecture"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.30089"
-  },
-  {
-   "abstract": "Conversational memory systems frequently retrieve conflicting reports of past states, yet standard benchmark replays conflate delivering relevant evidence with selecting the report that matches a question's temporal direction. On LongMemEval-S (470 questions), MemReranker-4B raises accepted answers from 287 to 323 over hybrid fusion under a fixed reader and token budget; on 180 native MemConflict ",
-   "id": "arxiv:2612.30091",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.CL"
-    ]
-   },
-   "new": true,
-   "primary_topic": "retrieval",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.126,
-   "source": "arxiv",
-   "title": "When Does Reranking Resolve Conflicts in Conversational Memory?",
-   "topics": [
-    "retrieval"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.30091"
-  },
-  {
-   "abstract": "Integrating continuous time series with a discrete language-model vocabulary requires a representation that supports both numerical patterns and textual context. We propose VQ-LLMTS, which learns hierarchical temporal codes through residual vector quantization and adds them to an LLM's input and output vocabulary. A hybrid synthetic generator trains the temporal codebooks, followed by joint next-t",
-   "id": "arxiv:2612.30433",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.CL",
-     "cs.LG"
-    ]
-   },
-   "new": true,
-   "primary_topic": "local-inference",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.126,
-   "source": "arxiv",
-   "title": "VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding",
-   "topics": [
-    "local-inference"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.30433"
-  },
-  {
-   "abstract": "Data-to-text (D2T) generation describes the task of verbalizing data, often given as attribute-value pairs. While this task is relevant for many different data domains beyond the traditionally well-explored tasks of weather forecasting, restaurant recommendations, and sports reporting, a major challenge to the applicability of data-to-text generation methods is typically data sparsity. For many ap",
-   "id": "arxiv:2612.30538",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.CL",
-     "cs.IR",
-     "cs.LG"
-    ]
-   },
-   "new": true,
-   "primary_topic": "retrieval",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.126,
-   "source": "arxiv",
-   "title": "Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation",
-   "topics": [
-    "retrieval"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.30538"
-  },
-  {
-   "abstract": "Can an agent sustain progress on a long-horizon penetration-testing task when an enterprise intranet presents multiple plausible leads? In the same environment, additional plausible leads can cause agents to stall. We introduce AgenttackBench to evaluate long horizon penetration-testing capability under the combined constraints of enterprise networks and business workflows. The benchmark comprises",
-   "id": "arxiv:2612.30825",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.AI"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-evaluation",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.126,
-   "source": "arxiv",
-   "title": "AgenttackBench: Multi-Host Long-Horizon Penetration Benchmark",
-   "topics": [
-    "agent-evaluation"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.30825"
-  },
-  {
-   "abstract": "In drafter-free speculative decoding, n-gram frequencies can rank continuations from the prompt, prior output or a datastore correctly yet misallocate the draft budget. We prove that a continuous, strictly increasing map of edge scores preserves best-first allocation on all trees if and only if it is a power map. Even perfect sibling rankings can lose a factor of $K$ in expected accepted draft tok",
-   "id": "arxiv:2612.31111",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.AI"
-    ]
-   },
-   "new": true,
-   "primary_topic": "local-inference",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.126,
-   "source": "arxiv",
-   "title": "Frequencies Rank, Probabilities Allocate: Calibrated Draft Trees for Drafter-Free Speculative Decoding",
-   "topics": [
-    "local-inference"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.31111"
-  },
-  {
-   "abstract": "Edge accelerators for ML/AI workloads are designed around trade-offs between peak performance, memory capacity and bandwidth, power, and cost, with vendor economics driven by volume rather than per-unit margin. Because deployed silicon cannot be refreshed on the cadence of model releases, gains must increasingly come from the algorithmic side: pushing out the Pareto frontier of accuracy, memory fo",
-   "id": "arxiv:2612.31117",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.AI"
-    ]
-   },
-   "new": true,
-   "primary_topic": "local-inference",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.126,
-   "source": "arxiv",
-   "title": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
-   "topics": [
-    "local-inference"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.31117"
-  },
-  {
-   "abstract": "Autoregressive decoding generates one token at a time, limiting the speed of language model inference. In speculative decoding, a smaller model drafts tokens, and the target model verifies them in parallel. Acceptance and correction rules preserve the target distribution. In multi-candidate speculative decoding, the draft model independently samples a group of candidates for the next token, and ac",
-   "id": "arxiv:2612.31275",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.AI"
-    ]
-   },
-   "new": true,
-   "primary_topic": "local-inference",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.126,
-   "source": "arxiv",
-   "title": "QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
-   "topics": [
-    "local-inference"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.31275"
-  },
-  {
-   "abstract": "Writing fast GPU code for physical simulation is difficult: implementations must preserve numerical accuracy while handling irregular data access, synchronization, and iterative solvers. We introduce GPUPhysBench, a benchmark of 50 tasks testing whether coding agents can meet these demands. Tasks cover fluids, deformable solids, and granular materials, from individual simulation operators to compl",
-   "id": "arxiv:2609.35639",
-   "meta": {
-    "announce": "replace-cross",
-    "categories": [
-     "cs.DC",
-     "cs.AI"
-    ]
-   },
-   "new": true,
-   "primary_topic": "coding-agents",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.076,
-   "source": "arxiv",
-   "title": "GPUPhysBench: Benchmarking Coding Agents for Correct and Efficient GPU Physics Simulation",
-   "topics": [
-    "agent-evaluation",
-    "coding-agents"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2609.35639"
-  },
-  {
-   "abstract": "This study evaluated the reliability of Claude Code, an agentic deployment of Claude Opus 4.6, as a grading system for handwritten Arabic-English university exam papers. Reliability is the minimum evidence an instructor needs before using AI to grade, yet most published evidence rests on typed responses and chat or API use. Sixty consenting students from a computer graphics course sat a 20-mark mi",
-   "id": "arxiv:2611.13217",
-   "meta": {
-    "announce": "replace",
-    "categories": [
-     "cs.AI",
-     "cs.CY"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-evaluation",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.076,
-   "source": "arxiv",
-   "title": "Reliability of Claude Code as an Agentic AI Grading System for Handwritten University Exams",
-   "topics": [
-    "agent-architecture",
-    "agent-evaluation"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2611.13217"
-  },
-  {
-   "abstract": "During iterative code modification, coding agents may continue to rely in subsequent reasoning on outdated dependency judgments whose text remains fixed in the context, leading to errors in subsequent reasoning and leaving consumer defects undetected by the original task evaluations, thereby exposing blind spots in the tested benchmarks. We study actual agent execution trajectories collected on be",
-   "id": "arxiv:2611.29242",
-   "meta": {
-    "announce": "replace",
-    "categories": [
-     "cs.CL",
-     "cs.SE"
-    ]
-   },
-   "new": true,
-   "primary_topic": "coding-agents",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.076,
-   "source": "arxiv",
-   "title": "Edit-Induced Dependency Mismatch: Propagation Omissions, Recovery, and Evaluation Blind Spots in Coding Agents",
-   "topics": [
-    "agent-evaluation",
-    "coding-agents"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2611.29242"
-  },
-  {
-   "abstract": "Retrieval-augmented generation (RAG) couples frozen language models with external, updatable knowledge, so that generation is grounded in retrieved evidence rather than in parametric memory alone. This work maps RAG in the agentic era by joining them on a single lifecycle axis, from offline indexing through pre-retrieval, retrieval, post-retrieval, and orchestration over these stages. It treats in",
-   "id": "arxiv:2611.30181",
-   "meta": {
-    "announce": "replace",
-    "categories": [
-     "cs.CL"
-    ]
-   },
-   "new": true,
-   "primary_topic": "retrieval",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.076,
-   "source": "arxiv",
-   "title": "Retrieval-Augmented Generation in the Agentic Era: Tradition, Present, and Prospect",
-   "topics": [
-    "agent-architecture",
-    "retrieval"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2611.30181"
-  },
-  {
-   "abstract": "Repository-level coding benchmarks and reinforcement learning (RL) datasets draw many tasks from pull requests where fixes touch only one or two functions because surrounding helper logic is already in place. As agents master these localized fixes, benchmarks lose discriminative power and within-group RL reward variance vanishes, while collecting new pull requests or synthesizing specifications ri",
-   "id": "arxiv:2612.30583",
-   "meta": {
-    "announce": "cross",
-    "categories": [
-     "cs.CL",
-     "cs.AI",
-     "cs.SE"
-    ]
-   },
-   "new": true,
-   "primary_topic": "coding-agents",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.076,
-   "source": "arxiv",
-   "title": "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents",
-   "topics": [
-    "agent-evaluation",
-    "coding-agents"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.30583"
-  },
-  {
-   "abstract": "Item Response Theory (IRT) is increasingly used to rank language models, analyze benchmarks, and reduce evaluation cost. Yet conventional IRT estimation was developed for a response matrix geometry with many examinees and comparatively few items. Modern LLM evaluation often reverses this regime, comparing a small number of models on hundreds or thousands of benchmark items. We study the consequenc",
-   "id": "arxiv:2612.29610",
-   "meta": {
-    "announce": "cross",
-    "categories": [
-     "cs.CL",
-     "cs.AI"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-evaluation",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.026,
-   "source": "arxiv",
-   "title": "Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood",
-   "topics": [
-    "agent-evaluation"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.29610"
-  },
-  {
-   "abstract": "Reinforcement learning (RL) has become an increasingly common paradigm for training LLM memory builders that compress multi-session dialogues into external memory. Yet existing rewards leave retention under-supervised: terminal rewards re-test old facts only once at the end, while dense session-level rewards certify only that newly written content is answerable now. Later memory maintenance can th",
-   "id": "arxiv:2612.30181",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.CL"
-    ]
+    "comments": 3,
+    "hn_url": "https://news.ycombinator.com/item?id=51003559",
+    "points": 14,
+    "topic": "agent-memory"
    },
    "new": true,
    "primary_topic": "agent-memory",
-   "published": "Mon, 21 Dec 2026 00:00:00 -0500",
-   "score": 3.026,
-   "source": "arxiv",
-   "title": "MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay",
+   "published": "2026-12-22T08:44:37Z",
+   "score": 2.704,
+   "source": "hn",
+   "title": "Show HN: Hyvector \u2013 a modern SVG editor, released at the worst possible time",
    "topics": [
     "agent-memory"
    ],
    "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.30181"
+   "url": "https://news.ycombinator.com/item?id=51003559"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13602",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-22T10:12:53Z",
+   "score": 2.38,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13602",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13602"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13603",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-22T09:05:39Z",
+   "score": 2.375,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13603",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13603"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13599",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-22T08:52:28Z",
+   "score": 2.374,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13599",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13599"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13598",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-22T06:03:17Z",
+   "score": 2.362,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13598",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13598"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13597",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-22T04:29:44Z",
+   "score": 2.356,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13597",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13597"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13594",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-22T02:31:17Z",
+   "score": 2.348,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13594",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13594"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13595",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-22T02:43:26Z",
+   "score": 2.348,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13595",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13595"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13593",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-22T02:15:27Z",
+   "score": 2.347,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13593",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13593"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13591",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-22T01:58:02Z",
+   "score": 2.345,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13591",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13591"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13590",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-22T01:32:57Z",
+   "score": 2.344,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13590",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13590"
+  },
+  {
+   "abstract": "",
+   "id": "hn:50976506",
+   "meta": {
+    "comments": 2,
+    "hn_url": "https://news.ycombinator.com/item?id=50976506",
+    "points": 6,
+    "topic": "agent-architecture"
+   },
+   "new": false,
+   "primary_topic": "agent-memory",
+   "published": "2026-12-20T13:08:24Z",
+   "score": 2.302,
+   "source": "hn",
+   "title": "Eggshell: Agent memory as a cache invalidation problem (Lean 4, no LLM calls)",
+   "topics": [
+    "agent-memory",
+    "agent-architecture"
+   ],
+   "triage": "low",
+   "url": "https://github.com/momonpya/eggshell"
+  },
+  {
+   "abstract": "",
+   "id": "hn:50984505",
+   "meta": {
+    "comments": 1,
+    "hn_url": "https://news.ycombinator.com/item?id=50984505",
+    "points": 3,
+    "topic": "agent-memory"
+   },
+   "new": false,
+   "primary_topic": "agent-architecture",
+   "published": "2026-12-21T02:29:13Z",
+   "score": 2.188,
+   "source": "hn",
+   "title": "Pesto: Self-hosted human memory for AI agents",
+   "topics": [
+    "agent-architecture",
+    "agent-memory"
+   ],
+   "triage": "low",
+   "url": "https://github.com/junobustos/pesto"
+  },
+  {
+   "abstract": "",
+   "id": "hn:50997745",
+   "meta": {
+    "comments": 3,
+    "hn_url": "https://news.ycombinator.com/item?id=50997745",
+    "points": 2,
+    "topic": "agent-architecture"
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "2026-12-21T21:33:10Z",
+   "score": 2.177,
+   "source": "hn",
+   "title": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "low",
+   "url": "https://github.com/theogravity/white-whale"
+  },
+  {
+   "abstract": "",
+   "id": "hn:50991552",
+   "meta": {
+    "categories": [],
+    "comments": 0,
+    "hn_url": "https://news.ycombinator.com/item?id=50991552",
+    "points": 6,
+    "topic": "agent-architecture"
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "2026-12-21T14:59:58Z",
+   "score": 2.16,
+   "source": "hn",
+   "title": "Olivares AI, a Linux server for all your AI",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "low",
+   "url": "https://news.ycombinator.com/item?id=50991552"
+  },
+  {
+   "abstract": "",
+   "id": "hn:50999939",
+   "meta": {
+    "comments": 0,
+    "hn_url": "https://news.ycombinator.com/item?id=50999939",
+    "points": 5,
+    "topic": "coding-agents"
+   },
+   "new": true,
+   "primary_topic": "coding-agents",
+   "published": "2026-12-22T00:41:18Z",
+   "score": 2.16,
+   "source": "hn",
+   "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+   "topics": [
+    "coding-agents"
+   ],
+   "triage": "low",
+   "url": "https://ai-arena.dev"
+  },
+  {
+   "abstract": "",
+   "id": "hn:50985318",
+   "meta": {
+    "comments": 0,
+    "hn_url": "https://news.ycombinator.com/item?id=50985318",
+    "points": 3,
+    "topic": "coding-agents"
+   },
+   "new": true,
+   "primary_topic": "coding-agents",
+   "published": "2026-12-21T03:50:33Z",
+   "score": 1.993,
+   "source": "hn",
+   "title": "Show HN: Open-source guardrails for AI coding agents",
+   "topics": [
+    "coding-agents"
+   ],
+   "triage": "low",
+   "url": "https://github.com/sigmashakeinc/sigmashake"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.0.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-10-25T06:00:36Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.0.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.0.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.1.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-10-25T00:03:20Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.1.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.1.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.2.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-10-28T20:57:13Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.2.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.2.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.3.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-11-04T21:28:41Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.3.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.3.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.4.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-11-11T07:37:43Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.4.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.4.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.5.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-11-27T21:07:33Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.5.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.5.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.6.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-11-27T09:58:10Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.6.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.7.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-12-05T09:08:24Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.7.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.8.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-12-11T08:00:33Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.8.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.9.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-12-18T07:16:33Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.9.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0"
   }
  ],
  "run": {
   "repository": "incompleteog/projectboy",
-  "run_id": "50782229834",
-  "run_number": "5",
-  "sha": "635aa0a053a08a339668edc43f3ea33530c27d19",
+  "run_id": "51031914278",
+  "run_number": "6",
+  "sha": "02e7e5ab6ca7ca3ff650fa202d0f68d0e72eae14",
   "workflow": "radar"
  },
  "sources": [
   {
-   "items": 399,
+   "items": 0,
    "name": "arxiv:cs.AI",
    "ok": true
   },
   {
-   "items": 161,
+   "items": 0,
    "name": "arxiv:cs.CL",
    "ok": true
   },
   {
-   "items": 26,
+   "items": 0,
    "name": "arxiv:cs.MA",
    "ok": true
   },
   {
-   "items": 2,
+   "items": 4,
    "name": "hn:LLM agent",
    "ok": true
   },
@@ -738,7 +687,7 @@
    "ok": true
   },
   {
-   "items": 0,
+   "items": 4,
    "name": "hn:local LLM",
    "ok": true
   },
@@ -753,12 +702,12 @@
    "ok": true
   },
   {
-   "items": 2,
+   "items": 4,
    "name": "hn:AI coding agent",
    "ok": true
   },
   {
-   "items": 1,
+   "items": 0,
    "name": "hn:reasoning model",
    "ok": true
   },
