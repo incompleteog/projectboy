@@ -1,13 +1,13 @@
 {
  "counts": {
-  "fetched": 740,
+  "fetched": 681,
   "kept": 30,
-  "matched": 210,
-  "new": 178,
-  "unique": 623
+  "matched": 188,
+  "new": 149,
+  "unique": 580
  },
  "errors": [],
- "generated_at": "2026-12-24T10:26:18Z",
+ "generated_at": "2026-12-25T10:37:34Z",
  "history": [
   {
    "date": "2026-12-17",
@@ -64,43 +64,50 @@
    "generated_at": "2026-12-24T10:26:18Z",
    "kept": 30,
    "new": 178
+  },
+  {
+   "date": "2026-12-25",
+   "fetched": 681,
+   "generated_at": "2026-12-25T10:37:34Z",
+   "kept": 30,
+   "new": 149
   }
  ],
  "items": [
   {
    "abstract": "",
-   "id": "hn:51012583",
+   "id": "hn:51039208",
    "meta": {
-    "comments": 3,
-    "hn_url": "https://news.ycombinator.com/item?id=51012583",
-    "points": 99,
-    "topic": "agent-architecture"
+    "comments": 126,
+    "hn_url": "https://news.ycombinator.com/item?id=51039208",
+    "points": 132,
+    "topic": "agent-memory"
    },
-   "new": false,
-   "primary_topic": "agent-architecture",
-   "published": "2026-12-22T20:11:22Z",
-   "score": 5.951,
+   "new": true,
+   "primary_topic": "agent-memory",
+   "published": "2026-12-24T15:58:39Z",
+   "score": 11.202,
    "source": "hn",
-   "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
    "topics": [
-    "agent-architecture"
+    "agent-memory"
    ],
    "triage": "read",
-   "url": "https://github.com/thom-heinrich/piratecontextprotocol"
+   "url": "https://news.ycombinator.com/item?id=51039208"
   },
   {
    "abstract": "",
    "id": "hn:51028081",
    "meta": {
-    "comments": 33,
+    "comments": 39,
     "hn_url": "https://news.ycombinator.com/item?id=51028081",
-    "points": 38,
+    "points": 42,
     "topic": "coding-agents"
    },
-   "new": true,
+   "new": false,
    "primary_topic": "agent-architecture",
    "published": "2026-12-23T19:56:05Z",
-   "score": 5.26,
+   "score": 5.619,
    "source": "hn",
    "title": "Ask HN: How are you staying sane with Agentic coding?",
    "topics": [
@@ -111,32 +118,29 @@
    "url": "https://news.ycombinator.com/item?id=51028081"
   },
   {
-   "abstract": "Multi-agent systems (MAS), which combine large language model (LLM) agents in roles such as solver and critic, are a popular way to make LLMs more capable in science research, but whether they outperform a single reasoning model, and at what cost, is an open question. We introduce MAS-Babel, an open-source library of common multi-agent architectures, and use it to compare MAS with single models on",
-   "id": "arxiv:2612.38051",
+   "abstract": "Quantized self-speculative decoding accelerates Mixture-of-Experts (MoE) language models by drafting with low-bit routed experts and verifying in parallel with full-precision weights, yet low-bit quantization sharply degrades mean accepted length $E[\\tau]$. Through a layer- and component-level diagnostic study on Granite-3.1-3B-A800M-Instruct, we show that after sharing target KV caches, roughly 9",
+   "id": "arxiv:2612.40254",
    "meta": {
     "announce": "new",
     "categories": [
-     "cs.AI",
-     "astro-ph.CO",
-     "astro-ph.IM",
-     "hep-th"
+     "cs.AI"
     ]
    },
    "new": true,
-   "primary_topic": "agent-architecture",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
-   "score": 3.477,
+   "primary_topic": "local-inference",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+   "score": 3.677,
    "source": "arxiv",
-   "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+   "title": "Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding",
    "topics": [
-    "agent-architecture"
+    "local-inference"
    ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.38051"
+   "triage": "read",
+   "url": "https://arxiv.org/abs/2612.40254"
   },
   {
-   "abstract": "An agent powered by a large language model (LLM) can stay within its permissions and still pursue the wrong objective. Tool rules determine what the agent may do; the users goal determines which actions belong in the task. We call a departure from that goal intent drift. Agentic Sentinel is a digital immunity framework for detecting and correcting drift during execution. The orchestrator supplies ",
-   "id": "arxiv:2612.38804",
+   "abstract": "Diffusion policies are promising for cooperative multi-agent reinforcement learning (MARL) because they can represent multimodal joint action distributions. However, existing methods supervise only the final executed action, leaving intermediate denoising steps unguided. This causes poor coordination when agents execute their denoising processes independently. We propose DiMAC, a novel diffusion-b",
+   "id": "arxiv:2612.40912",
    "meta": {
     "announce": "new",
     "categories": [
@@ -145,63 +149,20 @@
    },
    "new": true,
    "primary_topic": "agent-architecture",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
-   "score": 3.477,
-   "source": "arxiv",
-   "title": "Agentic Sentinel: A Digital Immunity Framework for Detecting and Correcting Intent Drift in LLM Agents",
-   "topics": [
-    "agent-architecture"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.38804"
-  },
-  {
-   "abstract": "Burmese Named Entity Recognition (NER) remains challenging due to limited annotated resources, ambiguous word boundaries, lack of capitalization, and fine-grained semantic distinctions. We introduce myFineNER, a fine-grained Burmese NER benchmark with parallel POS annotation, covering 18 entity types across formal news-style and spoken/colloquial Burmese. The corpus contains 4,918 sentences, label",
-   "id": "arxiv:2612.39351",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.CL"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-evaluation",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
-   "score": 3.477,
-   "source": "arxiv",
-   "title": "myFineNER: A Fine-Grained Burmese NER Benchmark with Transformer Models and Multilingual LLM Evaluation",
-   "topics": [
-    "agent-evaluation"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.39351"
-  },
-  {
-   "abstract": "AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as ",
-   "id": "arxiv:2612.37838",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.AI",
-     "cs.SE"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-evaluation",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
    "score": 3.377,
    "source": "arxiv",
-   "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+   "title": "Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning",
    "topics": [
     "agent-architecture",
     "agent-evaluation"
    ],
    "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.37838"
+   "url": "https://arxiv.org/abs/2612.40912"
   },
   {
-   "abstract": "Job shop and flexible job shop scheduling underlie production planning in discrete manufacturing, yet even extensively studied benchmarks retain long-standing gaps between the best known schedules and proven lower bounds. These gaps limit how precisely industrial scheduling software can be assessed. Large language model agents can write and run programs to narrow them, but many runs fail, and the ",
-   "id": "arxiv:2612.38480",
+   "abstract": "Leaderboards guide the choice of AI models in biology, yet the reliability of their rankings has not been examined across the field. We treat biological benchmarks as experimental designs, whose tasks are few, related and different in kind, and analyze 16 configurations of six benchmarks spanning protein fitness and structure, single-cell analysis, genomics, pathology and drug discovery, with abou",
+   "id": "arxiv:2612.40659",
    "meta": {
     "announce": "new",
     "categories": [
@@ -209,262 +170,110 @@
     ]
    },
    "new": true,
-   "primary_topic": "agent-architecture",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
-   "score": 3.377,
+   "primary_topic": "agent-evaluation",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+   "score": 3.327,
    "source": "arxiv",
-   "title": "SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents",
+   "title": "Experimental design and scoring shape model rankings across biological AI benchmarks",
    "topics": [
-    "agent-architecture",
     "agent-evaluation"
    ],
    "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.38480"
+   "url": "https://arxiv.org/abs/2612.40659"
   },
   {
-   "abstract": "Large reasoning models (LRMs) emit long chain-of-thought (CoT) traces, yet it is unclear which structural properties separate valid derivations from meandering failures. We introduce Reasoning Flow Networks (RFN), which split a mathematical reasoning trace into steps, label each step with one of 12 functional roles, and summarize the trace through three views: (1) Sequence view of role proportions",
-   "id": "arxiv:2612.38979",
-   "meta": {
-    "announce": "cross",
-    "categories": [
-     "cs.CL",
-     "cs.AI",
-     "cs.LG"
-    ]
-   },
-   "new": true,
-   "primary_topic": "reasoning-models",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
-   "score": 3.377,
-   "source": "arxiv",
-   "title": "From Linear Sequences to Conceptual Graphs: Structural Topology of Chain-of-Thought Reasoning in Large Reasoning Models",
-   "topics": [
-    "reasoning-models"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.38979"
-  },
-  {
-   "abstract": "Does evaluation awareness cause language models to underperform? Strategic behaviour is an increasing concern in autonomous AI agents. We introduce HawthorneBench, a multi-agent adversarial harness set in a simulated survival island environment, where a target agent must survive by gathering resources, crafting weapons, building shelter, and hunting animals. We immerse the target agent in a swarm ",
-   "id": "arxiv:2612.38990",
+   "abstract": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark",
+   "id": "arxiv:2612.40707",
    "meta": {
     "announce": "new",
     "categories": [
-     "cs.AI",
      "cs.CL"
     ]
    },
    "new": true,
-   "primary_topic": "agent-architecture",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
-   "score": 3.377,
+   "primary_topic": "agent-evaluation",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+   "score": 3.327,
    "source": "arxiv",
-   "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+   "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
    "topics": [
-    "agent-architecture",
     "agent-evaluation"
    ],
    "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.38990"
+   "url": "https://arxiv.org/abs/2612.40707"
   },
   {
-   "abstract": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access ",
-   "id": "arxiv:2612.39766",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.CL",
-     "cs.SE"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-architecture",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
-   "score": 3.377,
-   "source": "arxiv",
-   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-   "topics": [
-    "agent-architecture",
-    "agent-evaluation"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.39766"
-  },
-  {
-   "abstract": "Constructing reliable evidence chains across massive corpora is a core challenge in open-domain multi-hop question answering. Single-pass retrieval struggles to locate the bridge passages required for chained reasoning. In multi-step pipelines, early retrieval errors can cascade across hops, and trajectory-level training makes it hard to attribute errors to specific stages. We propose PRISMA, a mu",
-   "id": "arxiv:2601.05465",
+   "abstract": "Large language models are increasingly used for content moderation, but most evaluations still report aggregate accuracy on individual benchmarks. We introduce Safety-Flag, which places seven widely used safety benchmarks (BeaverTails, XSTest, Ethics, WildGuard, Aegis, ToxicChat, and ToxiGen) into a single balanced flag / do-not-flag protocol. We release item-level decisions and confidence scores ",
+   "id": "arxiv:2609.19072",
    "meta": {
     "announce": "replace",
     "categories": [
-     "cs.AI"
+     "cs.CL",
+     "cs.CY",
+     "cs.LG"
     ]
    },
    "new": true,
-   "primary_topic": "agent-architecture",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+   "primary_topic": "agent-evaluation",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
    "score": 3.277,
    "source": "arxiv",
-   "title": "PRISMA: A Schema-Coordinated Multi-Agent Framework for Open-Domain Multi-Hop Question Answering",
+   "title": "Safety-Flag: A Unified Benchmark for the Reliability and Calibration of LLM Content Moderators",
    "topics": [
-    "agent-architecture"
+    "agent-evaluation"
    ],
    "triage": "skim",
-   "url": "https://arxiv.org/abs/2601.05465"
+   "url": "https://arxiv.org/abs/2609.19072"
   },
   {
-   "abstract": "Retrieval-Augmented Generation (RAG) remains challenging for complex multi-hop question answering, where evidence is scattered across multiple passages, entities, and reasoning steps. Existing graph-based or decomposition-based RAG methods often suffer from weakly grounded subquestion decomposition, local confidence-based expansion, and noisy graph retrieval. We propose BayesianRAG, a community-gr",
-   "id": "arxiv:2612.38516",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.AI"
-    ]
-   },
-   "new": true,
-   "primary_topic": "retrieval",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
-   "score": 3.227,
-   "source": "arxiv",
-   "title": "BayesianRAG: Community-Grounded Belief Propagation for Adaptive Multi-Hop Retrieval-Augmented Generation",
-   "topics": [
-    "retrieval"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.38516"
-  },
-  {
-   "abstract": "AI agents are increasingly deployed to perform complex real-world tasks, enabling unprecedented levels of automation and flexibility. However, this emerging paradigm challenges existing system-level security models, which were designed around static and identity-based authorization. Such authorization mechanisms are poorly suited to AI agents, whose resource needs can vary substantially depending ",
-   "id": "arxiv:2612.38895",
+   "abstract": "Embodied navigation requires autonomous agents to perceive, reason, and act within unseen 3D environments, yet existing approaches either rely on pre-built maps without semantic understanding or operate as single-agent VLM systems with no mechanism for inter-agent collaboration. We present MAC-Nav, a training-free multi-agent collaborative navigation framework that repurposes Chain-of-Thought (CoT",
+   "id": "arxiv:2612.40565",
    "meta": {
     "announce": "new",
     "categories": [
      "cs.AI",
-     "cs.OS"
+     "cs.MA",
+     "cs.RO"
     ]
    },
    "new": true,
    "primary_topic": "agent-architecture",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
-   "score": 3.227,
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+   "score": 3.277,
    "source": "arxiv",
-   "title": "Securing Agentic AI with OS-Level Intent-Driven Capabilities",
+   "title": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
    "topics": [
-    "agent-architecture"
+    "agent-architecture",
+    "reasoning-models"
    ],
    "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.38895"
+   "url": "https://arxiv.org/abs/2612.40565"
   },
   {
-   "abstract": "Access to authoritative financial data does not ensure semantically correct answers: a language model may retrieve a valid observation associated with the wrong series, transformation, unit, or temporal interpretation. We introduce FRED-SemBench, a 200-question benchmark candidate over independently selected Federal Reserve Economic Data (FRED) concepts that separates retrieval failures from seman",
-   "id": "arxiv:2612.38919",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.CL"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-evaluation",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
-   "score": 3.227,
-   "source": "arxiv",
-   "title": "FRED-SemBench: Evaluating Semantic Reliability in LLM Access to Macroeconomic Data",
-   "topics": [
-    "agent-evaluation"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.38919"
-  },
-  {
-   "abstract": "The rapid growth and complexity of the biomedical literature create an educational challenge, as manually navigating extensive resources can be difficult and time-consuming. This highlights the need for tools that support efficient engagement with biomedical knowledge. This study presents BioBot, an AI-driven interactive companion for self-directed, evidence-based biomedical learning. BioBot combi",
-   "id": "arxiv:2612.39217",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.AI"
-    ]
-   },
-   "new": true,
-   "primary_topic": "retrieval",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
-   "score": 3.227,
-   "source": "arxiv",
-   "title": "BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning",
-   "topics": [
-    "retrieval"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.39217"
-  },
-  {
-   "abstract": "Multi-city travel planning is a tightly coupled, multi-scale decision problem requiring mobility, accommodation, and activity choices to remain jointly feasible under temporal, spatial, budget, and user-specific constraints. We propose a structured agentic framework that explicitly coordinates these interdependent decisions while separating semantic reasoning from deterministic execution. Domain-s",
-   "id": "arxiv:2612.39379",
+   "abstract": "The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical forecasting and prompt-driven content synthesis toward bounded autonomous execution. However, the extant literature frequently mixes commercial product nomenclature with underlying computational archi",
+   "id": "arxiv:2612.40131",
    "meta": {
     "announce": "new",
     "categories": [
      "cs.AI",
-     "cs.MA"
+     "cs.CY"
     ]
    },
    "new": true,
    "primary_topic": "agent-architecture",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
    "score": 3.227,
    "source": "arxiv",
-   "title": "Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning",
+   "title": "Agentic AI in Project Management",
    "topics": [
     "agent-architecture"
    ],
    "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.39379"
+   "url": "https://arxiv.org/abs/2612.40131"
   },
   {
-   "abstract": "Retrieval-Augmented Generation (RAG) faces a trade-off between preserving multi-document context and controlling inference cost. Short-passage retrieval (100-300 tokens) fragments multi-hop evidence, while LongRAG (~4,000-token chunks) improves recall at the cost of long prompts, high pre-fill latency, and distractor noise. We present E-LongRAG, a post-retrieval filtering pipeline that separates c",
-   "id": "arxiv:2612.39410",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.CL"
-    ]
-   },
-   "new": true,
-   "primary_topic": "retrieval",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
-   "score": 3.227,
-   "source": "arxiv",
-   "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
-   "topics": [
-    "retrieval"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.39410"
-  },
-  {
-   "abstract": "Frontier agent leaderboards and optimization pipelines assume that official benchmark verifiers accurately measure task success. We test this assumption across 20 frontier agent benchmarks and 17 frontier models over ~50,000 rollouts, introducing a reference Oracle (agentic verification with human-in-the-loop expert review, ~94% accuracy) to audit official grades. Official grading rejects 31% of v",
-   "id": "arxiv:2612.39507",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.AI",
-     "cs.LG",
-     "stat.ME"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-evaluation",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
-   "score": 3.227,
-   "source": "arxiv",
-   "title": "The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains",
-   "topics": [
-    "agent-evaluation"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.39507"
-  },
-  {
-   "abstract": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and exi",
-   "id": "arxiv:2612.39754",
+   "abstract": "In visual control, a coding agent can build the controller rather than be the controller. Using a general-purpose coding agent as the online controller requires repeated model calls during each episode, incurring latency and inference cost. We instead concentrate coding-agent computation in development and formulate task compilation: compiling a task or task family into a reusable specialist that ",
+   "id": "arxiv:2612.40577",
    "meta": {
     "announce": "new",
     "categories": [
@@ -472,64 +281,214 @@
     ]
    },
    "new": true,
-   "primary_topic": "agent-evaluation",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+   "primary_topic": "coding-agents",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
    "score": 3.227,
    "source": "arxiv",
-   "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+   "title": "Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists",
    "topics": [
-    "agent-evaluation"
+    "coding-agents"
    ],
    "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.39754"
+   "url": "https://arxiv.org/abs/2612.40577"
   },
   {
-   "abstract": "Large reasoning models are costly to serve due to both their large parameter counts and the long chains of thought (CoTs) they generate. Weight pruning reduces the computational cost per token but can inadvertently lengthen reasoning traces, even on problems solved correctly before and after pruning. These additional tokens can offset the efficiency gains from pruning. We attribute this limitation",
-   "id": "arxiv:2610.34336",
+   "abstract": "Retrieval-Augmented Generation (RAG) is increasingly used by generative AI agents to access external information before taking actions or producing responses. In these workflows, query rewriting is commonly used to improve retrieval by reformulating user queries, thereby affecting what information is retrieved and included in the agent's context. This raises an important safety question: can query",
+   "id": "arxiv:2612.40789",
    "meta": {
-    "announce": "replace-cross",
+    "announce": "new",
+    "categories": [
+     "cs.AI"
+    ]
+   },
+   "new": true,
+   "primary_topic": "retrieval",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+   "score": 3.227,
+   "source": "arxiv",
+   "title": "Rewriting the Attack Surface: How Query Rewriting Amplifies Knowledge Extraction in Retrieval-Augmented Agents",
+   "topics": [
+    "retrieval"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.40789"
+  },
+  {
+   "abstract": "Full-duplex speech models enable natural voice interaction by listening, speaking, and handling interruptions simultaneously, yet they cannot call external tools or control a live desktop GUI. Conversely, tool and GUI agents expect turn-based prompts, while cascade and foreground--background pipelines struggle with pause timing and cannot reliably halt or redirect actions mid-execution. We introdu",
+   "id": "arxiv:2612.40869",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+   "score": 3.227,
+   "source": "arxiv",
+   "title": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.40869"
+  },
+  {
+   "abstract": "Aircraft conceptual design requires deriving a consistent set of design variables from partly qualitative stakeholder requirements. Existing sizing and multidisciplinary design frameworks generally assume that this derivation is complete, leaving the process insufficiently structured and difficult to trace. This study presents a large language model (LLM) multi-agent framework employing the house ",
+   "id": "arxiv:2612.40937",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+   "score": 3.227,
+   "source": "arxiv",
+   "title": "Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.40937"
+  },
+  {
+   "abstract": "We present BenBiasEval, a culturally grounded multi-task benchmark for social bias in Bengali language models. It comprises 12,000 prompts across four tasks: 9,000 natively authored Bengali question-answering prompts spanning 15 socially salient categories, and 3,000 English-to-Bengali translation prompts that probe honorific allocation, a bias channel English benchmarks have no equivalent for bec",
+   "id": "arxiv:2612.40974",
+   "meta": {
+    "announce": "new",
     "categories": [
      "cs.CL",
+     "cs.CY"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-evaluation",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+   "score": 3.227,
+   "source": "arxiv",
+   "title": "BenBiasEval: A Multi-Task Benchmark for Evaluating Social Bias in Language Models in Bengali",
+   "topics": [
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.40974"
+  },
+  {
+   "abstract": "Users working with deep research agents may revise their requirements as research progresses, yet most existing benchmarks evaluate single-turn tasks with fixed requirements, leaving adaptation to these changes insufficiently assessed. We introduce EvolvingResearch, a multi-turn benchmark that supports fair, turn-by-turn comparisons of deep research agents' ability to adapt to evolving user requir",
+   "id": "arxiv:2612.41016",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.CL"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-evaluation",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+   "score": 3.227,
+   "source": "arxiv",
+   "title": "EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?",
+   "topics": [
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.41016"
+  },
+  {
+   "abstract": "Post-training quantization (PTQ) substantially reduces the deployment costs of large language models (LLMs), yet preserving model quality remains challenging at extremely low bit widths. In this paper, we propose DuetQ, an efficient optimization framework that jointly optimizes the codebooks and assignments for PTQ. The key idea is to decouple continuous layer-wise reconstruction loss from discret",
+   "id": "arxiv:2612.41241",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI"
+    ]
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+   "score": 3.227,
+   "source": "arxiv",
+   "title": "DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.41241"
+  },
+  {
+   "abstract": "Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven selection of a functional form predicts this optimum beyond measured scales or merely describes the measured regime. We assemble, to ",
+   "id": "arxiv:2612.39836",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI",
+     "cs.DC",
+     "cs.MA",
+     "cs.PF"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-evaluation",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+   "score": 3.127,
+   "source": "arxiv",
+   "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+   "topics": [
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.39836"
+  },
+  {
+   "abstract": "In multi-agent reinforcement learning (MARL), behavioral diversity among agents is crucial when a task requires them to pursue distinct goals, cover different areas, or take on asymmetric roles. Existing methods induce this diversity by modifying the training objective or the policy architecture, often at the cost of extra structural and hyperparameter complexity. We instead induce diversity throu",
+   "id": "arxiv:2612.40061",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.MA",
+     "cs.RO"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+   "score": 3.127,
+   "source": "arxiv",
+   "title": "Share First, Specialize Later: Temporal Parameter Sharing in Multi-Agent Reinforcement Learning",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.40061"
+  },
+  {
+   "abstract": "Chain-of-thought (CoT) reasoning has advanced the problem-solving capabilities of large language models, yet its benefits for multimodal models remain mixed, particularly in visual spatial reasoning. In this work, we show that image quality is a key factor in understanding this discrepancy. Across five benchmarks, nine image degradation types, three severity levels and seven multimodal large langu",
+   "id": "arxiv:2612.40152",
+   "meta": {
+    "announce": "new",
+    "categories": [
      "cs.AI"
     ]
    },
    "new": true,
    "primary_topic": "reasoning-models",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
-   "score": 3.177,
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+   "score": 3.127,
    "source": "arxiv",
-   "title": "TAS-Prune: Improving the Chain-of-Thought Compressibility of Pruned Reasoning Models via Thought-Aware Structured Prune",
+   "title": "Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images",
    "topics": [
     "reasoning-models"
    ],
    "triage": "skim",
-   "url": "https://arxiv.org/abs/2610.34336"
+   "url": "https://arxiv.org/abs/2612.40152"
   },
   {
-   "abstract": "Two corrections to a quantized key-value (KV) cache match the error norm for a given key yet yield 89% and 5.3% accuracy on 100 math problems. We isolate the difference on Qwen2.5-7B by rounding only first-layer keys and running that layer's attention in FP32. A shared offset cancels in exact attention but changes how eight-bit floating point (FP8) rounds each key. Removing the error along this of",
-   "id": "arxiv:2612.38796",
-   "meta": {
-    "announce": "cross",
-    "categories": [
-     "cs.DC",
-     "cs.CL"
-    ]
-   },
-   "new": true,
-   "primary_topic": "local-inference",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
-   "score": 3.177,
-   "source": "arxiv",
-   "title": "Locating the Errors That Matter in a Quantized KV Cache",
-   "topics": [
-    "local-inference"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.38796"
-  },
-  {
-   "abstract": "Contrix achieved the highest weighted score (90.19%) and the lowest estimated inference cost (USD 0.20) among four systems extracting structured information from Brazilian Portuguese contracts. The three frontier model configurations scored 89.13-89.81% at USD 1.88-4.29 for the same workload. At the reported token rates, Contrix cost 89.6-95.4% less. It also led on strict field accuracy, with 87.7",
-   "id": "arxiv:2612.38005",
+   "abstract": "Knowledge editing for large language models is usually developed and evaluated in isolated settings. In multi-agent systems, role instructions and peer messages change the retrieval context, and thus edits that succeed on clean prompts can fail during interaction. Editing every agent is one fix, but its cost grows with the number of roles. We instead study a setting in which only one designated ag",
+   "id": "arxiv:2612.40208",
    "meta": {
     "announce": "new",
     "categories": [
@@ -537,20 +496,85 @@
     ]
    },
    "new": true,
-   "primary_topic": "agent-evaluation",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+   "primary_topic": "agent-architecture",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
    "score": 3.127,
    "source": "arxiv",
-   "title": "Can a Contract Extraction System Match or Exceed Frontier Models' Scores at a Small Fraction of the Cost? A Benchmark on Brazilian Portuguese Contracts and Amendments",
+   "title": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift",
    "topics": [
-    "agent-evaluation"
+    "agent-architecture"
    ],
    "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.38005"
+   "url": "https://arxiv.org/abs/2612.40208"
   },
   {
-   "abstract": "Small language models are usually cast as executors inside agentic systems: they call tools, follow procedures, and defer anything hard to a frontier model. We ask whether an 8B model can instead hold the \\emph{planning} role in a production incident-response pipeline, for a domain absent from public pretraining corpora. Our method combines continued pretraining over roughly 100{,}000 internal dom",
-   "id": "arxiv:2612.38017",
+   "abstract": "Agentic AI systems, which use language models to plan, invoke tools, and perform actions with delegated authority, evolve faster than conventional audit and certification cycles. Changes to models, prompts, tools, and retrieval corpora can invalidate previous compliance evidence, leaving periods in which compliance is asserted without adequate support. This paper examines the limitations of point-",
+   "id": "arxiv:2612.40308",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI",
+     "cs.CR"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+   "score": 3.127,
+   "source": "arxiv",
+   "title": "Continuous Compliance and Automated Assurance for Agentic AI Systems",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.40308"
+  },
+  {
+   "abstract": "Building codes and standards express design requirements through clauses, tables, figures and equations that engineers are expected to apply as written. This expectation rests on each provision agreeing with the rest of the document, whereas in practice, conflicts between provisions range from typographical errors to technically wrong requirements that lead to unconservative designs. Although erra",
+   "id": "arxiv:2612.40338",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+   "score": 3.127,
+   "source": "arxiv",
+   "title": "A Multi-Agent Method for Detecting and Verifying Technical Flaws and Departures from Codal Intent in Building Codes",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.40338"
+  },
+  {
+   "abstract": "Cross-layer mixed-precision quantization redistributes a fixed key-value (KV) cache budget across layers to mitigate performance losses from low-bit compression. Most existing methods prioritize layers by local reconstruction error or static estimates of layer sensitivity. In sparse mixture-of-experts (MoE) models, we find that layer groups with larger reductions in local KV error do not always yi",
+   "id": "arxiv:2612.40477",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI",
+     "cs.CL"
+    ]
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+   "score": 3.127,
+   "source": "arxiv",
+   "title": "KVSteer: Configuration-Aware Mixed-Precision KV Cache Allocation for Sparse MoE Models",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.40477"
+  },
+  {
+   "abstract": "What should an AI system satisfy to qualify as artificial general intelligence (AGI), and how can those requirements be tested in real work? Using conceptual engineering, this paper starts from existing uses of \"general\" and combines the goals and outputs of AI systems with the conditions for reliable fulfilment. It proposes three criteria for classification as AGI: Scenario Generality, Population",
+   "id": "arxiv:2612.40545",
    "meta": {
     "announce": "new",
     "categories": [
@@ -559,20 +583,106 @@
     ]
    },
    "new": true,
-   "primary_topic": "local-inference",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+   "primary_topic": "agent-evaluation",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
    "score": 3.127,
    "source": "arxiv",
-   "title": "Small Language Models as Autonomous Operational Agents",
+   "title": "The Xu-TGR Criteria for Artificial General Intelligence: From the Concept of Generality to a Minimal Benchmark Design for Quasi-AGI",
+   "topics": [
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.40545"
+  },
+  {
+   "abstract": "Long-term memory enables large language model (LLM) agents to reuse information across sessions, but also lets poisoned, tampered, or stale memories influence actions with external effects. Malicious memories can steer an agent to populate sensitive tool arguments with unauthorized values. The fundamental problem is that systems conflate the informational use of memory with authority over tool arg",
+   "id": "arxiv:2612.40629",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI",
+     "cs.CR"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-memory",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+   "score": 3.127,
+   "source": "arxiv",
+   "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+   "topics": [
+    "agent-memory"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.40629"
+  },
+  {
+   "abstract": "Chain-of-Thought (CoT) prompting has significantly advanced Text2SQL parsing by eliciting step-by-step reasoning. However, typical approaches for Text2SQL model the parsing process as a strictly linear text sequence, which is unfortunately not well aligned with the relational, non-linear nature of database schema. Such misalignment may lead to severe error propagation, where an initial mistake com",
+   "id": "arxiv:2612.40646",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI"
+    ]
+   },
+   "new": true,
+   "primary_topic": "reasoning-models",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+   "score": 3.127,
+   "source": "arxiv",
+   "title": "Text-to-SQL, Chain-of-Thought, graph-based reasoning, semantic parsing",
+   "topics": [
+    "reasoning-models"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.40646"
+  },
+  {
+   "abstract": "We ask whether the geometry of a chain-of-thought (CoT) trace, meaning how it moves through semantic space beyond its raw length, predicts whether its final answer is correct, and whether that prediction is useful in practice. Across 2,800 traces from five language models on FOLIO, GSM8K, and PrOntoQA, we extract interpretable trajectory features (transition energy, path entropy, semantic drift, l",
+   "id": "arxiv:2612.40886",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.CL",
+     "cs.LG"
+    ]
+   },
+   "new": true,
+   "primary_topic": "reasoning-models",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+   "score": 3.127,
+   "source": "arxiv",
+   "title": "Predicting Chain-of-Thought Correctness from Trajectory Geometry",
+   "topics": [
+    "reasoning-models"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.40886"
+  },
+  {
+   "abstract": "Reasoning language models often continue thinking after their answers have stabilized, yet convergence does not guarantee correctness, and generating trial answers to check whether to stop adds decoding overhead and complicates state restoration in hybrid recurrent architectures. We present \\textbf{DualGate}, an adaptive early-stopping framework that separates redundancy detection from correctness",
+   "id": "arxiv:2612.41054",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.CL"
+    ]
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+   "score": 3.127,
+   "source": "arxiv",
+   "title": "DualGate: Early Stopping for Reasoning Language Models via Selective KV Cache Probing",
    "topics": [
     "local-inference"
    ],
    "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.38017"
+   "url": "https://arxiv.org/abs/2612.41054"
   },
   {
-   "abstract": "Language-model pipelines in India commonly run detectors before and after the model: they redact personal data and secrets, block prompt injection, filter scams and moderate unsafe content. These detectors meet text in a dozen Indian languages, typed in native script, in Latin letters and in mixtures of both, yet public detectors are mostly built and evaluated in English. We release IndicDetX, a s",
-   "id": "arxiv:2612.38423",
+   "abstract": "Assistants built on large language model agents keep a long-term memory of what users tell them and keep rewriting it into summaries, entity indexes and inferred conclusions. When a user asks the assistant to delete an entry, the request is honoured only if the deleted fact can no longer be recovered from what the memory retains. Recent audits show that it often can, both from items derived from t",
+   "id": "arxiv:2612.41075",
    "meta": {
     "announce": "new",
     "categories": [
@@ -581,169 +691,60 @@
     ]
    },
    "new": true,
-   "primary_topic": "agent-evaluation",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+   "primary_topic": "agent-memory",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
    "score": 3.127,
    "source": "arxiv",
-   "title": "IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines",
+   "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
    "topics": [
-    "agent-evaluation"
+    "agent-memory"
    ],
    "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.38423"
+   "url": "https://arxiv.org/abs/2612.41075"
   },
   {
-   "abstract": "When must a language model write down an intermediate result to continue reasoning? We identify Reversal Blocking, a widespread asymmetry in reasoning without chain-of-thought (CoT). Along the same numerical trajectory, swapping which operation comes first (a lookup or a modular addition) drops accuracy from 76.5% to 16.0% in a looped model and 82.0% to 14.5% in a 27B non-looped model, even when a",
-   "id": "arxiv:2612.38583",
+   "abstract": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is developed. The LLM first works without memory. Only when all its ",
+   "id": "arxiv:2612.41406",
    "meta": {
     "announce": "new",
     "categories": [
      "cs.AI",
-     "cs.CL",
-     "cs.LG"
-    ]
-   },
-   "new": true,
-   "primary_topic": "reasoning-models",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
-   "score": 3.127,
-   "source": "arxiv",
-   "title": "Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?",
-   "topics": [
-    "reasoning-models"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.38583"
-  },
-  {
-   "abstract": "We introduce the Multilingual Lingsoft Fluency Benchmark (LFBx), which tests whether models identify the most fluent continuation in context. It uses professional post-edits of machine-translated EU legal summaries in 23 European languages. We create a linguistically motivated definition of fluency and manually identify fluency-only post-edits in eight languages. We then extend coverage to the rem",
-   "id": "arxiv:2612.38906",
-   "meta": {
-    "announce": "new",
-    "categories": [
      "cs.CL"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-evaluation",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
-   "score": 3.127,
-   "source": "arxiv",
-   "title": "LFBx: A Fluency Benchmark from Post-Edits and Synthetic Distractors for 23 European Languages",
-   "topics": [
-    "agent-evaluation"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.38906"
-  },
-  {
-   "abstract": "Large language models accept contexts of hundreds of thousands of tokens, but serving them at that length remains costly: the key-value (KV) cache grows linearly with the input, so memory, not model quality, is often what bounds the context a deployment can afford. KV cache eviction reduces that cost by retaining only part of the cache, but most methods fix the retained budget, or a cumulative-att",
-   "id": "arxiv:2612.38937",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.CL"
-    ]
-   },
-   "new": true,
-   "primary_topic": "local-inference",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
-   "score": 3.127,
-   "source": "arxiv",
-   "title": "Beyond Fixed Budgets: Efficient KV Cache Eviction via Adaptive Top-p (ATP)",
-   "topics": [
-    "local-inference"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.38937"
-  },
-  {
-   "abstract": "Parallel drafters such as DFlash achieve state-of-the-art speedups in speculative decoding. However, they are target-specific because they condition on the hidden states of the target LLM. Training a new drafter from scratch for every target is costly, while new LLMs are released frequently. We therefore propose DraftPort, a simple method that reuses trained DFlash drafters for new targets. With a",
-   "id": "arxiv:2612.39087",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.CL"
-    ]
-   },
-   "new": true,
-   "primary_topic": "local-inference",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
-   "score": 3.127,
-   "source": "arxiv",
-   "title": "Reusing Parallel Drafters Across Models and Tokenizers for Speculative Decoding",
-   "topics": [
-    "local-inference"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.39087"
-  },
-  {
-   "abstract": "Coding agents are increasingly capable of writing code. But do they know what code to delete? As software evolves, some code outlives its original purpose, while other seemingly obsolete code continues to serve users in ways that are difficult to observe within the repository. Deciding what to remove requires a form of engineering judgment that we refer to as code taste. We introduce RepoDiet, a b",
-   "id": "arxiv:2612.39207",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.AI",
-     "cs.SE"
     ]
    },
    "new": true,
    "primary_topic": "coding-agents",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
    "score": 3.127,
    "source": "arxiv",
-   "title": "Coding Agents Can Write Code. Can They Delete It?",
+   "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
    "topics": [
     "coding-agents"
    ],
    "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.39207"
-  },
-  {
-   "abstract": "Retrieval-augmented models can be steered to a wrong answer by poisoned passages. Recent defences resist this by drawing on what the model knows without retrieval, most simply by stating its closed-book answer in the prompt. That answer helps only on questions the model knows. Elsewhere it is the model's own error, and it can pull the model away from correct passages. None of the defence evaluatio",
-   "id": "arxiv:2612.39682",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.CL",
-     "cs.CR",
-     "cs.IR"
-    ]
-   },
-   "new": true,
-   "primary_topic": "retrieval",
-   "published": "Thu, 24 Dec 2026 00:00:00 -0500",
-   "score": 3.127,
-   "source": "arxiv",
-   "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
-   "topics": [
-    "retrieval"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.39682"
+   "url": "https://arxiv.org/abs/2612.41406"
   }
  ],
  "run": {
   "repository": "incompleteog/projectboy",
-  "run_id": "51565330934",
-  "run_number": "8",
-  "sha": "4c3746e69ecc0bc237fc04069b67a2e90f59bf8f",
+  "run_id": "51771668912",
+  "run_number": "9",
+  "sha": "d0b0877e4ebd0f696edff640d4efdb8a20585ed4",
   "workflow": "radar"
  },
  "sources": [
   {
-   "items": 453,
+   "items": 401,
    "name": "arxiv:cs.AI",
    "ok": true
   },
   {
-   "items": 207,
+   "items": 208,
    "name": "arxiv:cs.CL",
    "ok": true
   },
   {
-   "items": 31,
+   "items": 29,
    "name": "arxiv:cs.MA",
    "ok": true
   },
@@ -753,17 +754,17 @@
    "ok": true
   },
   {
-   "items": 1,
+   "items": 3,
    "name": "hn:AI memory",
    "ok": true
   },
   {
-   "items": 2,
+   "items": 0,
    "name": "hn:LLM evaluation",
    "ok": true
   },
   {
-   "items": 7,
+   "items": 2,
    "name": "hn:local LLM",
    "ok": true
   },
@@ -773,17 +774,17 @@
    "ok": true
   },
   {
-   "items": 1,
+   "items": 0,
    "name": "hn:Model Context Protocol",
    "ok": true
   },
   {
-   "items": 4,
+   "items": 3,
    "name": "hn:AI coding agent",
    "ok": true
   },
   {
-   "items": 0,
+   "items": 1,
    "name": "hn:reasoning model",
    "ok": true
   },

@@ -1,37 +1,40 @@
 # Night-shift radar digest
 
-Generated: 2026-12-24T10:26:18Z · fetched 740 · matched 210 · new 178 · kept 30
+Generated: 2026-12-25T10:37:34Z · fetched 681 · matched 188 · new 149 · kept 30
 
 ## AI Agent Architecture
-- [seen] **Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)** (score 5.95, hn) — https://github.com/thom-heinrich/piratecontextprotocol
-- [NEW] **Ask HN: How are you staying sane with Agentic coding?** (score 5.26, hn) — https://news.ycombinator.com/item?id=51028081
-- [NEW] **Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics** (score 3.48, arxiv) — https://arxiv.org/abs/2612.38051
-- [NEW] **Agentic Sentinel: A Digital Immunity Framework for Detecting and Correcting Intent Drift in LLM Agents** (score 3.48, arxiv) — https://arxiv.org/abs/2612.38804
-- [NEW] **SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents** (score 3.38, arxiv) — https://arxiv.org/abs/2612.38480
+- [seen] **Ask HN: How are you staying sane with Agentic coding?** (score 5.62, hn) — https://news.ycombinator.com/item?id=51028081
+- [NEW] **Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning** (score 3.38, arxiv) — https://arxiv.org/abs/2612.40912
+- [NEW] **MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing** (score 3.28, arxiv) — https://arxiv.org/abs/2612.40565
+- [NEW] **Agentic AI in Project Management** (score 3.23, arxiv) — https://arxiv.org/abs/2612.40131
+- [NEW] **DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy** (score 3.23, arxiv) — https://arxiv.org/abs/2612.40869
+
+## Agent Memory & Context
+- [NEW] **Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?** (score 11.20, hn) — https://news.ycombinator.com/item?id=51039208
+- [NEW] **Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory** (score 3.13, arxiv) — https://arxiv.org/abs/2612.40629
+- [NEW] **Decomposing the Residue of Deletion Requests in Agent Memory** (score 3.13, arxiv) — https://arxiv.org/abs/2612.41075
 
 ## Agent Evaluation & Reliability
-- [NEW] **myFineNER: A Fine-Grained Burmese NER Benchmark with Transformer Models and Multilingual LLM Evaluation** (score 3.48, arxiv) — https://arxiv.org/abs/2612.39351
-- [NEW] **Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems** (score 3.38, arxiv) — https://arxiv.org/abs/2612.37838
-- [NEW] **FRED-SemBench: Evaluating Semantic Reliability in LLM Access to Macroeconomic Data** (score 3.23, arxiv) — https://arxiv.org/abs/2612.38919
-- [NEW] **The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains** (score 3.23, arxiv) — https://arxiv.org/abs/2612.39507
-- [NEW] **Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict** (score 3.23, arxiv) — https://arxiv.org/abs/2612.39754
+- [NEW] **Experimental design and scoring shape model rankings across biological AI benchmarks** (score 3.33, arxiv) — https://arxiv.org/abs/2612.40659
+- [NEW] **BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests** (score 3.33, arxiv) — https://arxiv.org/abs/2612.40707
+- [NEW] **Safety-Flag: A Unified Benchmark for the Reliability and Calibration of LLM Content Moderators** (score 3.28, arxiv) — https://arxiv.org/abs/2609.19072
+- [NEW] **BenBiasEval: A Multi-Task Benchmark for Evaluating Social Bias in Language Models in Bengali** (score 3.23, arxiv) — https://arxiv.org/abs/2612.40974
+- [NEW] **EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?** (score 3.23, arxiv) — https://arxiv.org/abs/2612.41016
 
 ## Local & Efficient Inference
-- [NEW] **Locating the Errors That Matter in a Quantized KV Cache** (score 3.18, arxiv) — https://arxiv.org/abs/2612.38796
-- [NEW] **Small Language Models as Autonomous Operational Agents** (score 3.13, arxiv) — https://arxiv.org/abs/2612.38017
-- [NEW] **Beyond Fixed Budgets: Efficient KV Cache Eviction via Adaptive Top-p (ATP)** (score 3.13, arxiv) — https://arxiv.org/abs/2612.38937
-- [NEW] **Reusing Parallel Drafters Across Models and Tokenizers for Speculative Decoding** (score 3.13, arxiv) — https://arxiv.org/abs/2612.39087
+- [NEW] **Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding** (score 3.68, arxiv) — https://arxiv.org/abs/2612.40254
+- [NEW] **DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization** (score 3.23, arxiv) — https://arxiv.org/abs/2612.41241
+- [NEW] **KVSteer: Configuration-Aware Mixed-Precision KV Cache Allocation for Sparse MoE Models** (score 3.13, arxiv) — https://arxiv.org/abs/2612.40477
+- [NEW] **DualGate: Early Stopping for Reasoning Language Models via Selective KV Cache Probing** (score 3.13, arxiv) — https://arxiv.org/abs/2612.41054
 
 ## Retrieval & RAG
-- [NEW] **BayesianRAG: Community-Grounded Belief Propagation for Adaptive Multi-Hop Retrieval-Augmented Generation** (score 3.23, arxiv) — https://arxiv.org/abs/2612.38516
-- [NEW] **BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning** (score 3.23, arxiv) — https://arxiv.org/abs/2612.39217
-- [NEW] **E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation** (score 3.23, arxiv) — https://arxiv.org/abs/2612.39410
-- [NEW] **The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer** (score 3.13, arxiv) — https://arxiv.org/abs/2612.39682
+- [NEW] **Rewriting the Attack Surface: How Query Rewriting Amplifies Knowledge Extraction in Retrieval-Augmented Agents** (score 3.23, arxiv) — https://arxiv.org/abs/2612.40789
 
 ## Coding & SE Agents
-- [NEW] **Coding Agents Can Write Code. Can They Delete It?** (score 3.13, arxiv) — https://arxiv.org/abs/2612.39207
+- [NEW] **Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists** (score 3.23, arxiv) — https://arxiv.org/abs/2612.40577
+- [NEW] **Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss** (score 3.13, arxiv) — https://arxiv.org/abs/2612.41406
 
 ## Reasoning Models
-- [NEW] **From Linear Sequences to Conceptual Graphs: Structural Topology of Chain-of-Thought Reasoning in Large Reasoning Models** (score 3.38, arxiv) — https://arxiv.org/abs/2612.38979
-- [NEW] **TAS-Prune: Improving the Chain-of-Thought Compressibility of Pruned Reasoning Models via Thought-Aware Structured Prune** (score 3.18, arxiv) — https://arxiv.org/abs/2610.34336
-- [NEW] **Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?** (score 3.13, arxiv) — https://arxiv.org/abs/2612.38583
+- [NEW] **Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images** (score 3.13, arxiv) — https://arxiv.org/abs/2612.40152
+- [NEW] **Text-to-SQL, Chain-of-Thought, graph-based reasoning, semantic parsing** (score 3.13, arxiv) — https://arxiv.org/abs/2612.40646
+- [NEW] **Predicting Chain-of-Thought Correctness from Trajectory Geometry** (score 3.13, arxiv) — https://arxiv.org/abs/2612.40886
