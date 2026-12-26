@@ -1,0 +1,800 @@
+{
+ "counts": {
+  "fetched": 49,
+  "kept": 30,
+  "matched": 48,
+  "new": 23,
+  "unique": 48
+ },
+ "errors": [],
+ "generated_at": "2026-12-26T10:03:35Z",
+ "history": [
+  {
+   "date": "2026-12-17",
+   "fetched": 599,
+   "generated_at": "2026-12-17T13:50:19Z",
+   "kept": 30,
+   "new": 170
+  },
+  {
+   "date": "2026-12-18",
+   "fetched": 747,
+   "generated_at": "2026-12-18T09:39:57Z",
+   "kept": 30,
+   "new": 186
+  },
+  {
+   "date": "2026-12-19",
+   "fetched": 48,
+   "generated_at": "2026-12-19T09:16:08Z",
+   "kept": 30,
+   "new": 16
+  },
+  {
+   "date": "2026-12-20",
+   "fetched": 38,
+   "generated_at": "2026-12-20T09:25:44Z",
+   "kept": 25,
+   "new": 14
+  },
+  {
+   "date": "2026-12-21",
+   "fetched": 624,
+   "generated_at": "2026-12-21T10:38:54Z",
+   "kept": 30,
+   "new": 119
+  },
+  {
+   "date": "2026-12-22",
+   "fetched": 45,
+   "generated_at": "2026-12-22T10:17:07Z",
+   "kept": 30,
+   "new": 20
+  },
+  {
+   "date": "2026-12-23",
+   "fetched": 760,
+   "generated_at": "2026-12-23T10:05:33Z",
+   "kept": 30,
+   "new": 166
+  },
+  {
+   "date": "2026-12-24",
+   "fetched": 740,
+   "generated_at": "2026-12-24T10:26:18Z",
+   "kept": 30,
+   "new": 178
+  },
+  {
+   "date": "2026-12-25",
+   "fetched": 681,
+   "generated_at": "2026-12-25T10:37:34Z",
+   "kept": 30,
+   "new": 149
+  },
+  {
+   "date": "2026-12-26",
+   "fetched": 49,
+   "generated_at": "2026-12-26T10:03:35Z",
+   "kept": 30,
+   "new": 23
+  }
+ ],
+ "items": [
+  {
+   "abstract": "",
+   "id": "hn:51039208",
+   "meta": {
+    "comments": 130,
+    "hn_url": "https://news.ycombinator.com/item?id=51039208",
+    "points": 135,
+    "topic": "agent-memory"
+   },
+   "new": false,
+   "primary_topic": "agent-memory",
+   "published": "2026-12-24T15:58:39Z",
+   "score": 11.225,
+   "source": "hn",
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "topics": [
+    "agent-memory"
+   ],
+   "triage": "read",
+   "url": "https://news.ycombinator.com/item?id=51039208"
+  },
+  {
+   "abstract": "",
+   "id": "hn:51053043",
+   "meta": {
+    "comments": 25,
+    "hn_url": "https://news.ycombinator.com/item?id=51053043",
+    "points": 33,
+    "topic": "agent-architecture"
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "2026-12-25T19:42:37Z",
+   "score": 4.51,
+   "source": "hn",
+   "title": "Ask HN: How to use left over tokens of LLM subscriptions",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "read",
+   "url": "https://news.ycombinator.com/item?id=51053043"
+  },
+  {
+   "abstract": "",
+   "id": "hn:51048791",
+   "meta": {
+    "comments": 4,
+    "hn_url": "https://news.ycombinator.com/item?id=51048791",
+    "points": 4,
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-25T12:26:51Z",
+   "score": 2.42,
+   "source": "hn",
+   "title": "Show HN: Local RAG \u2013 A self-hosted RSS reader with local LLM and MCP support",
+   "topics": [
+    "local-inference",
+    "retrieval"
+   ],
+   "triage": "low",
+   "url": "https://github.com/jillesvangurp/local-rag"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13721",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-26T10:01:31Z",
+   "score": 2.38,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13721",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13720",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-26T08:51:51Z",
+   "score": 2.375,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13720",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13720"
+  },
+  {
+   "abstract": "",
+   "id": "hn:51052232",
+   "meta": {
+    "comments": 4,
+    "hn_url": "https://news.ycombinator.com/item?id=51052232",
+    "points": 6,
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-25T18:19:12Z",
+   "score": 2.374,
+   "source": "hn",
+   "title": "Ask HN: Why Is Claude \"Lazy\"?",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://news.ycombinator.com/item?id=51052232"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13719",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-26T02:19:39Z",
+   "score": 2.348,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13719",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13719"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13718",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-26T02:04:56Z",
+   "score": 2.347,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13718",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13718"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13717",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-26T01:42:56Z",
+   "score": 2.345,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13717",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13717"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13716",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-26T00:26:01Z",
+   "score": 2.34,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13716",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13716"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13715",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-25T23:39:04Z",
+   "score": 2.337,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13715",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13715"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.10.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": true,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-12-25T23:44:00Z",
+   "score": 2.337,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.10.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:ggml-org/llama.cpp@b13714",
+   "meta": {
+    "repo": "ggml-org/llama.cpp",
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2026-12-25T21:49:59Z",
+   "score": 2.329,
+   "source": "github-release",
+   "title": "ggml-org/llama.cpp b13714",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13714"
+  },
+  {
+   "abstract": "",
+   "id": "hn:51048479",
+   "meta": {
+    "comments": 2,
+    "hn_url": "https://news.ycombinator.com/item?id=51048479",
+    "points": 7,
+    "topic": "agent-architecture"
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "2026-12-25T11:38:34Z",
+   "score": 2.287,
+   "source": "hn",
+   "title": "A better way to secure LLM agents",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "low",
+   "url": "https://computronium.causalens.com/blog/actions-not-keys"
+  },
+  {
+   "abstract": "",
+   "id": "hn:51043085",
+   "meta": {
+    "comments": 0,
+    "hn_url": "https://news.ycombinator.com/item?id=51043085",
+    "points": 6,
+    "topic": "agent-architecture"
+   },
+   "new": false,
+   "primary_topic": "coding-agents",
+   "published": "2026-12-24T21:35:57Z",
+   "score": 2.238,
+   "source": "hn",
+   "title": "Llx \u2013 one of the fastest coding agents, for any ACP editor, other agents and CI",
+   "topics": [
+    "coding-agents",
+    "agent-architecture"
+   ],
+   "triage": "low",
+   "url": "https://github.com/localixai/localix-cli"
+  },
+  {
+   "abstract": "",
+   "id": "hn:51039562",
+   "meta": {
+    "comments": 2,
+    "hn_url": "https://news.ycombinator.com/item?id=51039562",
+    "points": 7,
+    "topic": "agent-memory"
+   },
+   "new": false,
+   "primary_topic": "agent-memory",
+   "published": "2026-12-24T16:26:45Z",
+   "score": 2.207,
+   "source": "hn",
+   "title": "Show HN: Most Obsidian second brains are just notebooks. I tried to fix mine",
+   "topics": [
+    "agent-memory"
+   ],
+   "triage": "low",
+   "url": "https://github.com/A79-ai/ampup-memory-obsidian"
+  },
+  {
+   "abstract": "",
+   "id": "hn:51042375",
+   "meta": {
+    "comments": 2,
+    "hn_url": "https://news.ycombinator.com/item?id=51042375",
+    "points": 5,
+    "topic": "reasoning-models"
+   },
+   "new": false,
+   "primary_topic": "reasoning-models",
+   "published": "2026-12-24T20:26:45Z",
+   "score": 2.143,
+   "source": "hn",
+   "title": "Ask HN: What AI provider lets you do security work?",
+   "topics": [
+    "reasoning-models"
+   ],
+   "triage": "low",
+   "url": "https://news.ycombinator.com/item?id=51042375"
+  },
+  {
+   "abstract": "",
+   "id": "hn:51051770",
+   "meta": {
+    "comments": 1,
+    "hn_url": "https://news.ycombinator.com/item?id=51051770",
+    "points": 4,
+    "topic": "coding-agents"
+   },
+   "new": true,
+   "primary_topic": "coding-agents",
+   "published": "2026-12-25T17:38:08Z",
+   "score": 2.142,
+   "source": "hn",
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "topics": [
+    "coding-agents"
+   ],
+   "triage": "low",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+  },
+  {
+   "abstract": "",
+   "id": "hn:51050933",
+   "meta": {
+    "comments": 0,
+    "hn_url": "https://news.ycombinator.com/item?id=51050933",
+    "points": 4,
+    "topic": "agent-memory"
+   },
+   "new": true,
+   "primary_topic": "agent-memory",
+   "published": "2026-12-25T16:17:03Z",
+   "score": 2.086,
+   "source": "hn",
+   "title": "SoftBank pauses SB Energy IPO, casting doubt on $500B Ohio AI data center",
+   "topics": [
+    "agent-memory"
+   ],
+   "triage": "low",
+   "url": "https://news.ycombinator.com/item?id=51050933"
+  },
+  {
+   "abstract": "",
+   "id": "hn:51055909",
+   "meta": {
+    "comments": 0,
+    "hn_url": "https://news.ycombinator.com/item?id=51055909",
+    "points": 3,
+    "topic": "coding-agents"
+   },
+   "new": true,
+   "primary_topic": "coding-agents",
+   "published": "2026-12-26T00:59:14Z",
+   "score": 2.082,
+   "source": "hn",
+   "title": "Benchmarking 6 GUI Frameworks for AI Coding Agents",
+   "topics": [
+    "coding-agents"
+   ],
+   "triage": "low",
+   "url": "https://judi.systems/shirei/blog/gui-agent-benchmark-2026-12-26/"
+  },
+  {
+   "abstract": "",
+   "id": "hn:51048820",
+   "meta": {
+    "categories": [],
+    "comments": 0,
+    "hn_url": "https://news.ycombinator.com/item?id=51048820",
+    "points": 4,
+    "topic": "coding-agents"
+   },
+   "new": true,
+   "primary_topic": "coding-agents",
+   "published": "2026-12-25T12:30:32Z",
+   "score": 2.07,
+   "source": "hn",
+   "title": "Show HN: Mobaide \u2013 Use coding agents on all your computers without SSH",
+   "topics": [
+    "coding-agents"
+   ],
+   "triage": "low",
+   "url": "https://github.com/syrax90/mobaide"
+  },
+  {
+   "abstract": "",
+   "id": "hn:51040808",
+   "meta": {
+    "comments": 0,
+    "hn_url": "https://news.ycombinator.com/item?id=51040808",
+    "points": 5,
+    "topic": "agent-architecture"
+   },
+   "new": false,
+   "primary_topic": "agent-architecture",
+   "published": "2026-12-24T18:08:28Z",
+   "score": 2.034,
+   "source": "hn",
+   "title": "Show HN: MacLock \u2013 a free, open-source timer to lock your Mac",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "low",
+   "url": "https://mor.llc/apps/maclock"
+  },
+  {
+   "abstract": "",
+   "id": "hn:51045916",
+   "meta": {
+    "comments": 0,
+    "hn_url": "https://news.ycombinator.com/item?id=51045916",
+    "points": 4,
+    "topic": "coding-agents"
+   },
+   "new": true,
+   "primary_topic": "coding-agents",
+   "published": "2026-12-25T03:48:09Z",
+   "score": 2.034,
+   "source": "hn",
+   "title": "Show HN: Ohmywired helps coding agents talk to each other",
+   "topics": [
+    "coding-agents"
+   ],
+   "triage": "low",
+   "url": "https://github.com/ohmywired/omw"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.1.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-10-25T00:03:20Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.1.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.1.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.2.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-10-28T20:57:13Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.2.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.2.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.3.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-11-04T21:28:41Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.3.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.3.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.4.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-11-11T07:37:43Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.4.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.4.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.5.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-11-27T21:07:33Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.5.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.5.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.6.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-11-27T09:58:10Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.6.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0"
+  },
+  {
+   "abstract": "",
+   "id": "gh:modelcontextprotocol/servers@v2.7.0",
+   "meta": {
+    "repo": "modelcontextprotocol/servers",
+    "topic": "mcp-tooling"
+   },
+   "new": false,
+   "primary_topic": "mcp-tooling",
+   "published": "2026-12-05T09:08:24Z",
+   "score": 1.98,
+   "source": "github-release",
+   "title": "modelcontextprotocol/servers v2.7.0",
+   "topics": [
+    "mcp-tooling"
+   ],
+   "triage": "low",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0"
+  }
+ ],
+ "run": {
+  "repository": "incompleteog/projectboy",
+  "run_id": "51931999540",
+  "run_number": "10",
+  "sha": "1c7c95a4d802153e40814ae1ded2247b21497fd3",
+  "workflow": "radar"
+ },
+ "sources": [
+  {
+   "items": 0,
+   "name": "arxiv:cs.AI",
+   "ok": true
+  },
+  {
+   "items": 0,
+   "name": "arxiv:cs.CL",
+   "ok": true
+  },
+  {
+   "items": 0,
+   "name": "arxiv:cs.MA",
+   "ok": true
+  },
+  {
+   "items": 4,
+   "name": "hn:LLM agent",
+   "ok": true
+  },
+  {
+   "items": 3,
+   "name": "hn:AI memory",
+   "ok": true
+  },
+  {
+   "items": 0,
+   "name": "hn:LLM evaluation",
+   "ok": true
+  },
+  {
+   "items": 6,
+   "name": "hn:local LLM",
+   "ok": true
+  },
+  {
+   "items": 0,
+   "name": "hn:RAG retrieval",
+   "ok": true
+  },
+  {
+   "items": 0,
+   "name": "hn:Model Context Protocol",
+   "ok": true
+  },
+  {
+   "items": 4,
+   "name": "hn:AI coding agent",
+   "ok": true
+  },
+  {
+   "items": 2,
+   "name": "hn:reasoning model",
+   "ok": true
+  },
+  {
+   "items": 10,
+   "name": "releases:ollama/ollama",
+   "ok": true
+  },
+  {
+   "items": 10,
+   "name": "releases:modelcontextprotocol/servers",
+   "ok": true
+  },
+  {
+   "items": 10,
+   "name": "releases:ggml-org/llama.cpp",
+   "ok": true
+  }
+ ],
+ "topics": [
+  {
+   "id": "agent-architecture",
+   "label": "AI Agent Architecture"
+  },
+  {
+   "id": "agent-memory",
+   "label": "Agent Memory & Context"
+  },
+  {
+   "id": "agent-evaluation",
+   "label": "Agent Evaluation & Reliability"
+  },
+  {
+   "id": "local-inference",
+   "label": "Local & Efficient Inference"
+  },
+  {
+   "id": "retrieval",
+   "label": "Retrieval & RAG"
+  },
+  {
+   "id": "mcp-tooling",
+   "label": "MCP & Tool Protocols"
+  },
+  {
+   "id": "coding-agents",
+   "label": "Coding & SE Agents"
+  },
+  {
+   "id": "reasoning-models",
+   "label": "Reasoning Models"
+  }
+ ],
+ "window_hours": 48
+}

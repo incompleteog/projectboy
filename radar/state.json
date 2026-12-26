@@ -62,6 +62,13 @@
    "generated_at": "2026-12-25T10:37:34Z",
    "kept": 30,
    "new": 149
+  },
+  {
+   "date": "2026-12-26",
+   "fetched": 49,
+   "generated_at": "2026-12-26T10:03:35Z",
+   "kept": 30,
+   "new": 23
   }
  ],
  "seen": {
@@ -975,9 +982,20 @@
   "gh:ggml-org/llama.cpp@b13708": "2026-12-25T10:37:34Z",
   "gh:ggml-org/llama.cpp@b13709": "2026-12-25T10:37:34Z",
   "gh:ggml-org/llama.cpp@b13710": "2026-12-25T10:37:34Z",
+  "gh:ggml-org/llama.cpp@b13712": "2026-12-26T10:03:35Z",
+  "gh:ggml-org/llama.cpp@b13713": "2026-12-26T10:03:35Z",
+  "gh:ggml-org/llama.cpp@b13714": "2026-12-26T10:03:35Z",
+  "gh:ggml-org/llama.cpp@b13715": "2026-12-26T10:03:35Z",
+  "gh:ggml-org/llama.cpp@b13716": "2026-12-26T10:03:35Z",
+  "gh:ggml-org/llama.cpp@b13717": "2026-12-26T10:03:35Z",
+  "gh:ggml-org/llama.cpp@b13718": "2026-12-26T10:03:35Z",
+  "gh:ggml-org/llama.cpp@b13719": "2026-12-26T10:03:35Z",
+  "gh:ggml-org/llama.cpp@b13720": "2026-12-26T10:03:35Z",
+  "gh:ggml-org/llama.cpp@b13721": "2026-12-26T10:03:35Z",
   "gh:modelcontextprotocol/servers@v1.0.0": "2026-12-17T13:50:19Z",
   "gh:modelcontextprotocol/servers@v2.0.0": "2026-12-17T13:50:19Z",
   "gh:modelcontextprotocol/servers@v2.1.0": "2026-12-17T13:50:19Z",
+  "gh:modelcontextprotocol/servers@v2.10.0": "2026-12-26T10:03:35Z",
   "gh:modelcontextprotocol/servers@v2.2.0": "2026-12-17T13:50:19Z",
   "gh:modelcontextprotocol/servers@v2.3.0": "2026-12-17T13:50:19Z",
   "gh:modelcontextprotocol/servers@v2.4.0": "2026-12-17T13:50:19Z",
@@ -1082,8 +1100,20 @@
   "hn:51040808": "2026-12-25T10:37:34Z",
   "hn:51041457": "2026-12-25T10:37:34Z",
   "hn:51042375": "2026-12-25T10:37:34Z",
-  "hn:51043085": "2026-12-25T10:37:34Z"
+  "hn:51043085": "2026-12-25T10:37:34Z",
+  "hn:51045916": "2026-12-26T10:03:35Z",
+  "hn:51048479": "2026-12-26T10:03:35Z",
+  "hn:51048791": "2026-12-26T10:03:35Z",
+  "hn:51048820": "2026-12-26T10:03:35Z",
+  "hn:51050933": "2026-12-26T10:03:35Z",
+  "hn:51051770": "2026-12-26T10:03:35Z",
+  "hn:51052232": "2026-12-26T10:03:35Z",
+  "hn:51053043": "2026-12-26T10:03:35Z",
+  "hn:51054102": "2026-12-26T10:03:35Z",
+  "hn:51055909": "2026-12-26T10:03:35Z",
+  "hn:51057430": "2026-12-26T10:03:35Z",
+  "hn:51058513": "2026-12-26T10:03:35Z"
  },
- "updated_at": "2026-12-25T10:37:34Z",
+ "updated_at": "2026-12-26T10:03:35Z",
  "version": 1
 }
