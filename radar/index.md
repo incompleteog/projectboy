@@ -1,35 +1,33 @@
 # Night-shift radar digest
 
-Generated: 2026-12-27T10:20:22Z · fetched 50 · matched 47 · new 14 · kept 30
+Generated: 2026-12-28T11:35:17Z · fetched 45 · matched 43 · new 17 · kept 30
 
 ## AI Agent Architecture
-- [seen] **Ask HN: How to use left over tokens of LLM subscriptions** (score 5.36, hn) — https://news.ycombinator.com/item?id=51053043
-- [seen] **A better way to secure LLM agents** (score 2.19, hn) — https://computronium.causalens.com/blog/actions-not-keys
-- [NEW] **Show HN: StartScreen – share your vibe coded games** (score 2.12, hn) — https://startscreen.gg/
-
-## Agent Memory & Context
-- [seen] **SoftBank pauses SB Energy IPO, casting doubt on $500B Ohio AI data center** (score 1.99, hn) — https://news.ycombinator.com/item?id=51050933
+- [NEW] **Ask HN: What software is made by humans?** (score 7.77, hn) — https://news.ycombinator.com/item?id=51073954
+- [NEW] **Show HN: Free your agent out of its sandbox CTF** (score 2.21, hn) — https://escape.tenetsecurity.ai/
+- [seen] **Show HN: StartScreen – share your vibe coded games** (score 2.05, hn) — https://startscreen.gg/
 
 ## Local & Efficient Inference
-- [NEW] **zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0** (score 3.00, hn) — https://github.com/MuhammadSadiyev/zllm
-- [seen] **Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux** (score 2.38, hn) — https://github.com/frizzoot/Scuro
-- [seen] **Show HN: Local RAG – A self-hosted RSS reader with local LLM and MCP support** (score 2.37, hn) — https://github.com/jillesvangurp/local-rag
-- [NEW] **ggml-org/llama.cpp b13729** (score 2.36, github-release) — https://github.com/ggml-org/llama.cpp/releases/tag/b13729
-- [NEW] **ggml-org/llama.cpp b13728** (score 2.35, github-release) — https://github.com/ggml-org/llama.cpp/releases/tag/b13728
+- [seen] **zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0** (score 3.23, hn) — https://github.com/MuhammadSadiyev/zllm
+- [NEW] **Ask HN: What does your local LLM setup look like?** (score 2.52, hn) — https://news.ycombinator.com/item?id=51081027
+- [NEW] **ggml-org/llama.cpp b13747** (score 2.37, github-release) — https://github.com/ggml-org/llama.cpp/releases/tag/b13747
+- [NEW] **ggml-org/llama.cpp b13745** (score 2.37, github-release) — https://github.com/ggml-org/llama.cpp/releases/tag/b13745
+- [NEW] **ggml-org/llama.cpp b13744** (score 2.37, github-release) — https://github.com/ggml-org/llama.cpp/releases/tag/b13744
 
 ## MCP & Tool Protocols
-- [seen] **modelcontextprotocol/servers v2.10.0** (score 2.24, github-release) — https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0
+- [seen] **modelcontextprotocol/servers v2.10.0** (score 2.13, github-release) — https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0
 - [seen] **modelcontextprotocol/servers v2.1.0** (score 1.98, github-release) — https://github.com/modelcontextprotocol/servers/releases/tag/v2.1.0
 - [seen] **modelcontextprotocol/servers v2.2.0** (score 1.98, github-release) — https://github.com/modelcontextprotocol/servers/releases/tag/v2.2.0
 - [seen] **modelcontextprotocol/servers v2.3.0** (score 1.98, github-release) — https://github.com/modelcontextprotocol/servers/releases/tag/v2.3.0
 - [seen] **modelcontextprotocol/servers v2.4.0** (score 1.98, github-release) — https://github.com/modelcontextprotocol/servers/releases/tag/v2.4.0
 
 ## Coding & SE Agents
-- [NEW] **Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents** (score 2.25, hn) — https://github.com/rockpunkgod/coevon
-- [seen] **Show HN: Mobaide – Use coding agents on all your computers without SSH** (score 2.05, hn) — https://github.com/syrax90/mobaide
-- [seen] **Cognition brings its AI coding agent Devin to iPhone and iPad** (score 2.04, hn) — https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/
-- [seen] **Benchmarking 6 GUI Frameworks for AI Coding Agents** (score 1.98, hn) — https://judi.systems/shirei/blog/gui-agent-benchmark-2026-12-26/
+- [NEW] **Show HN: Multiplayer ADE for Teams Alignment** (score 2.64, hn) — https://chord.xerus.ai
+- [NEW] **Show HN: An open 3D model of London you can walk, drive and fly around** (score 2.27, hn) — https://open-3d-london.maxharrison.me
+- [seen] **Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents** (score 2.15, hn) — https://github.com/rockpunkgod/coevon
+- [NEW] **BurnGuard – a local circuit breaker for runaway AI coding agent spend** (score 2.08, hn) — https://burnguard.app.workbuddy.host/?sharecode=CNLQQWJQRL
 
 ## Reasoning Models
-- [NEW] **Superintelligence 1: 72.9M SOTA frontier reasoning language model** (score 11.92, hn) — https://github.com/CyberTofue/Superintelligence-1
-- [NEW] **A 72.9M Parameter Model Beat a 175B Parameter Model at Reasoning** (score 2.04, hn) — https://huggingface.co/plasmova/Superintelligence-1
+- [seen] **Superintelligence 1: 72.9M SOTA frontier reasoning language model** (score 11.82, hn) — https://github.com/CyberTofue/Superintelligence-1
+- [NEW] **72.9M Parameters Beat Billion-Scale Legacy Models: Superintelligence-1** (score 1.99, hn) — https://www.winzheng.com/en/article/superintelligence-1-72-9m-parameter-reasoning-model-gsm8k-an
+- [seen] **A 72.9M Parameter Model Beat a 175B Parameter Model at Reasoning** (score 1.94, hn) — https://huggingface.co/plasmova/Superintelligence-1
