@@ -1,33 +1,39 @@
 # Night-shift radar digest
 
-Generated: 2026-12-28T11:35:17Z · fetched 45 · matched 43 · new 17 · kept 30
+Generated: 2026-12-29T11:00:49Z · fetched 1427 · matched 333 · new 284 · kept 30
 
 ## AI Agent Architecture
-- [NEW] **Ask HN: What software is made by humans?** (score 7.77, hn) — https://news.ycombinator.com/item?id=51073954
-- [NEW] **Show HN: Free your agent out of its sandbox CTF** (score 2.21, hn) — https://escape.tenetsecurity.ai/
-- [seen] **Show HN: StartScreen – share your vibe coded games** (score 2.05, hn) — https://startscreen.gg/
+- [seen] **Ask HN: What software is made by humans?** (score 7.80, hn) — https://news.ycombinator.com/item?id=51073954
+- [NEW] **AlgoEng: Can LLM Agents Speed Up Published Algorithm Implementations?** (score 3.38, arxiv) — https://arxiv.org/abs/2612.43668
+- [NEW] **MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation** (score 3.38, arxiv) — https://arxiv.org/abs/2612.44844
+- [NEW] **MMORF: A Multi-agent Framework for Designing Multi-objective Retrosynthesis Planning Systems** (score 3.27, arxiv) — https://arxiv.org/abs/2604.05075
+- [NEW] **Agentic Glossing with Intuition and Lookup at the Field Matters 2027 Shared Task** (score 3.23, arxiv) — https://arxiv.org/abs/2612.43975
+
+## Agent Evaluation & Reliability
+- [NEW] **Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents** (score 3.38, arxiv) — https://arxiv.org/abs/2612.44534
+- [NEW] **Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models** (score 3.38, arxiv) — https://arxiv.org/abs/2612.45380
+- [NEW] **Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark** (score 3.12, arxiv) — https://arxiv.org/abs/2612.41642
+- [NEW] **MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing** (score 3.12, arxiv) — https://arxiv.org/abs/2612.41708
+- [NEW] **JSocialFact2: A Japanese Benchmark for Evaluating LLM Responses to Misinformation Using Real-World Social Media** (score 3.12, arxiv) — https://arxiv.org/abs/2612.41841
 
 ## Local & Efficient Inference
-- [seen] **zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0** (score 3.23, hn) — https://github.com/MuhammadSadiyev/zllm
-- [NEW] **Ask HN: What does your local LLM setup look like?** (score 2.52, hn) — https://news.ycombinator.com/item?id=51081027
-- [NEW] **ggml-org/llama.cpp b13747** (score 2.37, github-release) — https://github.com/ggml-org/llama.cpp/releases/tag/b13747
-- [NEW] **ggml-org/llama.cpp b13745** (score 2.37, github-release) — https://github.com/ggml-org/llama.cpp/releases/tag/b13745
-- [NEW] **ggml-org/llama.cpp b13744** (score 2.37, github-release) — https://github.com/ggml-org/llama.cpp/releases/tag/b13744
+- [NEW] **CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU** (score 3.33, arxiv) — https://arxiv.org/abs/2612.41603
+- [NEW] **LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader** (score 3.23, arxiv) — https://arxiv.org/abs/2612.45079
+- [NEW] **The Generalist Edge: Revisiting Speculative Decoding for Looped Transformers** (score 3.12, arxiv) — https://arxiv.org/abs/2612.41996
+- [NEW] **From Model Points to Capability Surfaces: Efficient Training-Free Interpolation via Speculative Decoding** (score 3.12, arxiv) — https://arxiv.org/abs/2612.42267
 
-## MCP & Tool Protocols
-- [seen] **modelcontextprotocol/servers v2.10.0** (score 2.13, github-release) — https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0
-- [seen] **modelcontextprotocol/servers v2.1.0** (score 1.98, github-release) — https://github.com/modelcontextprotocol/servers/releases/tag/v2.1.0
-- [seen] **modelcontextprotocol/servers v2.2.0** (score 1.98, github-release) — https://github.com/modelcontextprotocol/servers/releases/tag/v2.2.0
-- [seen] **modelcontextprotocol/servers v2.3.0** (score 1.98, github-release) — https://github.com/modelcontextprotocol/servers/releases/tag/v2.3.0
-- [seen] **modelcontextprotocol/servers v2.4.0** (score 1.98, github-release) — https://github.com/modelcontextprotocol/servers/releases/tag/v2.4.0
+## Retrieval & RAG
+- [NEW] **Reducing Hallucination in Turkish Tax-Ruling Question Answering: Agentic versus Vanilla RAG at Two Model Scales** (score 3.48, arxiv) — https://arxiv.org/abs/2612.42876
+- [NEW] **SAFE: Selective Abstention and Fusion of Experts with LLM Reranking for Knowledge Graph Completion** (score 3.23, arxiv) — https://arxiv.org/abs/2612.42098
+- [NEW] **PAGE-RAG: Path-Aware Graph-Enhanced Context Selection for Retrieval-Augmented Generation** (score 3.17, arxiv) — https://arxiv.org/abs/2608.29753
 
 ## Coding & SE Agents
-- [NEW] **Show HN: Multiplayer ADE for Teams Alignment** (score 2.64, hn) — https://chord.xerus.ai
-- [NEW] **Show HN: An open 3D model of London you can walk, drive and fly around** (score 2.27, hn) — https://open-3d-london.maxharrison.me
-- [seen] **Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents** (score 2.15, hn) — https://github.com/rockpunkgod/coevon
-- [NEW] **BurnGuard – a local circuit breaker for runaway AI coding agent spend** (score 2.08, hn) — https://burnguard.app.workbuddy.host/?sharecode=CNLQQWJQRL
+- [NEW] **Understanding and Improving the Reliability of Completion Claims in Agentic Program Repair** (score 3.42, arxiv) — https://arxiv.org/abs/2612.44815
+- [NEW] **SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search** (score 3.33, arxiv) — https://arxiv.org/abs/2612.44936
+- [NEW] **AfterSWE: What Coding Agents Leave Behind** (score 3.23, arxiv) — https://arxiv.org/abs/2612.41689
+- [NEW] **Coding Agents Have Converged: Why the SWE-bench Leaderboard Can No Longer Order Its Top Entries, and What to Measure Instead** (score 3.17, arxiv) — https://arxiv.org/abs/2609.17394
+- [NEW] **Hy3DUniverse: Benchmarking Coding Agents for 3D Creation** (score 3.12, arxiv) — https://arxiv.org/abs/2612.42043
 
 ## Reasoning Models
-- [seen] **Superintelligence 1: 72.9M SOTA frontier reasoning language model** (score 11.82, hn) — https://github.com/CyberTofue/Superintelligence-1
-- [NEW] **72.9M Parameters Beat Billion-Scale Legacy Models: Superintelligence-1** (score 1.99, hn) — https://www.winzheng.com/en/article/superintelligence-1-72-9m-parameter-reasoning-model-gsm8k-an
-- [seen] **A 72.9M Parameter Model Beat a 175B Parameter Model at Reasoning** (score 1.94, hn) — https://huggingface.co/plasmova/Superintelligence-1
+- [NEW] **HAREES: Harness Optimization for On-Device Reasoning Models** (score 3.27, arxiv) — https://arxiv.org/abs/2612.45020
+- [NEW] **Supervision Mechanisms in Implicit Chain-of-Thought: Targets, Allocation, and Space** (score 3.12, arxiv) — https://arxiv.org/abs/2612.42266

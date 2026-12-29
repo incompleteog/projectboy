@@ -1,13 +1,13 @@
 {
  "counts": {
-  "fetched": 45,
+  "fetched": 1427,
   "kept": 30,
-  "matched": 43,
-  "new": 17,
-  "unique": 43
+  "matched": 333,
+  "new": 284,
+  "unique": 1234
  },
  "errors": [],
- "generated_at": "2026-12-28T11:35:17Z",
+ "generated_at": "2026-12-29T11:00:49Z",
  "history": [
   {
    "date": "2026-12-17",
@@ -92,43 +92,29 @@
    "generated_at": "2026-12-28T11:35:17Z",
    "kept": 30,
    "new": 17
+  },
+  {
+   "date": "2026-12-29",
+   "fetched": 1427,
+   "generated_at": "2026-12-29T11:00:49Z",
+   "kept": 30,
+   "new": 284
   }
  ],
  "items": [
   {
    "abstract": "",
-   "id": "hn:51062125",
-   "meta": {
-    "comments": 160,
-    "hn_url": "https://news.ycombinator.com/item?id=51062125",
-    "points": 248,
-    "topic": "reasoning-models"
-   },
-   "new": false,
-   "primary_topic": "reasoning-models",
-   "published": "2026-12-26T15:29:30Z",
-   "score": 11.816,
-   "source": "hn",
-   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-   "topics": [
-    "reasoning-models"
-   ],
-   "triage": "read",
-   "url": "https://github.com/CyberTofue/Superintelligence-1"
-  },
-  {
-   "abstract": "",
    "id": "hn:51073954",
    "meta": {
-    "comments": 70,
+    "comments": 71,
     "hn_url": "https://news.ycombinator.com/item?id=51073954",
-    "points": 59,
+    "points": 61,
     "topic": "agent-architecture"
    },
-   "new": true,
+   "new": false,
    "primary_topic": "agent-architecture",
    "published": "2026-12-27T14:08:15Z",
-   "score": 7.771,
+   "score": 7.803,
    "source": "hn",
    "title": "Ask HN: What software is made by humans?",
    "topics": [
@@ -138,591 +124,666 @@
    "url": "https://news.ycombinator.com/item?id=51073954"
   },
   {
-   "abstract": "",
-   "id": "hn:51066020",
+   "abstract": "In legal and tax question answering a system must not invent answers: refusing beats a confident wrong answer. Retrieval-augmented generation (RAG) lowers but does not remove this risk, and sensitive legal data often forces the use of small local models. We ask whether an agentic RAG pipeline hallucinates less than a vanilla single-pass baseline while still answering answerable questions. Over a c",
+   "id": "arxiv:2612.42876",
    "meta": {
-    "comments": 3,
-    "hn_url": "https://news.ycombinator.com/item?id=51066020",
-    "points": 31,
-    "topic": "local-inference"
+    "announce": "new",
+    "categories": [
+     "cs.AI"
+    ]
    },
-   "new": false,
+   "new": true,
+   "primary_topic": "retrieval",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.475,
+   "source": "arxiv",
+   "title": "Reducing Hallucination in Turkish Tax-Ruling Question Answering: Agentic versus Vanilla RAG at Two Model Scales",
+   "topics": [
+    "agent-architecture",
+    "retrieval"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.42876"
+  },
+  {
+   "abstract": "LLM-based coding agents are increasingly deployed for repository-level program repair, and developers act on their completion claims to decide whether to review a patch, schedule another attempt, or close the issue. However, a passing patch and a trustworthy completion claim are different outcomes: agents can report success after nearly every attempt, and evaluations that score only patch acceptan",
+   "id": "arxiv:2612.44815",
+   "meta": {
+    "announce": "cross",
+    "categories": [
+     "cs.SE",
+     "cs.AI"
+    ]
+   },
+   "new": true,
+   "primary_topic": "coding-agents",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.425,
+   "source": "arxiv",
+   "title": "Understanding and Improving the Reliability of Completion Claims in Agentic Program Repair",
+   "topics": [
+    "agent-architecture",
+    "agent-evaluation",
+    "coding-agents"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.44815"
+  },
+  {
+   "abstract": "Agents powered by large language models (LLMs) have shown a remarkable ability to optimize code. However, many benchmarks derive their tasks from performance improvements that developers have already made. In these tasks, we know in advance that a faster implementation exists. Less is known about how much further agents can improve code that experts have carefully optimized. To investigate this qu",
+   "id": "arxiv:2612.43668",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI",
+     "cs.SE"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.375,
+   "source": "arxiv",
+   "title": "AlgoEng: Can LLM Agents Speed Up Published Algorithm Implementations?",
+   "topics": [
+    "agent-architecture",
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.43668"
+  },
+  {
+   "abstract": "Synthetic benchmarks for tool-using LLM agents are usually filtered by a validator, and the share of accepted items is read as a sign of quality. We test whether accepted items reproduce the agent behavior (rate of unsafe actions) of a reference benchmark better than rejected ones. In a preregistered study, we assembled scenario pairs from 6,641 of 7,776 attempts by two generators with three promp",
+   "id": "arxiv:2612.44534",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI",
+     "cs.CL"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-evaluation",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.375,
+   "source": "arxiv",
+   "title": "Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents",
+   "topics": [
+    "agent-architecture",
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.44534"
+  },
+  {
+   "abstract": "Large language model agents must plan, use tools, and adapt to feedback to complete tasks over long horizons. Professional translation is a natural example of such a task, as translators must keep related documents consistent through successive revisions. Yet conventional machine translation benchmarks focus on individual texts, leaving open whether agents can reliably complete an entire client as",
+   "id": "arxiv:2612.44844",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.CL"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.375,
+   "source": "arxiv",
+   "title": "MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation",
+   "topics": [
+    "agent-architecture",
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.44844"
+  },
+  {
+   "abstract": "Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks correct, by 9.11 percentage points, yet lowers extracted-answer accuracy by 10.89 points on the same questions. We introduce the Paired Acceptance-Correctness Audit (PACA), which pairs res",
+   "id": "arxiv:2612.45380",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.CL"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-evaluation",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.375,
+   "source": "arxiv",
+   "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+   "topics": [
+    "agent-evaluation",
+    "local-inference"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.45380"
+  },
+  {
+   "abstract": "Mobile and embedded CPUs are now fast enough to run voice activity detection, speech recognition, speaker verification, and small language models in real time, without a GPU or NPU delegate. This guide collects the practical techniques that make CPU-only inference viable for an always-on, privacy-preserving speech pipeline: cascaded detection so expensive models only run on real speech; conditiona",
+   "id": "arxiv:2612.41603",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI",
+     "cs.AR",
+     "cs.SD"
+    ]
+   },
+   "new": true,
    "primary_topic": "local-inference",
-   "published": "2026-12-26T20:11:08Z",
-   "score": 3.226,
-   "source": "hn",
-   "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.325,
+   "source": "arxiv",
+   "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
    "topics": [
     "local-inference"
    ],
    "triage": "skim",
-   "url": "https://github.com/MuhammadSadiyev/zllm"
+   "url": "https://arxiv.org/abs/2612.41603"
   },
   {
-   "abstract": "",
-   "id": "hn:51081274",
+   "abstract": "Test-time scaling is a promising way to improve LLM-based coding agents. However, giving a coding agent more steps or branches does not always improve its repairs. We present SWE-Xplorer, a tree-search framework that uses additional compute through repeated search iterations. Each iteration explores alternative paths, combines information from paths with the same code state, and selects the most p",
+   "id": "arxiv:2612.44936",
    "meta": {
-    "comments": 3,
-    "hn_url": "https://news.ycombinator.com/item?id=51081274",
-    "points": 13,
-    "topic": "coding-agents"
+    "announce": "new",
+    "categories": [
+     "cs.AI"
+    ]
    },
    "new": true,
    "primary_topic": "coding-agents",
-   "published": "2026-12-28T03:23:34Z",
-   "score": 2.636,
-   "source": "hn",
-   "title": "Show HN: Multiplayer ADE for Teams Alignment",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.325,
+   "source": "arxiv",
+   "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
    "topics": [
     "coding-agents"
    ],
    "triage": "skim",
-   "url": "https://chord.xerus.ai"
+   "url": "https://arxiv.org/abs/2612.44936"
   },
   {
-   "abstract": "",
-   "id": "hn:51081027",
+   "abstract": "Multi-objective retrosynthesis planning is a critical chemistry task requiring dynamic balancing of quality, safety, and cost objectives. Language model-based multi-agent systems (MAS) offer a promising approach for this task: leveraging interactions of specialized agents to incorporate multiple objectives into retrosynthesis planning. We present MMORF, a framework for constructing MAS for multi-o",
+   "id": "arxiv:2604.05075",
    "meta": {
-    "comments": 4,
-    "hn_url": "https://news.ycombinator.com/item?id=51081027",
-    "points": 9,
-    "topic": "local-inference"
-   },
-   "new": true,
-   "primary_topic": "local-inference",
-   "published": "2026-12-28T02:54:36Z",
-   "score": 2.524,
-   "source": "hn",
-   "title": "Ask HN: What does your local LLM setup look like?",
-   "topics": [
-    "local-inference"
-   ],
-   "triage": "low",
-   "url": "https://news.ycombinator.com/item?id=51081027"
-  },
-  {
-   "abstract": "",
-   "id": "gh:ggml-org/llama.cpp@b13747",
-   "meta": {
-    "repo": "ggml-org/llama.cpp",
-    "topic": "local-inference"
-   },
-   "new": true,
-   "primary_topic": "local-inference",
-   "published": "2026-12-28T09:58:43Z",
-   "score": 2.373,
-   "source": "github-release",
-   "title": "ggml-org/llama.cpp b13747",
-   "topics": [
-    "local-inference"
-   ],
-   "triage": "low",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13747"
-  },
-  {
-   "abstract": "",
-   "id": "gh:ggml-org/llama.cpp@b13745",
-   "meta": {
-    "repo": "ggml-org/llama.cpp",
-    "topic": "local-inference"
-   },
-   "new": true,
-   "primary_topic": "local-inference",
-   "published": "2026-12-28T09:38:44Z",
-   "score": 2.372,
-   "source": "github-release",
-   "title": "ggml-org/llama.cpp b13745",
-   "topics": [
-    "local-inference"
-   ],
-   "triage": "low",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13745"
-  },
-  {
-   "abstract": "",
-   "id": "gh:ggml-org/llama.cpp@b13744",
-   "meta": {
-    "repo": "ggml-org/llama.cpp",
-    "topic": "local-inference"
-   },
-   "new": true,
-   "primary_topic": "local-inference",
-   "published": "2026-12-28T09:21:04Z",
-   "score": 2.371,
-   "source": "github-release",
-   "title": "ggml-org/llama.cpp b13744",
-   "topics": [
-    "local-inference"
-   ],
-   "triage": "low",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13744"
-  },
-  {
-   "abstract": "",
-   "id": "gh:ggml-org/llama.cpp@b13743",
-   "meta": {
-    "repo": "ggml-org/llama.cpp",
-    "topic": "local-inference"
-   },
-   "new": true,
-   "primary_topic": "local-inference",
-   "published": "2026-12-28T06:38:25Z",
-   "score": 2.359,
-   "source": "github-release",
-   "title": "ggml-org/llama.cpp b13743",
-   "topics": [
-    "local-inference"
-   ],
-   "triage": "low",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13743"
-  },
-  {
-   "abstract": "",
-   "id": "gh:ggml-org/llama.cpp@b13742",
-   "meta": {
-    "repo": "ggml-org/llama.cpp",
-    "topic": "local-inference"
-   },
-   "new": true,
-   "primary_topic": "local-inference",
-   "published": "2026-12-28T05:39:01Z",
-   "score": 2.355,
-   "source": "github-release",
-   "title": "ggml-org/llama.cpp b13742",
-   "topics": [
-    "local-inference"
-   ],
-   "triage": "low",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13742"
-  },
-  {
-   "abstract": "",
-   "id": "gh:ggml-org/llama.cpp@b13741",
-   "meta": {
-    "repo": "ggml-org/llama.cpp",
-    "topic": "local-inference"
-   },
-   "new": true,
-   "primary_topic": "local-inference",
-   "published": "2026-12-28T03:29:47Z",
-   "score": 2.346,
-   "source": "github-release",
-   "title": "ggml-org/llama.cpp b13741",
-   "topics": [
-    "local-inference"
-   ],
-   "triage": "low",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13741"
-  },
-  {
-   "abstract": "",
-   "id": "gh:ggml-org/llama.cpp@b13740",
-   "meta": {
-    "repo": "ggml-org/llama.cpp",
-    "topic": "local-inference"
-   },
-   "new": true,
-   "primary_topic": "local-inference",
-   "published": "2026-12-28T03:13:20Z",
-   "score": 2.345,
-   "source": "github-release",
-   "title": "ggml-org/llama.cpp b13740",
-   "topics": [
-    "local-inference"
-   ],
-   "triage": "low",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13740"
-  },
-  {
-   "abstract": "",
-   "id": "gh:ggml-org/llama.cpp@b13739",
-   "meta": {
-    "repo": "ggml-org/llama.cpp",
-    "topic": "local-inference"
-   },
-   "new": true,
-   "primary_topic": "local-inference",
-   "published": "2026-12-28T02:58:15Z",
-   "score": 2.344,
-   "source": "github-release",
-   "title": "ggml-org/llama.cpp b13739",
-   "topics": [
-    "local-inference"
-   ],
-   "triage": "low",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13739"
-  },
-  {
-   "abstract": "",
-   "id": "hn:51073855",
-   "meta": {
-    "comments": 0,
-    "hn_url": "https://news.ycombinator.com/item?id=51073855",
-    "points": 9,
-    "topic": "coding-agents"
-   },
-   "new": true,
-   "primary_topic": "coding-agents",
-   "published": "2026-12-27T13:57:07Z",
-   "score": 2.27,
-   "source": "hn",
-   "title": "Show HN: An open 3D model of London you can walk, drive and fly around",
-   "topics": [
-    "coding-agents"
-   ],
-   "triage": "low",
-   "url": "https://open-3d-london.maxharrison.me"
-  },
-  {
-   "abstract": "",
-   "id": "hn:51075714",
-   "meta": {
-    "comments": 5,
-    "hn_url": "https://news.ycombinator.com/item?id=51075714",
-    "points": 1,
-    "topic": "agent-architecture"
+    "announce": "replace",
+    "categories": [
+     "cs.AI",
+     "cs.CL"
+    ]
    },
    "new": true,
    "primary_topic": "agent-architecture",
-   "published": "2026-12-27T16:51:07Z",
-   "score": 2.212,
-   "source": "hn",
-   "title": "Show HN: Free your agent out of its sandbox CTF",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.275,
+   "source": "arxiv",
+   "title": "MMORF: A Multi-agent Framework for Designing Multi-objective Retrosynthesis Planning Systems",
    "topics": [
     "agent-architecture"
    ],
-   "triage": "low",
-   "url": "https://escape.tenetsecurity.ai/"
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2604.05075"
   },
   {
-   "abstract": "",
-   "id": "hn:51070732",
+   "abstract": "Thinking before answering makes small open-weight models more accurate but adds minutes of latency per question on consumer hardware such as a laptop, where the models run privately at no cost per token. Prior methods make thinking more efficient, for example by skipping thinking on easy questions or stopping thinking early. We show that thinking on small open-weight models corrects only a minorit",
+   "id": "arxiv:2612.45020",
    "meta": {
-    "categories": [],
-    "comments": 0,
-    "hn_url": "https://news.ycombinator.com/item?id=51070732",
-    "points": 3,
-    "topic": "agent-architecture"
+    "announce": "new",
+    "categories": [
+     "cs.AI"
+    ]
    },
-   "new": false,
-   "primary_topic": "coding-agents",
-   "published": "2026-12-27T05:34:50Z",
-   "score": 2.145,
-   "source": "hn",
-   "title": "Show HN: Coevon \u2013 Zero-LLM repo map and scope guard for AI coding agents",
+   "new": true,
+   "primary_topic": "reasoning-models",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.275,
+   "source": "arxiv",
+   "title": "HAREES: Harness Optimization for On-Device Reasoning Models",
    "topics": [
-    "coding-agents",
-    "agent-architecture"
+    "local-inference",
+    "reasoning-models"
    ],
-   "triage": "low",
-   "url": "https://github.com/rockpunkgod/coevon"
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.45020"
   },
   {
-   "abstract": "",
-   "id": "gh:modelcontextprotocol/servers@v2.10.0",
+   "abstract": "A coding agent asked to make a list easier to search might add a filter, change the default sort order, or do both. While all three approaches could pass the tests, they may add options or change default behavior in ways the user never explicitly requested. We study this phenomenon with AfterSWE, a benchmark that measures how much a command-line interface changes when the user leaves the solution ",
+   "id": "arxiv:2612.41689",
    "meta": {
-    "repo": "modelcontextprotocol/servers",
-    "topic": "mcp-tooling"
-   },
-   "new": false,
-   "primary_topic": "mcp-tooling",
-   "published": "2026-12-25T23:44:00Z",
-   "score": 2.131,
-   "source": "github-release",
-   "title": "modelcontextprotocol/servers v2.10.0",
-   "topics": [
-    "mcp-tooling"
-   ],
-   "triage": "low",
-   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0"
-  },
-  {
-   "abstract": "",
-   "id": "hn:51080138",
-   "meta": {
-    "comments": 0,
-    "hn_url": "https://news.ycombinator.com/item?id=51080138",
-    "points": 3,
-    "topic": "coding-agents"
+    "announce": "new",
+    "categories": [
+     "cs.AI"
+    ]
    },
    "new": true,
    "primary_topic": "coding-agents",
-   "published": "2026-12-28T01:10:04Z",
-   "score": 2.077,
-   "source": "hn",
-   "title": "BurnGuard \u2013 a local circuit breaker for runaway AI coding agent spend",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.225,
+   "source": "arxiv",
+   "title": "AfterSWE: What Coding Agents Leave Behind",
    "topics": [
     "coding-agents"
    ],
-   "triage": "low",
-   "url": "https://burnguard.app.workbuddy.host/?sharecode=CNLQQWJQRL"
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.41689"
   },
   {
-   "abstract": "",
-   "id": "hn:51068497",
+   "abstract": "Knowledge graph completion (KGC) models provide complementary structural and semantic evidence, yet their relative performance varies across datasets, relations, and prediction directions. \\rev{Large language model (LLM) reranking is a double-edged sword, promoting a buried correct answer on some queries and overwriting an already-correct top-ranked entity on others.} We propose SAFE (Selective Ab",
+   "id": "arxiv:2612.42098",
    "meta": {
-    "categories": [],
-    "comments": 0,
-    "hn_url": "https://news.ycombinator.com/item?id=51068497",
-    "points": 5,
-    "topic": "agent-architecture"
+    "announce": "new",
+    "categories": [
+     "cs.CL"
+    ]
    },
-   "new": false,
+   "new": true,
+   "primary_topic": "retrieval",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.225,
+   "source": "arxiv",
+   "title": "SAFE: Selective Abstention and Fusion of Experts with LLM Reranking for Knowledge Graph Completion",
+   "topics": [
+    "retrieval"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.42098"
+  },
+  {
+   "abstract": "To produce interlinear glossed text, a standard format in language documentation, linguists typically use both intuition for the language and lookups in existing documentation. Automatic glossing models, however, mostly rely on only one of these two sources of information. For the Field Matters 2027 shared task, we built an open-weight LLM agent that does both through tool use: it searches the tra",
+   "id": "arxiv:2612.43975",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.CL"
+    ]
+   },
+   "new": true,
    "primary_topic": "agent-architecture",
-   "published": "2026-12-27T00:07:48Z",
-   "score": 2.052,
-   "source": "hn",
-   "title": "Show HN: StartScreen \u2013 share your vibe coded games",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.225,
+   "source": "arxiv",
+   "title": "Agentic Glossing with Intuition and Lookup at the Field Matters 2027 Shared Task",
    "topics": [
     "agent-architecture"
    ],
-   "triage": "low",
-   "url": "https://startscreen.gg/"
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.43975"
   },
   {
-   "abstract": "",
-   "id": "hn:51070531",
+   "abstract": "AI agents can find bugs in programs, but finding none does not prove their absence. We explore another use of an AI agent, Claude, which is to develop a static analyzer by abstract interpretation. Guided by the author, and given the syntax and relational semantics of a small heap-manipulating language, the agent defined specifications and reachability, calculated three abstract semantics, for valu",
+   "id": "arxiv:2612.44039",
    "meta": {
-    "comments": 0,
-    "hn_url": "https://news.ycombinator.com/item?id=51070531",
-    "points": 3,
-    "topic": "reasoning-models"
+    "announce": "new",
+    "categories": [
+     "cs.AI",
+     "cs.LO",
+     "cs.PL"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.225,
+   "source": "arxiv",
+   "title": "Design of a Sound Static Analyzer with an AI Agent",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.44039"
+  },
+  {
+   "abstract": "Large language model (LLM) agents increasingly rely on agentic workflows to coordinate reasoning, tool use, and multi-step execution. Automatically improving these workflows remains challenging: aggregate task scores provide limited guidance about what should be changed, quality improvements may incur substantial inference cost, and stochastic execution can make small observed gains unreliable. We",
+   "id": "arxiv:2612.44590",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.225,
+   "source": "arxiv",
+   "title": "AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.44590"
+  },
+  {
+   "abstract": "In speculative decoding, a small drafter predicts several tokens ahead, and the target model checks them in one pass. On long inputs, attending to the whole input needs long-context training and a growing KV cache, while a sliding window drops the text before it. We find that the target, which has already read the whole input, can read for the drafter with one group of its attention heads: from 4K",
+   "id": "arxiv:2612.45079",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.CL"
+    ]
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.225,
+   "source": "arxiv",
+   "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.45079"
+  },
+  {
+   "abstract": "Multi-hop question answering requires combining facts across multiple text units. Under a limited context budget, ranking candidates by individual relevance can omit complementary facts needed across reasoning steps. Graphs expose connections among candidates, but connectivity alone does not establish whether a path supports the answer. We propose PAGE-RAG, a Path-Aware Graph-Enhanced context sele",
+   "id": "arxiv:2608.29753",
+   "meta": {
+    "announce": "replace",
+    "categories": [
+     "cs.AI"
+    ]
+   },
+   "new": true,
+   "primary_topic": "retrieval",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.175,
+   "source": "arxiv",
+   "title": "PAGE-RAG: Path-Aware Graph-Enhanced Context Selection for Retrieval-Augmented Generation",
+   "topics": [
+    "retrieval"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2608.29753"
+  },
+  {
+   "abstract": "Coding-agent releases often come with a SWE-bench score. Developers use leaderboard ranks to choose systems, and researchers use them to compare methods. How much of that ordering can the data support? We audit published per-instance verdicts for 254 submissions across four SWE-bench splits without running any models. On Verified, the two leading entries each resolve 396 of 500 instances. Every to",
+   "id": "arxiv:2609.17394",
+   "meta": {
+    "announce": "replace-cross",
+    "categories": [
+     "cs.SE",
+     "cs.AI"
+    ]
+   },
+   "new": true,
+   "primary_topic": "coding-agents",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.175,
+   "source": "arxiv",
+   "title": "Coding Agents Have Converged: Why the SWE-bench Leaderboard Can No Longer Order Its Top Entries, and What to Measure Instead",
+   "topics": [
+    "coding-agents"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2609.17394"
+  },
+  {
+   "abstract": "Security teams protecting Digital Public Infrastructure in resource-constrained regions, such as much of sub-Saharan Africa, face far more SIEM alerts than they can read, with few analysts and little budget for commercial AI products. We present an open-source agentic security operations system built for that setting and running on the free (Basic) license of the Elastic Stack. A triage agent grou",
+   "id": "arxiv:2612.45199",
+   "meta": {
+    "announce": "cross",
+    "categories": [
+     "cs.CR",
+     "cs.AI"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.175,
+   "source": "arxiv",
+   "title": "Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.45199"
+  },
+  {
+   "abstract": "Improving a text-to-SQL model requires researchers to identify promising methods, test them within a compute budget, and revise their plans as evidence accumulates. Can LLM agents make these decisions effectively? We introduce AutoResearch-SQL to study this process from literature review through model evaluation. We evaluate proposals from 13 LLMs and compare six agents that train Gemma 4 12B unde",
+   "id": "arxiv:2612.41495",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.CL"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.125,
+   "source": "arxiv",
+   "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.41495"
+  },
+  {
+   "abstract": "Most large-scale combinatorial optimization (CO) problems are difficult to find high-quality solutions in the real-world. Reinforcement learning (RL) is a promising technique due to its powerful search capability; however, low sampling speed is a common bottleneck. Current benchmark works focus on instance-wise approaches and small-scale CO problems, while our work focuses on distribution-wise app",
+   "id": "arxiv:2612.41642",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-evaluation",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.125,
+   "source": "arxiv",
+   "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+   "topics": [
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.41642"
+  },
+  {
+   "abstract": "Open OCR models are trained mostly on English and Chinese documents, and the small ones make many errors on Turkish letters, handwriting and degraded scans. Metrics based on edit distance average these errors out. On a page of 2,000 characters, 32 wrong characters lower the score by only 1.6 points. In our data, about 41 percent of the errors on Turkish characters turn one valid word into another,",
+   "id": "arxiv:2612.41708",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI",
+     "cs.CL",
+     "cs.CV"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-evaluation",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.125,
+   "source": "arxiv",
+   "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+   "topics": [
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.41708"
+  },
+  {
+   "abstract": "Large language models use tools to turn language into action, but choosing the right tool does not guarantee the right action. A tool call can execute successfully yet fail to fulfill the user's request because its arguments specify the wrong values. Reliable tool use requires correct arguments, yet aggregate tool-call accuracy obscures whether failures arise from schema violations or incorrect ar",
+   "id": "arxiv:2612.41743",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI",
+     "cs.CL"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-architecture",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.125,
+   "source": "arxiv",
+   "title": "Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use",
+   "topics": [
+    "agent-architecture"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.41743"
+  },
+  {
+   "abstract": "Questions posed to chatbots do not always rest on accurate information. When a user asks for advice based on a misleading social media post, a chatbot that treats the post's claim as true risks reinforcing the user's misconception. We introduce JSocialFact2, a Japanese benchmark for evaluating how well large language models (LLMs) identify and correct misinformation underlying such questions. The ",
+   "id": "arxiv:2612.41841",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.CL"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-evaluation",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.125,
+   "source": "arxiv",
+   "title": "JSocialFact2: A Japanese Benchmark for Evaluating LLM Responses to Misinformation Using Real-World Social Media",
+   "topics": [
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.41841"
+  },
+  {
+   "abstract": "Looped transformers apply shared layers repeatedly, exposing tentative predictions before the final pass. Loop-aware methods can overlap early drafts or screened copies with verification. Yet predicting earlier does not guarantee decoding faster. We compare four general-purpose methods with five loop-aware baselines across model families, math and code tasks, and serving loads. In each setting we ",
+   "id": "arxiv:2612.41996",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.CL"
+    ]
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.125,
+   "source": "arxiv",
+   "title": "The Generalist Edge: Revisiting Speculative Decoding for Looped Transformers",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.41996"
+  },
+  {
+   "abstract": "A robot benchmark reports a number of trials, and the reader supplies a binomial standard error. PhAIL v1.0 makes that inference checkable: four vision-language-action policies, four objects, one blind randomised protocol, with per-item placement timestamps released, so the clustering behind every reported rate can be measured rather than assumed. Measured per cell, a clustered rate carries 1.5-3.",
+   "id": "arxiv:2612.41997",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI"
+    ]
+   },
+   "new": true,
+   "primary_topic": "agent-evaluation",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.125,
+   "source": "arxiv",
+   "title": "From Trial Counts to Evidence: Effective Sample Sizes and a Reporting Standard for Real-Robot VLA Benchmarks",
+   "topics": [
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.41997"
+  },
+  {
+   "abstract": "We introduce Hy3DUniverse to explore the current limits of 3D creation by coding agents. Across Blender, Three.js and Unreal Engine, the tasks cover Individual Assets, Scene Composition and Dynamic and Interactive Content. They draw on six capabilities, from modelling geometry to coordinating motion and responding to user input. For each task, we design views and actions that reveal whether the re",
+   "id": "arxiv:2612.42043",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.CL"
+    ]
+   },
+   "new": true,
+   "primary_topic": "coding-agents",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.125,
+   "source": "arxiv",
+   "title": "Hy3DUniverse: Benchmarking Coding Agents for 3D Creation",
+   "topics": [
+    "coding-agents"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.42043"
+  },
+  {
+   "abstract": "We study supervision mechanisms in implicit chain-of-thought models along three dimensions: the quantities to align (Targets), the updates to supervise directly (Allocation), and the dimension and directions of the alignment space (Space). Mathematical analysis reveals how different supervision targets organize reasoning errors: local update targets constrain discrepancies in individual state chan",
+   "id": "arxiv:2612.42266",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.CL"
+    ]
    },
    "new": true,
    "primary_topic": "reasoning-models",
-   "published": "2026-12-27T04:55:19Z",
-   "score": 1.992,
-   "source": "hn",
-   "title": "72.9M Parameters Beat Billion-Scale Legacy Models: Superintelligence-1",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.125,
+   "source": "arxiv",
+   "title": "Supervision Mechanisms in Implicit Chain-of-Thought: Targets, Allocation, and Space",
    "topics": [
     "reasoning-models"
    ],
-   "triage": "low",
-   "url": "https://www.winzheng.com/en/article/superintelligence-1-72-9m-parameter-reasoning-model-gsm8k-an"
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.42266"
   },
   {
-   "abstract": "",
-   "id": "gh:modelcontextprotocol/servers@v2.1.0",
+   "abstract": "Existing model families typically consist of a small number of discrete pretrained models. Users seek flexible trade-offs between inference speed and model performance to suit their applications, but the available model variants offer limited choices. Training additional models to expand these choices is costly, constraining further expansion of model families. We therefore seek to broaden the spe",
+   "id": "arxiv:2612.42267",
    "meta": {
-    "repo": "modelcontextprotocol/servers",
-    "topic": "mcp-tooling"
+    "announce": "new",
+    "categories": [
+     "cs.AI"
+    ]
    },
-   "new": false,
-   "primary_topic": "mcp-tooling",
-   "published": "2026-10-25T00:03:20Z",
-   "score": 1.98,
-   "source": "github-release",
-   "title": "modelcontextprotocol/servers v2.1.0",
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "Tue, 29 Dec 2026 00:00:00 -0500",
+   "score": 3.125,
+   "source": "arxiv",
+   "title": "From Model Points to Capability Surfaces: Efficient Training-Free Interpolation via Speculative Decoding",
    "topics": [
-    "mcp-tooling"
+    "local-inference"
    ],
-   "triage": "low",
-   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.1.0"
-  },
-  {
-   "abstract": "",
-   "id": "gh:modelcontextprotocol/servers@v2.2.0",
-   "meta": {
-    "repo": "modelcontextprotocol/servers",
-    "topic": "mcp-tooling"
-   },
-   "new": false,
-   "primary_topic": "mcp-tooling",
-   "published": "2026-10-28T20:57:13Z",
-   "score": 1.98,
-   "source": "github-release",
-   "title": "modelcontextprotocol/servers v2.2.0",
-   "topics": [
-    "mcp-tooling"
-   ],
-   "triage": "low",
-   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.2.0"
-  },
-  {
-   "abstract": "",
-   "id": "gh:modelcontextprotocol/servers@v2.3.0",
-   "meta": {
-    "repo": "modelcontextprotocol/servers",
-    "topic": "mcp-tooling"
-   },
-   "new": false,
-   "primary_topic": "mcp-tooling",
-   "published": "2026-11-04T21:28:41Z",
-   "score": 1.98,
-   "source": "github-release",
-   "title": "modelcontextprotocol/servers v2.3.0",
-   "topics": [
-    "mcp-tooling"
-   ],
-   "triage": "low",
-   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.3.0"
-  },
-  {
-   "abstract": "",
-   "id": "gh:modelcontextprotocol/servers@v2.4.0",
-   "meta": {
-    "repo": "modelcontextprotocol/servers",
-    "topic": "mcp-tooling"
-   },
-   "new": false,
-   "primary_topic": "mcp-tooling",
-   "published": "2026-11-11T07:37:43Z",
-   "score": 1.98,
-   "source": "github-release",
-   "title": "modelcontextprotocol/servers v2.4.0",
-   "topics": [
-    "mcp-tooling"
-   ],
-   "triage": "low",
-   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.4.0"
-  },
-  {
-   "abstract": "",
-   "id": "gh:modelcontextprotocol/servers@v2.5.0",
-   "meta": {
-    "repo": "modelcontextprotocol/servers",
-    "topic": "mcp-tooling"
-   },
-   "new": false,
-   "primary_topic": "mcp-tooling",
-   "published": "2026-11-27T21:07:33Z",
-   "score": 1.98,
-   "source": "github-release",
-   "title": "modelcontextprotocol/servers v2.5.0",
-   "topics": [
-    "mcp-tooling"
-   ],
-   "triage": "low",
-   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.5.0"
-  },
-  {
-   "abstract": "",
-   "id": "gh:modelcontextprotocol/servers@v2.6.0",
-   "meta": {
-    "repo": "modelcontextprotocol/servers",
-    "topic": "mcp-tooling"
-   },
-   "new": false,
-   "primary_topic": "mcp-tooling",
-   "published": "2026-11-27T09:58:10Z",
-   "score": 1.98,
-   "source": "github-release",
-   "title": "modelcontextprotocol/servers v2.6.0",
-   "topics": [
-    "mcp-tooling"
-   ],
-   "triage": "low",
-   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0"
-  },
-  {
-   "abstract": "",
-   "id": "gh:modelcontextprotocol/servers@v2.7.0",
-   "meta": {
-    "repo": "modelcontextprotocol/servers",
-    "topic": "mcp-tooling"
-   },
-   "new": false,
-   "primary_topic": "mcp-tooling",
-   "published": "2026-12-05T09:08:24Z",
-   "score": 1.98,
-   "source": "github-release",
-   "title": "modelcontextprotocol/servers v2.7.0",
-   "topics": [
-    "mcp-tooling"
-   ],
-   "triage": "low",
-   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0"
-  },
-  {
-   "abstract": "",
-   "id": "gh:modelcontextprotocol/servers@v2.8.0",
-   "meta": {
-    "repo": "modelcontextprotocol/servers",
-    "topic": "mcp-tooling"
-   },
-   "new": false,
-   "primary_topic": "mcp-tooling",
-   "published": "2026-12-11T08:00:33Z",
-   "score": 1.98,
-   "source": "github-release",
-   "title": "modelcontextprotocol/servers v2.8.0",
-   "topics": [
-    "mcp-tooling"
-   ],
-   "triage": "low",
-   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0"
-  },
-  {
-   "abstract": "",
-   "id": "gh:modelcontextprotocol/servers@v2.9.0",
-   "meta": {
-    "repo": "modelcontextprotocol/servers",
-    "topic": "mcp-tooling"
-   },
-   "new": false,
-   "primary_topic": "mcp-tooling",
-   "published": "2026-12-18T07:16:33Z",
-   "score": 1.98,
-   "source": "github-release",
-   "title": "modelcontextprotocol/servers v2.9.0",
-   "topics": [
-    "mcp-tooling"
-   ],
-   "triage": "low",
-   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0"
-  },
-  {
-   "abstract": "",
-   "id": "hn:51061841",
-   "meta": {
-    "comments": 0,
-    "hn_url": "https://news.ycombinator.com/item?id=51061841",
-    "points": 3,
-    "topic": "reasoning-models"
-   },
-   "new": false,
-   "primary_topic": "reasoning-models",
-   "published": "2026-12-26T15:06:48Z",
-   "score": 1.935,
-   "source": "hn",
-   "title": "A 72.9M Parameter Model Beat a 175B Parameter Model at Reasoning",
-   "topics": [
-    "reasoning-models"
-   ],
-   "triage": "low",
-   "url": "https://huggingface.co/plasmova/Superintelligence-1"
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.42267"
   }
  ],
  "run": {
   "repository": "incompleteog/projectboy",
-  "run_id": "52286518082",
-  "run_number": "12",
-  "sha": "5de19fc25a91e1c01221f654fd33a7c106bea2d6",
+  "run_id": "52506297157",
+  "run_number": "13",
+  "sha": "fea4f37a246f05c6b207267787743075bbfda970",
   "workflow": "radar"
  },
  "sources": [
   {
-   "items": 0,
+   "items": 904,
    "name": "arxiv:cs.AI",
    "ok": true
   },
   {
-   "items": 0,
+   "items": 419,
    "name": "arxiv:cs.CL",
    "ok": true
   },
   {
-   "items": 0,
+   "items": 62,
    "name": "arxiv:cs.MA",
    "ok": true
   },
   {
-   "items": 4,
+   "items": 6,
    "name": "hn:LLM agent",
    "ok": true
   },
   {
-   "items": 0,
+   "items": 1,
    "name": "hn:AI memory",
    "ok": true
   },
@@ -732,7 +793,7 @@
    "ok": true
   },
   {
-   "items": 3,
+   "items": 1,
    "name": "hn:local LLM",
    "ok": true
   },
@@ -747,12 +808,12 @@
    "ok": true
   },
   {
-   "items": 5,
+   "items": 3,
    "name": "hn:AI coding agent",
    "ok": true
   },
   {
-   "items": 3,
+   "items": 1,
    "name": "hn:reasoning model",
    "ok": true
   },
