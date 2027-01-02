@@ -1,21 +1,14 @@
 {
  "counts": {
-  "fetched": 616,
+  "fetched": 382,
   "kept": 30,
-  "matched": 172,
-  "new": 138,
-  "unique": 525
+  "matched": 132,
+  "new": 20,
+  "unique": 381
  },
  "errors": [],
- "generated_at": "2027-01-01T11:09:02Z",
+ "generated_at": "2027-01-02T10:26:17Z",
  "history": [
-  {
-   "date": "2026-12-19",
-   "fetched": 48,
-   "generated_at": "2026-12-19T09:16:08Z",
-   "kept": 30,
-   "new": 16
-  },
   {
    "date": "2026-12-20",
    "fetched": 38,
@@ -106,71 +99,78 @@
    "generated_at": "2027-01-01T11:09:02Z",
    "kept": 30,
    "new": 138
+  },
+  {
+   "date": "2027-01-02",
+   "fetched": 382,
+   "generated_at": "2027-01-02T10:26:17Z",
+   "kept": 30,
+   "new": 20
   }
  ],
  "items": [
   {
    "abstract": "",
-   "id": "hn:51119725",
+   "id": "hn:51147014",
    "meta": {
-    "comments": 60,
-    "hn_url": "https://news.ycombinator.com/item?id=51119725",
-    "points": 58,
+    "comments": 491,
+    "hn_url": "https://news.ycombinator.com/item?id=51147014",
+    "points": 558,
     "topic": "coding-agents"
    },
-   "new": false,
+   "new": true,
    "primary_topic": "coding-agents",
-   "published": "2026-12-30T15:07:32Z",
-   "score": 7.137,
+   "published": "2027-01-01T14:12:19Z",
+   "score": 11.916,
    "source": "hn",
-   "title": "Ask HN: How has your attention span changed in 2026?",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
    "topics": [
     "coding-agents"
    ],
    "triage": "read",
-   "url": "https://news.ycombinator.com/item?id=51119725"
+   "url": "https://news.ycombinator.com/item?id=51147014"
   },
   {
    "abstract": "",
-   "id": "hn:51123267",
+   "id": "hn:51154938",
    "meta": {
-    "comments": 54,
-    "hn_url": "https://news.ycombinator.com/item?id=51123267",
-    "points": 23,
-    "topic": "coding-agents"
-   },
-   "new": false,
-   "primary_topic": "coding-agents",
-   "published": "2026-12-30T19:44:03Z",
-   "score": 5.456,
-   "source": "hn",
-   "title": "AI is going to kill us all",
-   "topics": [
-    "coding-agents"
-   ],
-   "triage": "read",
-   "url": "https://news.ycombinator.com/item?id=51123267"
-  },
-  {
-   "abstract": "",
-   "id": "hn:51123829",
-   "meta": {
-    "comments": 33,
-    "hn_url": "https://news.ycombinator.com/item?id=51123829",
-    "points": 45,
+    "comments": 40,
+    "hn_url": "https://news.ycombinator.com/item?id=51154938",
+    "points": 36,
     "topic": "agent-memory"
    },
-   "new": false,
+   "new": true,
    "primary_topic": "agent-memory",
-   "published": "2026-12-30T20:20:51Z",
-   "score": 5.288,
+   "published": "2027-01-02T01:28:29Z",
+   "score": 5.403,
    "source": "hn",
-   "title": "AI Memorized the Internet. That's Not Intelligence. \u2013 Yann LeCun [video]",
+   "title": "AI Has Dehumanized Me",
    "topics": [
     "agent-memory"
    ],
    "triage": "read",
-   "url": "https://www.youtube.com/watch?v=HjKRaty1dU4"
+   "url": "https://news.ycombinator.com/item?id=51154938"
+  },
+  {
+   "abstract": "",
+   "id": "hn:51148198",
+   "meta": {
+    "comments": 16,
+    "hn_url": "https://news.ycombinator.com/item?id=51148198",
+    "points": 25,
+    "topic": "local-inference"
+   },
+   "new": true,
+   "primary_topic": "local-inference",
+   "published": "2027-01-01T16:09:09Z",
+   "score": 3.724,
+   "source": "hn",
+   "title": "Ask HN: Would you buy your own slop?",
+   "topics": [
+    "local-inference"
+   ],
+   "triage": "read",
+   "url": "https://news.ycombinator.com/item?id=51148198"
   },
   {
    "abstract": "Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversations. As the dialogue continues, agents must make real-time decisions throughout the full lifecycle of tool calling and result delivery. However, existing benchmarks largely evaluate individual aspects of this process. To address this gap, we introduce the Full-Duplex Tool Bench (FD",
@@ -183,10 +183,10 @@
      "cs.SD"
     ]
    },
-   "new": true,
+   "new": false,
    "primary_topic": "agent-architecture",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.474,
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.477,
    "source": "arxiv",
    "title": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery",
    "topics": [
@@ -205,10 +205,10 @@
      "cs.AI"
     ]
    },
-   "new": true,
+   "new": false,
    "primary_topic": "agent-architecture",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.474,
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.477,
    "source": "arxiv",
    "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
    "topics": [
@@ -227,10 +227,10 @@
      "cs.AI"
     ]
    },
-   "new": true,
+   "new": false,
    "primary_topic": "agent-evaluation",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.374,
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.377,
    "source": "arxiv",
    "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
    "topics": [
@@ -251,10 +251,10 @@
      "cs.LG"
     ]
    },
-   "new": true,
+   "new": false,
    "primary_topic": "reasoning-models",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.374,
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.377,
    "source": "arxiv",
    "title": "PAREX: Gold-Free Answer-Preserving Early Exit for Reasoning Models",
    "topics": [
@@ -275,10 +275,10 @@
      "cs.CY"
     ]
    },
-   "new": true,
+   "new": false,
    "primary_topic": "agent-evaluation",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.374,
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.377,
    "source": "arxiv",
    "title": "What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure",
    "topics": [
@@ -296,10 +296,10 @@
      "cs.AI"
     ]
    },
-   "new": true,
+   "new": false,
    "primary_topic": "agent-architecture",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.324,
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.327,
    "source": "arxiv",
    "title": "FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control",
    "topics": [
@@ -307,27 +307,6 @@
    ],
    "triage": "skim",
    "url": "https://arxiv.org/abs/2612.49909"
-  },
-  {
-   "abstract": "LLM serving systems batch requests and often quantize the KV cache to save memory; a request's output should not depend on the other requests in its batch. This is usually assumed to hold when each request has its own quantization parameters. We show that this assumption can fail. Half-Quadratic Quantization (HQQ), a KV cache quantizer in Hugging Face Transformers, fits each request's parameters w",
-   "id": "arxiv:2610.06251",
-   "meta": {
-    "announce": "replace",
-    "categories": [
-     "cs.CL"
-    ]
-   },
-   "new": true,
-   "primary_topic": "local-inference",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.274,
-   "source": "arxiv",
-   "title": "Other Requests in the Batch Can Change an LLM's Answer: Shared Early Stopping in KV Cache Quantization",
-   "topics": [
-    "local-inference"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2610.06251"
   },
   {
    "abstract": "Trustworthy biomedical AI requires reliable action selection when evidence is missing, stale, conflicting, or late, not only accurate answers on static inputs. We instantiate an episode-level evaluation protocol as 400 synthetic healthcare workflow episodes: 40 hand-authored semantic seeds across four task classes, two surface parameterizations, and five controlled variants, scored on ANSWER/ASK C",
@@ -339,10 +318,10 @@
      "cs.CL"
     ]
    },
-   "new": true,
+   "new": false,
    "primary_topic": "agent-evaluation",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.224,
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.227,
    "source": "arxiv",
    "title": "Auditing Escalation Reliability in Healthcare LLM Agents: A Perturbation-Controlled Benchmark of Workflow-State Failures",
    "topics": [
@@ -361,10 +340,10 @@
      "cs.AI"
     ]
    },
-   "new": true,
+   "new": false,
    "primary_topic": "agent-evaluation",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.224,
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.227,
    "source": "arxiv",
    "title": "RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning",
    "topics": [
@@ -372,48 +351,6 @@
    ],
    "triage": "skim",
    "url": "https://arxiv.org/abs/2612.49873"
-  },
-  {
-   "abstract": "New benchmarks are often built from older ones. Their items are selected, translated, reformatted or relabelled, increasingly with the help of language models. Existing documentation frameworks mainly describe where a benchmark's data came from and under what licence. We present a codebook that records what each derivation step changed about the evaluation. Each step is an edge between two nodes. ",
-   "id": "arxiv:2612.50530",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.CL"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-evaluation",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.224,
-   "source": "arxiv",
-   "title": "A Codebook for Benchmark Lineage: Coding What Changes When a Benchmark Is Built from Another",
-   "topics": [
-    "agent-evaluation"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.50530"
-  },
-  {
-   "abstract": "Large Language Model (LLM) agents can write investment reviews at scale, but claims in their reports lack reliable links to evidence. We introduce FIRMAS, a Financial Investment Review Multi-Agent System. Its 14 LLM agents, from investment analysts to an investment committee, write quantamental stock reviews that combine quantitative models with fundamental analysis. Each claim is linked to retrie",
-   "id": "arxiv:2612.50755",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.CL"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-architecture",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.224,
-   "source": "arxiv",
-   "title": "FIRMAS: An Evidence-Grounded Multi-Agent Review System for Quantamental Equity Allocation",
-   "topics": [
-    "agent-architecture"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.50755"
   },
   {
    "abstract": "A score on an agent benchmark is only as good as the verifier that decides whether each task was solved. Recent audits find verifiers that fail correct work or pass incorrect work, but each audit uses its own instrument, so it is unclear how far a report can be trusted and how benchmarks compare. We present Verifier$^2$, an audit agent that reads a task's statement, tests, reference solution and a",
@@ -425,10 +362,10 @@
      "cs.SE"
     ]
    },
-   "new": true,
+   "new": false,
    "primary_topic": "agent-evaluation",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.224,
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.227,
    "source": "arxiv",
    "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
    "topics": [
@@ -448,10 +385,10 @@
      "cs.LG"
     ]
    },
-   "new": true,
+   "new": false,
    "primary_topic": "agent-architecture",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.174,
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.177,
    "source": "arxiv",
    "title": "Maximizing Rollout Informativeness under a Fixed Budget: A Submodular View of Tree Search for Tool-Use Agentic Reinforcement Learning",
    "topics": [
@@ -459,50 +396,6 @@
    ],
    "triage": "skim",
    "url": "https://arxiv.org/abs/2605.05262"
-  },
-  {
-   "abstract": "Quantizing the key-value (KV) cache to 2 bits saves memory in large language models (LLMs) but costs accuracy. We propose OARS-KV (Output-Aware Ranking with Query-Aware Static Allocation), a mixed-precision method that keeps a few key channels at 4 bits and fixes them offline in one mask, so it requires no online scoring. OARS-KV ranks the channels within each layer with a new output-aware score, ",
-   "id": "arxiv:2612.50003",
-   "meta": {
-    "announce": "cross",
-    "categories": [
-     "cs.LG",
-     "cs.CL"
-    ]
-   },
-   "new": true,
-   "primary_topic": "local-inference",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.174,
-   "source": "arxiv",
-   "title": "OARS-KV: Output-Aware Ranking with Query-Aware Static Allocation for Mixed-Precision KV Cache Quantization",
-   "topics": [
-    "local-inference"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.50003"
-  },
-  {
-   "abstract": "Large language models store the keys and values of past tokens in a KV cache, which can be compressed to 2 bits per stored number. Mixed-precision methods keep a few key channels at 4 bits, and an offline method chooses these channels once, from a calibration text. We ask whether this text must match the text the model will later process, and if not, why. We calibrate three small instruction-tuned",
-   "id": "arxiv:2612.50015",
-   "meta": {
-    "announce": "cross",
-    "categories": [
-     "cs.LG",
-     "cs.CL"
-    ]
-   },
-   "new": true,
-   "primary_topic": "local-inference",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.174,
-   "source": "arxiv",
-   "title": "Does Calibration Data Matter for Static Key-Channel Selection in Mixed-Precision KV Cache Quantization?",
-   "topics": [
-    "local-inference"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.50015"
   },
   {
    "abstract": "Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typ",
@@ -514,10 +407,10 @@
      "cs.LG"
     ]
    },
-   "new": true,
+   "new": false,
    "primary_topic": "local-inference",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.124,
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.127,
    "source": "arxiv",
    "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
    "topics": [
@@ -535,10 +428,10 @@
      "cs.AI"
     ]
    },
-   "new": true,
+   "new": false,
    "primary_topic": "agent-architecture",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.124,
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.127,
    "source": "arxiv",
    "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
    "topics": [
@@ -558,10 +451,10 @@
      "cs.SE"
     ]
    },
-   "new": true,
+   "new": false,
    "primary_topic": "agent-architecture",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.124,
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.127,
    "source": "arxiv",
    "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
    "topics": [
@@ -581,10 +474,10 @@
      "cs.SE"
     ]
    },
-   "new": true,
+   "new": false,
    "primary_topic": "agent-evaluation",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.124,
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.127,
    "source": "arxiv",
    "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
    "topics": [
@@ -603,10 +496,10 @@
      "cs.CL"
     ]
    },
-   "new": true,
+   "new": false,
    "primary_topic": "agent-architecture",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.124,
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.127,
    "source": "arxiv",
    "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
    "topics": [
@@ -624,10 +517,10 @@
      "cs.AI"
     ]
    },
-   "new": true,
+   "new": false,
    "primary_topic": "local-inference",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.124,
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.127,
    "source": "arxiv",
    "title": "DChord: Schema-Aware Speculative Decoding for Structured Generation",
    "topics": [
@@ -635,51 +528,6 @@
    ],
    "triage": "skim",
    "url": "https://arxiv.org/abs/2612.49951"
-  },
-  {
-   "abstract": "A benchmark can retain a separate annotation from every judge and still lose the distinctions that users need. We examine this problem when a five-point rating scale is shortened to four categories for release. Using fixed language model judgments, we compare all four adjacent merges and evaluate the selected mapping on held-out sources. Seven models rated 277 research ideas in the Research Idea N",
-   "id": "arxiv:2612.50351",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.CL"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-evaluation",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.124,
-   "source": "arxiv",
-   "title": "Preserving decisions when shortening rating scales in language evaluation benchmarks",
-   "topics": [
-    "agent-evaluation"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.50351"
-  },
-  {
-   "abstract": "A single end-to-end accuracy mean has become the de facto gold standard for multimodal agent memory. Yet one summary score conflates mismatched setups, cancels opposing answer changes under aligned conditions, and hides errors across storage, retrieval, and reasoning. Direct inspection of stored textual claims neither generalizes across graphs, layered summaries, and visual pointers nor captures h",
-   "id": "arxiv:2612.50504",
-   "meta": {
-    "announce": "new",
-    "categories": [
-     "cs.CL",
-     "cs.CV",
-     "cs.IR",
-     "cs.LG"
-    ]
-   },
-   "new": true,
-   "primary_topic": "agent-memory",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.124,
-   "source": "arxiv",
-   "title": "What Aggregate Accuracy Hides in Multimodal Agent Memory",
-   "topics": [
-    "agent-memory"
-   ],
-   "triage": "skim",
-   "url": "https://arxiv.org/abs/2612.50504"
   },
   {
    "abstract": "Fixed reasoning benchmarks can quickly saturate as language models improve, and published problems may enter the pretraining data of later models. We investigate whether increasingly capable models can generate progressively more challenging reasoning problems for their peers. In Turandot, our self-renewing protocol for evaluating reasoning in language models, participants both write and solve pro",
@@ -692,10 +540,10 @@
      "cs.LG"
     ]
    },
-   "new": true,
+   "new": false,
    "primary_topic": "agent-evaluation",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.124,
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.127,
    "source": "arxiv",
    "title": "The Turandot Protocol for Self-Renewing Reasoning Benchmarks",
    "topics": [
@@ -713,10 +561,10 @@
      "cs.AI"
     ]
    },
-   "new": true,
+   "new": false,
    "primary_topic": "agent-architecture",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.124,
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.127,
    "source": "arxiv",
    "title": "FlemingBench: How Many Scientific Discoveries Are Our AI Agents Missing?",
    "topics": [
@@ -735,10 +583,10 @@
      "cs.LG"
     ]
    },
-   "new": true,
+   "new": false,
    "primary_topic": "reasoning-models",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.124,
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.127,
    "source": "arxiv",
    "title": "Supervise What You Certify: Stop-Harm Prediction for Early Stopping in Reasoning Models",
    "topics": [
@@ -756,10 +604,10 @@
      "cs.AI"
     ]
    },
-   "new": true,
+   "new": false,
    "primary_topic": "agent-evaluation",
-   "published": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "score": 3.124,
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.127,
    "source": "arxiv",
    "title": "Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores",
    "topics": [
@@ -767,13 +615,172 @@
    ],
    "triage": "skim",
    "url": "https://arxiv.org/abs/2612.50984"
+  },
+  {
+   "abstract": "Long-term memory systems have moved well beyond single-step retrieval, yet the retriever remains virtually the only reusable component, leaving strong mechanisms across systems unable to work together. We propose RED, a framework partitioning memory access by consumed inputs and output purpose into three independently designable, reusable units: Retrieve (R), Expand (E), and Decide (D). Changing t",
+   "id": "arxiv:2612.51072",
+   "meta": {
+    "announce": "new",
+    "categories": [
+     "cs.AI"
+    ]
+   },
+   "new": false,
+   "primary_topic": "agent-memory",
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.127,
+   "source": "arxiv",
+   "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+   "topics": [
+    "agent-memory"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.51072"
+  },
+  {
+   "abstract": "Code generation and comprehension by Large Language Models (LLMs) have emerged as core drivers of industrial intelligence and decision optimization, finding widespread application in fields such as finance, automation, and aerospace. Although recent advancements have demonstrated the remarkable potential of LLMs in general code generation, existing benchmarks are mainly confined to single domains ",
+   "id": "arxiv:2604.02729",
+   "meta": {
+    "announce": "replace-cross",
+    "categories": [
+     "cs.SE",
+     "cs.AI",
+     "cs.CL"
+    ]
+   },
+   "new": false,
+   "primary_topic": "agent-evaluation",
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.077,
+   "source": "arxiv",
+   "title": "IndustryCode: A Benchmark for Industry Code Generation",
+   "topics": [
+    "agent-evaluation",
+    "coding-agents"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2604.02729"
+  },
+  {
+   "abstract": "We introduce TFRBench, the first benchmark designed to evaluate the reasoning capabilities of forecasting systems. Traditionally, time-series forecasting has been evaluated solely on numerical accuracy, treating foundation models as \"black boxes.\" Unlike existing benchmarks, TFRBench provides a protocol for evaluating the reasoning generated by forecasting systems, specifically their analysis of c",
+   "id": "arxiv:2604.05364",
+   "meta": {
+    "announce": "replace",
+    "categories": [
+     "cs.AI"
+    ]
+   },
+   "new": false,
+   "primary_topic": "agent-evaluation",
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.077,
+   "source": "arxiv",
+   "title": "TFRBench: A Reasoning Benchmark for Evaluating Forecasting Systems",
+   "topics": [
+    "agent-architecture",
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2604.05364"
+  },
+  {
+   "abstract": "Retrieval-Augmented Generation (RAG) improves the factuality of large language models (LLMs), yet existing RAG systems often struggle with complex, multi-step reasoning that requires adaptive retrieval and continuous revision of intermediate contexts. Recent reinforcement learning (RL)-based agentic RAG methods partially alleviate this issue, but typically rely on coarse-grained action spaces and ",
+   "id": "arxiv:2608.29622",
+   "meta": {
+    "announce": "replace-cross",
+    "categories": [
+     "cs.MA",
+     "cs.AI"
+    ]
+   },
+   "new": false,
+   "primary_topic": "agent-architecture",
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.077,
+   "source": "arxiv",
+   "title": "AgenticRag-R1: Agentic Reinforcement Learning with Stack Memory for Multi-Step Reasoning, Retrieval and Memorizing",
+   "topics": [
+    "agent-architecture",
+    "retrieval"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2608.29622"
+  },
+  {
+   "abstract": "Optimization benchmarks for LLMs typically provide complete problem statements, yet in operational decisions such as train scheduling and vehicle routing, some decisive facts are known only to humans and LLMs have to ask for them. Existing interactive evaluations rarely measure how much a missing fact costs the decision, and often simulate humans with uncalibrated LLMs that volunteer facts real pe",
+   "id": "arxiv:2611.13015",
+   "meta": {
+    "announce": "replace",
+    "categories": [
+     "cs.AI"
+    ]
+   },
+   "new": false,
+   "primary_topic": "agent-architecture",
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.077,
+   "source": "arxiv",
+   "title": "Ask2Decide: Benchmarking How Well LLM Agents Acquire Decision-Relevant Information from Humans",
+   "topics": [
+    "agent-architecture",
+    "agent-evaluation"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2611.13015"
+  },
+  {
+   "abstract": "We trained GLM-5.3 on what an engineer would object to in its work. Tests do not notice when an agent leaves a risk in the code without a word, or reports a check it never ran. Each of the 2,209 tasks in our dataset was built by a professional engineer around a failure seen in real agent runs, and comes with a rubric, hidden from the agent, that says what good work has to do and which mistakes it ",
+   "id": "arxiv:2612.42393",
+   "meta": {
+    "announce": "replace-cross",
+    "categories": [
+     "cs.LG",
+     "cs.AI",
+     "cs.SE"
+    ]
+   },
+   "new": false,
+   "primary_topic": "coding-agents",
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.077,
+   "source": "arxiv",
+   "title": "Teaching Coding Agents Engineering Judgment",
+   "topics": [
+    "agent-evaluation",
+    "coding-agents"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.42393"
+  },
+  {
+   "abstract": "Retrieval-augmented generation (RAG) is increasingly explored for high-level synthesis (HLS) optimization, but existing approaches typically rely on fixed RAG pipelines without systematically examining how retrieval, generation, and synthesis feedback jointly affect downstream quality-of-results (QoR). This raises a fundamental question: what makes RAG effective for agentic HLS optimization beyond",
+   "id": "arxiv:2612.49805",
+   "meta": {
+    "announce": "cross",
+    "categories": [
+     "cs.AR",
+     "cs.AI"
+    ]
+   },
+   "new": false,
+   "primary_topic": "retrieval",
+   "published": "Sat, 02 Jan 2027 00:00:00 -0500",
+   "score": 3.077,
+   "source": "arxiv",
+   "title": "Retrieval Is Not Enough: Rethinking Retrieval-Augmented Generation for Agentic High-Level Synthesis Optimization",
+   "topics": [
+    "agent-architecture",
+    "retrieval"
+   ],
+   "triage": "skim",
+   "url": "https://arxiv.org/abs/2612.49805"
   }
  ],
  "run": {
   "repository": "incompleteog/projectboy",
-  "run_id": "53129907171",
-  "run_number": "16",
-  "sha": "ee8ee2dfb645a6148cf92ed1c02b0485219bc753",
+  "run_id": "53284472506",
+  "run_number": "17",
+  "sha": "26f5e9a72024cfb3e405e966edb4d6b2cebefc59",
   "workflow": "radar"
  },
  "sources": [
@@ -783,22 +790,22 @@
    "ok": true
   },
   {
-   "items": 210,
+   "items": 0,
    "name": "arxiv:cs.CL",
    "ok": true
   },
   {
-   "items": 25,
+   "items": 0,
    "name": "arxiv:cs.MA",
    "ok": true
   },
   {
-   "items": 2,
+   "items": 4,
    "name": "hn:LLM agent",
    "ok": true
   },
   {
-   "items": 4,
+   "items": 5,
    "name": "hn:AI memory",
    "ok": true
   },
@@ -808,7 +815,7 @@
    "ok": true
   },
   {
-   "items": 2,
+   "items": 3,
    "name": "hn:local LLM",
    "ok": true
   },
@@ -823,7 +830,7 @@
    "ok": true
   },
   {
-   "items": 7,
+   "items": 4,
    "name": "hn:AI coding agent",
    "ok": true
   },

@@ -1,13 +1,6 @@
 {
  "history": [
   {
-   "date": "2026-12-19",
-   "fetched": 48,
-   "generated_at": "2026-12-19T09:16:08Z",
-   "kept": 30,
-   "new": 16
-  },
-  {
    "date": "2026-12-20",
    "fetched": 38,
    "generated_at": "2026-12-20T09:25:44Z",
@@ -97,6 +90,13 @@
    "generated_at": "2027-01-01T11:09:02Z",
    "kept": 30,
    "new": 138
+  },
+  {
+   "date": "2027-01-02",
+   "fetched": 382,
+   "generated_at": "2027-01-02T10:26:17Z",
+   "kept": 30,
+   "new": 20
   }
  ],
  "seen": {
@@ -1669,11 +1669,22 @@
   "gh:ggml-org/llama.cpp@b13877": "2027-01-01T11:09:02Z",
   "gh:ggml-org/llama.cpp@b13879": "2027-01-01T11:09:02Z",
   "gh:ggml-org/llama.cpp@b13880": "2027-01-01T11:09:02Z",
+  "gh:ggml-org/llama.cpp@b13884": "2027-01-02T10:26:17Z",
+  "gh:ggml-org/llama.cpp@b13885": "2027-01-02T10:26:17Z",
+  "gh:ggml-org/llama.cpp@b13886": "2027-01-02T10:26:17Z",
+  "gh:ggml-org/llama.cpp@b13887": "2027-01-02T10:26:17Z",
+  "gh:ggml-org/llama.cpp@b13888": "2027-01-02T10:26:17Z",
+  "gh:ggml-org/llama.cpp@b13893": "2027-01-02T10:26:17Z",
+  "gh:ggml-org/llama.cpp@b13894": "2027-01-02T10:26:17Z",
+  "gh:ggml-org/llama.cpp@b13895": "2027-01-02T10:26:17Z",
+  "gh:ggml-org/llama.cpp@b13897": "2027-01-02T10:26:17Z",
+  "gh:ggml-org/llama.cpp@b13898: cuda : support non-contiguous I64 in ggml_cuda_cpy (#35454)": "2027-01-02T10:26:17Z",
   "gh:ggml-org/llama.cpp@v1.3.0": "2027-01-01T11:09:02Z",
   "gh:modelcontextprotocol/servers@v1.0.0": "2026-12-17T13:50:19Z",
   "gh:modelcontextprotocol/servers@v2.0.0": "2026-12-17T13:50:19Z",
   "gh:modelcontextprotocol/servers@v2.1.0": "2026-12-17T13:50:19Z",
   "gh:modelcontextprotocol/servers@v2.10.0": "2026-12-26T10:03:35Z",
+  "gh:modelcontextprotocol/servers@v2.11.0": "2027-01-02T10:26:17Z",
   "gh:modelcontextprotocol/servers@v2.2.0": "2026-12-17T13:50:19Z",
   "gh:modelcontextprotocol/servers@v2.3.0": "2026-12-17T13:50:19Z",
   "gh:modelcontextprotocol/servers@v2.4.0": "2026-12-17T13:50:19Z",
@@ -1840,8 +1851,17 @@
   "hn:51136936": "2027-01-01T11:09:02Z",
   "hn:51141363": "2027-01-01T11:09:02Z",
   "hn:51141737": "2027-01-01T11:09:02Z",
-  "hn:51143616": "2027-01-01T11:09:02Z"
+  "hn:51143616": "2027-01-01T11:09:02Z",
+  "hn:51147014": "2027-01-02T10:26:17Z",
+  "hn:51148198": "2027-01-02T10:26:17Z",
+  "hn:51150064": "2027-01-02T10:26:17Z",
+  "hn:51150359": "2027-01-02T10:26:17Z",
+  "hn:51150652": "2027-01-02T10:26:17Z",
+  "hn:51150679": "2027-01-02T10:26:17Z",
+  "hn:51150818": "2027-01-02T10:26:17Z",
+  "hn:51150978": "2027-01-02T10:26:17Z",
+  "hn:51154938": "2027-01-02T10:26:17Z"
  },
- "updated_at": "2027-01-01T11:09:02Z",
+ "updated_at": "2027-01-02T10:26:17Z",
  "version": 1
 }
